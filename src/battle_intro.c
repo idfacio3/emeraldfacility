@@ -138,6 +138,8 @@ static void BattleIntroSlideEnd(u8 taskId)
 
 static void BattleIntroNoSlide(u8 taskId)
 {
+    int i;
+
     switch (gTasks[taskId].tState)
     {
     case 0:
