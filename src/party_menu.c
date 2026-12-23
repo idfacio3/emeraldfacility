@@ -4101,13 +4101,8 @@ static void CursorCb_FieldMove(u8 taskId)
     }
     else
     {
-        // All field moves before WATERFALL are HMs.
-        if (!IsFieldMoveUnlocked(fieldMove))
-        {
-            DisplayPartyMenuMessage(gText_CantUseUntilNewBadge, TRUE);
-            gTasks[taskId].func = Task_ReturnToChooseMonAfterText;
-        }
-        else if (SetUpFieldMove(fieldMove) == TRUE)
+        // The Facility: the selected mon knows this move, which is enough on its own (no badge needed).
+        if (SetUpFieldMove(fieldMove) == TRUE)
         {
             switch (fieldMove)
             {
@@ -8648,3 +8643,23 @@ s8 Test_UpdatePartySelectionSingleLayout(s8 slotId, s8 movementDir, bool8 choose
     return slotId;
 }
 #endif
+
+// The Facility: an HM/field move is usable if ANY one of these is true:
+//   the badge (or other unlock) is obtained, a party Pokemon knows the move, or the HM is in the bag.
+bool32 CanUseFieldMoveAnyWay(enum FieldMove fieldMove)
+{
+    enum Move move = FieldMove_GetMoveId(fieldMove);
+    u32 i;
+
+    if ((IsMoveHM(move) && IsFieldMoveUnlocked(fieldMove)) || PlayerHasMove(move))
+        return TRUE;
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
+        if (GetMonData(mon, MON_DATA_SPECIES) == SPECIES_NONE)
+            break;
+        if (!GetMonData(mon, MON_DATA_IS_EGG) && MonKnowsMove(mon, move))
+            return TRUE;
+    }
+    return FALSE;
+}

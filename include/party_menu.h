@@ -3,6 +3,7 @@
 
 #include "main.h"
 #include "task.h"
+#include "constants/field_move.h"
 
 enum PartyMenuLayout
 {
@@ -148,6 +149,7 @@ bool32 SetUpFieldMove_Dive(void);
 bool32 SetUpFieldMove_RockClimb(void);
 
 bool8 PlayerHasMove(u16 move);
+bool32 CanUseFieldMoveAnyWay(enum FieldMove fieldMove);
 #if TESTING
 s8 Test_UpdatePartySelectionSingleLayout(s8 slotId, s8 movementDir, bool8 chooseHalf, u8 lastSelectedSlot);
 #endif

@@ -2313,8 +2313,8 @@ bool8 ScrCmd_checkfieldmove(struct ScriptContext *ctx)
     Script_RequestEffects(SCREFF_V1);
 
     gSpecialVar_Result = PARTY_SIZE;
-    if (doUnlockedCheck && !IsFieldMoveUnlocked(fieldMove))
-        return FALSE;
+    // The Facility: no early badge gate; any one of badge / knower / HM-in-bag is enough (see below)
+    (void)doUnlockedCheck;
 
     move = FieldMove_GetMoveId(fieldMove);
     for (u32 i = 0; i < PARTY_SIZE; i++)
@@ -2330,8 +2330,8 @@ bool8 ScrCmd_checkfieldmove(struct ScriptContext *ctx)
         }
     }
 
-    // If no mon has the move but the player has the HM in the bag, use the first mon
-    if (gSpecialVar_Result == PARTY_SIZE && PlayerHasMove(move))
+    // If no mon has the move but the player has the badge or the HM in the bag, use the first mon
+    if (gSpecialVar_Result == PARTY_SIZE && (PlayerHasMove(move) || (IsMoveHM(move) && IsFieldMoveUnlocked(fieldMove))))
     {
         gSpecialVar_Result = 0;
         gSpecialVar_0x8004 = GetMonData(&gPlayerParty[0], MON_DATA_SPECIES, NULL);
