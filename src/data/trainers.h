@@ -9,7 +9,7 @@
 #line 1 "src/data/trainers.party"
 
 #line 76
-    [TRAINER_NONE] =
+    [DIFFICULTY_NORMAL][TRAINER_NONE] =
     {
 #line 78
         .trainerClass = TRAINER_CLASS_PKMN_TRAINER_1,
@@ -26,7 +26,7 @@
         },
     },
 #line 84
-    [TRAINER_SAWYER_1] =
+    [DIFFICULTY_NORMAL][TRAINER_SAWYER_1] =
     {
 #line 85
         .trainerName = _("SAWYER"),
@@ -58,7 +58,7 @@
         },
     },
 #line 97
-    [TRAINER_GRUNT_AQUA_HIDEOUT_1] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_AQUA_HIDEOUT_1] =
     {
 #line 98
         .trainerName = _("GRUNT"),
@@ -90,7 +90,7 @@
         },
     },
 #line 110
-    [TRAINER_GRUNT_AQUA_HIDEOUT_2] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_AQUA_HIDEOUT_2] =
     {
 #line 111
         .trainerName = _("GRUNT"),
@@ -133,7 +133,7 @@
         },
     },
 #line 127
-    [TRAINER_GRUNT_AQUA_HIDEOUT_3] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_AQUA_HIDEOUT_3] =
     {
 #line 128
         .trainerName = _("GRUNT"),
@@ -165,7 +165,7 @@
         },
     },
 #line 140
-    [TRAINER_GRUNT_AQUA_HIDEOUT_4] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_AQUA_HIDEOUT_4] =
     {
 #line 141
         .trainerName = _("GRUNT"),
@@ -197,7 +197,7 @@
         },
     },
 #line 153
-    [TRAINER_GRUNT_SEAFLOOR_CAVERN_1] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_SEAFLOOR_CAVERN_1] =
     {
 #line 154
         .trainerName = _("GRUNT"),
@@ -229,7 +229,7 @@
         },
     },
 #line 166
-    [TRAINER_GRUNT_SEAFLOOR_CAVERN_2] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_SEAFLOOR_CAVERN_2] =
     {
 #line 167
         .trainerName = _("GRUNT"),
@@ -261,7 +261,7 @@
         },
     },
 #line 179
-    [TRAINER_GRUNT_SEAFLOOR_CAVERN_3] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_SEAFLOOR_CAVERN_3] =
     {
 #line 180
         .trainerName = _("GRUNT"),
@@ -293,7 +293,7 @@
         },
     },
 #line 192
-    [TRAINER_GABRIELLE_1] =
+    [DIFFICULTY_NORMAL][TRAINER_GABRIELLE_1] =
     {
 #line 193
         .trainerName = _("GABRIELLE"),
@@ -382,7 +382,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 225
-    [TRAINER_GRUNT_PETALBURG_WOODS] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_PETALBURG_WOODS] =
     {
 #line 226
         .trainerName = _("GRUNT"),
@@ -414,7 +414,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 238
-    [TRAINER_MARCEL] =
+    [DIFFICULTY_NORMAL][TRAINER_MARCEL] =
     {
 #line 239
         .trainerName = _("MARCEL"),
@@ -459,7 +459,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 256
-    [TRAINER_ALBERTO] =
+    [DIFFICULTY_NORMAL][TRAINER_ALBERTO] =
     {
 #line 257
         .trainerName = _("ALBERTO"),
@@ -502,7 +502,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 273
-    [TRAINER_ED] =
+    [DIFFICULTY_NORMAL][TRAINER_ED] =
     {
 #line 274
         .trainerName = _("ED"),
@@ -545,7 +545,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 290
-    [TRAINER_GRUNT_SEAFLOOR_CAVERN_4] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_SEAFLOOR_CAVERN_4] =
     {
 #line 291
         .trainerName = _("GRUNT"),
@@ -579,7 +579,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 303
-    [TRAINER_DECLAN] =
+    [DIFFICULTY_NORMAL][TRAINER_DECLAN] =
     {
 #line 304
         .trainerName = _("DECLAN"),
@@ -611,7 +611,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 316
-    [TRAINER_GRUNT_RUSTURF_TUNNEL] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_RUSTURF_TUNNEL] =
     {
 #line 317
         .trainerName = _("GRUNT"),
@@ -643,7 +643,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 329
-    [TRAINER_GRUNT_WEATHER_INST_1] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_WEATHER_INST_1] =
     {
 #line 330
         .trainerName = _("GRUNT"),
@@ -686,7 +686,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 346
-    [TRAINER_GRUNT_WEATHER_INST_2] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_WEATHER_INST_2] =
     {
 #line 347
         .trainerName = _("GRUNT"),
@@ -729,7 +729,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 363
-    [TRAINER_GRUNT_WEATHER_INST_3] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_WEATHER_INST_3] =
     {
 #line 364
         .trainerName = _("GRUNT"),
@@ -783,7 +783,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 384
-    [TRAINER_GRUNT_MUSEUM_1] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MUSEUM_1] =
     {
 #line 385
         .trainerName = _("GRUNT"),
@@ -815,7 +815,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 397
-    [TRAINER_GRUNT_MUSEUM_2] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MUSEUM_2] =
     {
 #line 398
         .trainerName = _("GRUNT"),
@@ -858,7 +858,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 414
-    [TRAINER_GRUNT_SPACE_CENTER_1] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_SPACE_CENTER_1] =
     {
 #line 415
         .trainerName = _("GRUNT"),
@@ -890,7 +890,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 427
-    [TRAINER_GRUNT_MT_PYRE_1] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MT_PYRE_1] =
     {
 #line 428
         .trainerName = _("GRUNT"),
@@ -922,7 +922,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 440
-    [TRAINER_GRUNT_MT_PYRE_2] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MT_PYRE_2] =
     {
 #line 441
         .trainerName = _("GRUNT"),
@@ -954,7 +954,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 453
-    [TRAINER_GRUNT_MT_PYRE_3] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MT_PYRE_3] =
     {
 #line 454
         .trainerName = _("GRUNT"),
@@ -997,7 +997,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 470
-    [TRAINER_GRUNT_WEATHER_INST_4] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_WEATHER_INST_4] =
     {
 #line 471
         .trainerName = _("GRUNT"),
@@ -1031,7 +1031,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 483
-    [TRAINER_GRUNT_AQUA_HIDEOUT_5] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_AQUA_HIDEOUT_5] =
     {
 #line 484
         .trainerName = _("GRUNT"),
@@ -1065,7 +1065,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 496
-    [TRAINER_GRUNT_AQUA_HIDEOUT_6] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_AQUA_HIDEOUT_6] =
     {
 #line 497
         .trainerName = _("GRUNT"),
@@ -1099,7 +1099,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 509
-    [TRAINER_FREDRICK] =
+    [DIFFICULTY_NORMAL][TRAINER_FREDRICK] =
     {
 #line 510
         .trainerName = _("FREDRICK"),
@@ -1142,7 +1142,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 526
-    [TRAINER_MATT] =
+    [DIFFICULTY_NORMAL][TRAINER_MATT] =
     {
 #line 527
         .trainerName = _("MATT"),
@@ -1187,7 +1187,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 544
-    [TRAINER_ZANDER] =
+    [DIFFICULTY_NORMAL][TRAINER_ZANDER] =
     {
 #line 545
         .trainerName = _("ZANDER"),
@@ -1219,7 +1219,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 557
-    [TRAINER_SHELLY_WEATHER_INSTITUTE] =
+    [DIFFICULTY_NORMAL][TRAINER_SHELLY_WEATHER_INSTITUTE] =
     {
 #line 558
         .trainerName = _("SHELLY"),
@@ -1264,7 +1264,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 574
-    [TRAINER_SHELLY_SEAFLOOR_CAVERN] =
+    [DIFFICULTY_NORMAL][TRAINER_SHELLY_SEAFLOOR_CAVERN] =
     {
 #line 575
         .trainerName = _("SHELLY"),
@@ -1309,7 +1309,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 591
-    [TRAINER_ARCHIE] =
+    [DIFFICULTY_NORMAL][TRAINER_ARCHIE] =
     {
 #line 592
         .trainerName = _("ARCHIE"),
@@ -1365,7 +1365,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 613
-    [TRAINER_LEAH] =
+    [DIFFICULTY_NORMAL][TRAINER_LEAH] =
     {
 #line 614
         .trainerName = _("LEAH"),
@@ -1399,7 +1399,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 626
-    [TRAINER_DAISY] =
+    [DIFFICULTY_NORMAL][TRAINER_DAISY] =
     {
 #line 627
         .trainerName = _("DAISY"),
@@ -1444,7 +1444,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 643
-    [TRAINER_ROSE_1] =
+    [DIFFICULTY_NORMAL][TRAINER_ROSE_1] =
     {
 #line 644
         .trainerName = _("ROSE"),
@@ -1500,7 +1500,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 664
-    [TRAINER_FELIX] =
+    [DIFFICULTY_NORMAL][TRAINER_FELIX] =
     {
 #line 665
         .trainerName = _("FELIX"),
@@ -1554,7 +1554,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 685
-    [TRAINER_VIOLET] =
+    [DIFFICULTY_NORMAL][TRAINER_VIOLET] =
     {
 #line 686
         .trainerName = _("VIOLET"),
@@ -1599,7 +1599,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 702
-    [TRAINER_ROSE_2] =
+    [DIFFICULTY_NORMAL][TRAINER_ROSE_2] =
     {
 #line 703
         .trainerName = _("ROSE"),
@@ -1644,7 +1644,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 719
-    [TRAINER_ROSE_3] =
+    [DIFFICULTY_NORMAL][TRAINER_ROSE_3] =
     {
 #line 720
         .trainerName = _("ROSE"),
@@ -1700,7 +1700,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 740
-    [TRAINER_ROSE_4] =
+    [DIFFICULTY_NORMAL][TRAINER_ROSE_4] =
     {
 #line 741
         .trainerName = _("ROSE"),
@@ -1756,7 +1756,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 761
-    [TRAINER_ROSE_5] =
+    [DIFFICULTY_NORMAL][TRAINER_ROSE_5] =
     {
 #line 762
         .trainerName = _("ROSE"),
@@ -1812,7 +1812,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 782
-    [TRAINER_DUSTY_1] =
+    [DIFFICULTY_NORMAL][TRAINER_DUSTY_1] =
     {
 #line 783
         .trainerName = _("DUSTY"),
@@ -1851,7 +1851,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 799
-    [TRAINER_CHIP] =
+    [DIFFICULTY_NORMAL][TRAINER_CHIP] =
     {
 #line 800
         .trainerName = _("CHIP"),
@@ -1926,7 +1926,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 832
-    [TRAINER_FOSTER] =
+    [DIFFICULTY_NORMAL][TRAINER_FOSTER] =
     {
 #line 833
         .trainerName = _("FOSTER"),
@@ -1983,7 +1983,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 857
-    [TRAINER_DUSTY_2] =
+    [DIFFICULTY_NORMAL][TRAINER_DUSTY_2] =
     {
 #line 858
         .trainerName = _("DUSTY"),
@@ -2022,7 +2022,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 874
-    [TRAINER_DUSTY_3] =
+    [DIFFICULTY_NORMAL][TRAINER_DUSTY_3] =
     {
 #line 875
         .trainerName = _("DUSTY"),
@@ -2061,7 +2061,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 891
-    [TRAINER_DUSTY_4] =
+    [DIFFICULTY_NORMAL][TRAINER_DUSTY_4] =
     {
 #line 892
         .trainerName = _("DUSTY"),
@@ -2100,7 +2100,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 908
-    [TRAINER_DUSTY_5] =
+    [DIFFICULTY_NORMAL][TRAINER_DUSTY_5] =
     {
 #line 909
         .trainerName = _("DUSTY"),
@@ -2139,7 +2139,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 925
-    [TRAINER_GABBY_AND_TY_1] =
+    [DIFFICULTY_NORMAL][TRAINER_GABBY_AND_TY_1] =
     {
 #line 926
         .trainerName = _("GABBY & TY"),
@@ -2182,7 +2182,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 942
-    [TRAINER_GABBY_AND_TY_2] =
+    [DIFFICULTY_NORMAL][TRAINER_GABBY_AND_TY_2] =
     {
 #line 943
         .trainerName = _("GABBY & TY"),
@@ -2225,7 +2225,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 959
-    [TRAINER_GABBY_AND_TY_3] =
+    [DIFFICULTY_NORMAL][TRAINER_GABBY_AND_TY_3] =
     {
 #line 960
         .trainerName = _("GABBY & TY"),
@@ -2268,7 +2268,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 976
-    [TRAINER_GABBY_AND_TY_4] =
+    [DIFFICULTY_NORMAL][TRAINER_GABBY_AND_TY_4] =
     {
 #line 977
         .trainerName = _("GABBY & TY"),
@@ -2311,7 +2311,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 993
-    [TRAINER_GABBY_AND_TY_5] =
+    [DIFFICULTY_NORMAL][TRAINER_GABBY_AND_TY_5] =
     {
 #line 994
         .trainerName = _("GABBY & TY"),
@@ -2354,7 +2354,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1010
-    [TRAINER_GABBY_AND_TY_6] =
+    [DIFFICULTY_NORMAL][TRAINER_GABBY_AND_TY_6] =
     {
 #line 1011
         .trainerName = _("GABBY & TY"),
@@ -2411,7 +2411,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1035
-    [TRAINER_LOLA_1] =
+    [DIFFICULTY_NORMAL][TRAINER_LOLA_1] =
     {
 #line 1036
         .trainerName = _("LOLA"),
@@ -2456,7 +2456,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1052
-    [TRAINER_AUSTINA] =
+    [DIFFICULTY_NORMAL][TRAINER_AUSTINA] =
     {
 #line 1053
         .trainerName = _("AUSTINA"),
@@ -2490,7 +2490,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1065
-    [TRAINER_GWEN] =
+    [DIFFICULTY_NORMAL][TRAINER_GWEN] =
     {
 #line 1066
         .trainerName = _("GWEN"),
@@ -2524,7 +2524,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1078
-    [TRAINER_LOLA_2] =
+    [DIFFICULTY_NORMAL][TRAINER_LOLA_2] =
     {
 #line 1079
         .trainerName = _("LOLA"),
@@ -2569,7 +2569,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1095
-    [TRAINER_LOLA_3] =
+    [DIFFICULTY_NORMAL][TRAINER_LOLA_3] =
     {
 #line 1096
         .trainerName = _("LOLA"),
@@ -2614,7 +2614,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1112
-    [TRAINER_LOLA_4] =
+    [DIFFICULTY_NORMAL][TRAINER_LOLA_4] =
     {
 #line 1113
         .trainerName = _("LOLA"),
@@ -2659,7 +2659,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1129
-    [TRAINER_LOLA_5] =
+    [DIFFICULTY_NORMAL][TRAINER_LOLA_5] =
     {
 #line 1130
         .trainerName = _("LOLA"),
@@ -2704,7 +2704,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1146
-    [TRAINER_RICKY_1] =
+    [DIFFICULTY_NORMAL][TRAINER_RICKY_1] =
     {
 #line 1147
         .trainerName = _("RICKY"),
@@ -2743,7 +2743,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1163
-    [TRAINER_SIMON] =
+    [DIFFICULTY_NORMAL][TRAINER_SIMON] =
     {
 #line 1164
         .trainerName = _("SIMON"),
@@ -2786,7 +2786,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1180
-    [TRAINER_CHARLIE] =
+    [DIFFICULTY_NORMAL][TRAINER_CHARLIE] =
     {
 #line 1181
         .trainerName = _("CHARLIE"),
@@ -2818,7 +2818,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1193
-    [TRAINER_RICKY_2] =
+    [DIFFICULTY_NORMAL][TRAINER_RICKY_2] =
     {
 #line 1194
         .trainerName = _("RICKY"),
@@ -2857,7 +2857,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1210
-    [TRAINER_RICKY_3] =
+    [DIFFICULTY_NORMAL][TRAINER_RICKY_3] =
     {
 #line 1211
         .trainerName = _("RICKY"),
@@ -2896,7 +2896,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1227
-    [TRAINER_RICKY_4] =
+    [DIFFICULTY_NORMAL][TRAINER_RICKY_4] =
     {
 #line 1228
         .trainerName = _("RICKY"),
@@ -2935,7 +2935,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1244
-    [TRAINER_RICKY_5] =
+    [DIFFICULTY_NORMAL][TRAINER_RICKY_5] =
     {
 #line 1245
         .trainerName = _("RICKY"),
@@ -2974,7 +2974,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1261
-    [TRAINER_RANDALL] =
+    [DIFFICULTY_NORMAL][TRAINER_RANDALL] =
     {
 #line 1262
         .trainerName = _("RANDALL"),
@@ -3014,7 +3014,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1278
-    [TRAINER_PARKER] =
+    [DIFFICULTY_NORMAL][TRAINER_PARKER] =
     {
 #line 1279
         .trainerName = _("PARKER"),
@@ -3054,7 +3054,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1295
-    [TRAINER_GEORGE] =
+    [DIFFICULTY_NORMAL][TRAINER_GEORGE] =
     {
 #line 1296
         .trainerName = _("GEORGE"),
@@ -3096,7 +3096,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1312
-    [TRAINER_BERKE] =
+    [DIFFICULTY_NORMAL][TRAINER_BERKE] =
     {
 #line 1313
         .trainerName = _("BERKE"),
@@ -3135,7 +3135,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1328
-    [TRAINER_BRAXTON] =
+    [DIFFICULTY_NORMAL][TRAINER_BRAXTON] =
     {
 #line 1329
         .trainerName = _("BRAXTON"),
@@ -3248,7 +3248,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1378
-    [TRAINER_VINCENT] =
+    [DIFFICULTY_NORMAL][TRAINER_VINCENT] =
     {
 #line 1379
         .trainerName = _("VINCENT"),
@@ -3304,7 +3304,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1400
-    [TRAINER_LEROY] =
+    [DIFFICULTY_NORMAL][TRAINER_LEROY] =
     {
 #line 1401
         .trainerName = _("LEROY"),
@@ -3349,7 +3349,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1418
-    [TRAINER_WILTON_1] =
+    [DIFFICULTY_NORMAL][TRAINER_WILTON_1] =
     {
 #line 1419
         .trainerName = _("WILTON"),
@@ -3405,7 +3405,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1440
-    [TRAINER_EDGAR] =
+    [DIFFICULTY_NORMAL][TRAINER_EDGAR] =
     {
 #line 1441
         .trainerName = _("EDGAR"),
@@ -3450,7 +3450,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1458
-    [TRAINER_ALBERT] =
+    [DIFFICULTY_NORMAL][TRAINER_ALBERT] =
     {
 #line 1459
         .trainerName = _("ALBERT"),
@@ -3495,7 +3495,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1476
-    [TRAINER_SAMUEL] =
+    [DIFFICULTY_NORMAL][TRAINER_SAMUEL] =
     {
 #line 1477
         .trainerName = _("SAMUEL"),
@@ -3551,7 +3551,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1498
-    [TRAINER_VITO] =
+    [DIFFICULTY_NORMAL][TRAINER_VITO] =
     {
 #line 1499
         .trainerName = _("VITO"),
@@ -3618,7 +3618,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1524
-    [TRAINER_OWEN] =
+    [DIFFICULTY_NORMAL][TRAINER_OWEN] =
     {
 #line 1525
         .trainerName = _("OWEN"),
@@ -3674,7 +3674,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1546
-    [TRAINER_WILTON_2] =
+    [DIFFICULTY_NORMAL][TRAINER_WILTON_2] =
     {
 #line 1547
         .trainerName = _("WILTON"),
@@ -3730,7 +3730,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1568
-    [TRAINER_WILTON_3] =
+    [DIFFICULTY_NORMAL][TRAINER_WILTON_3] =
     {
 #line 1569
         .trainerName = _("WILTON"),
@@ -3786,7 +3786,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1590
-    [TRAINER_WILTON_4] =
+    [DIFFICULTY_NORMAL][TRAINER_WILTON_4] =
     {
 #line 1591
         .trainerName = _("WILTON"),
@@ -3842,7 +3842,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1612
-    [TRAINER_WILTON_5] =
+    [DIFFICULTY_NORMAL][TRAINER_WILTON_5] =
     {
 #line 1613
         .trainerName = _("WILTON"),
@@ -3898,7 +3898,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1634
-    [TRAINER_WARREN] =
+    [DIFFICULTY_NORMAL][TRAINER_WARREN] =
     {
 #line 1635
         .trainerName = _("WARREN"),
@@ -3943,7 +3943,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1652
-    [TRAINER_MARY] =
+    [DIFFICULTY_NORMAL][TRAINER_MARY] =
     {
 #line 1653
         .trainerName = _("MARY"),
@@ -3984,7 +3984,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1668
-    [TRAINER_ALEXIA] =
+    [DIFFICULTY_NORMAL][TRAINER_ALEXIA] =
     {
 #line 1669
         .trainerName = _("ALEXIA"),
@@ -4026,7 +4026,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1685
-    [TRAINER_JODY] =
+    [DIFFICULTY_NORMAL][TRAINER_JODY] =
     {
 #line 1686
         .trainerName = _("JODY"),
@@ -4067,7 +4067,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1701
-    [TRAINER_WENDY] =
+    [DIFFICULTY_NORMAL][TRAINER_WENDY] =
     {
 #line 1702
         .trainerName = _("WENDY"),
@@ -4146,7 +4146,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1735
-    [TRAINER_KEIRA] =
+    [DIFFICULTY_NORMAL][TRAINER_KEIRA] =
     {
 #line 1736
         .trainerName = _("KEIRA"),
@@ -4193,7 +4193,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1753
-    [TRAINER_BROOKE_1] =
+    [DIFFICULTY_NORMAL][TRAINER_BROOKE_1] =
     {
 #line 1754
         .trainerName = _("BROOKE"),
@@ -4251,7 +4251,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1775
-    [TRAINER_JENNIFER] =
+    [DIFFICULTY_NORMAL][TRAINER_JENNIFER] =
     {
 #line 1776
         .trainerName = _("JENNIFER"),
@@ -4287,7 +4287,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1789
-    [TRAINER_HOPE] =
+    [DIFFICULTY_NORMAL][TRAINER_HOPE] =
     {
 #line 1790
         .trainerName = _("HOPE"),
@@ -4323,7 +4323,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1803
-    [TRAINER_SHANNON] =
+    [DIFFICULTY_NORMAL][TRAINER_SHANNON] =
     {
 #line 1804
         .trainerName = _("SHANNON"),
@@ -4359,7 +4359,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1817
-    [TRAINER_MICHELLE] =
+    [DIFFICULTY_NORMAL][TRAINER_MICHELLE] =
     {
 #line 1818
         .trainerName = _("MICHELLE"),
@@ -4417,7 +4417,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1839
-    [TRAINER_CAROLINE] =
+    [DIFFICULTY_NORMAL][TRAINER_CAROLINE] =
     {
 #line 1840
         .trainerName = _("CAROLINE"),
@@ -4464,7 +4464,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1857
-    [TRAINER_JULIE] =
+    [DIFFICULTY_NORMAL][TRAINER_JULIE] =
     {
 #line 1858
         .trainerName = _("JULIE"),
@@ -4522,7 +4522,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1879
-    [TRAINER_BROOKE_2] =
+    [DIFFICULTY_NORMAL][TRAINER_BROOKE_2] =
     {
 #line 1880
         .trainerName = _("BROOKE"),
@@ -4580,7 +4580,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1901
-    [TRAINER_BROOKE_3] =
+    [DIFFICULTY_NORMAL][TRAINER_BROOKE_3] =
     {
 #line 1902
         .trainerName = _("BROOKE"),
@@ -4638,7 +4638,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1923
-    [TRAINER_BROOKE_4] =
+    [DIFFICULTY_NORMAL][TRAINER_BROOKE_4] =
     {
 #line 1924
         .trainerName = _("BROOKE"),
@@ -4696,7 +4696,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1945
-    [TRAINER_BROOKE_5] =
+    [DIFFICULTY_NORMAL][TRAINER_BROOKE_5] =
     {
 #line 1946
         .trainerName = _("BROOKE"),
@@ -4754,7 +4754,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1967
-    [TRAINER_PATRICIA] =
+    [DIFFICULTY_NORMAL][TRAINER_PATRICIA] =
     {
 #line 1968
         .trainerName = _("PATRICIA"),
@@ -4799,7 +4799,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 1984
-    [TRAINER_KINDRA] =
+    [DIFFICULTY_NORMAL][TRAINER_KINDRA] =
     {
 #line 1985
         .trainerName = _("KINDRA"),
@@ -4844,7 +4844,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2001
-    [TRAINER_TAMMY] =
+    [DIFFICULTY_NORMAL][TRAINER_TAMMY] =
     {
 #line 2002
         .trainerName = _("TAMMY"),
@@ -4889,7 +4889,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2018
-    [TRAINER_VALERIE_1] =
+    [DIFFICULTY_NORMAL][TRAINER_VALERIE_1] =
     {
 #line 2019
         .trainerName = _("VALERIE"),
@@ -4923,7 +4923,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2031
-    [TRAINER_TASHA] =
+    [DIFFICULTY_NORMAL][TRAINER_TASHA] =
     {
 #line 2032
         .trainerName = _("TASHA"),
@@ -4957,7 +4957,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2044
-    [TRAINER_VALERIE_2] =
+    [DIFFICULTY_NORMAL][TRAINER_VALERIE_2] =
     {
 #line 2045
         .trainerName = _("VALERIE"),
@@ -5002,7 +5002,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2061
-    [TRAINER_VALERIE_3] =
+    [DIFFICULTY_NORMAL][TRAINER_VALERIE_3] =
     {
 #line 2062
         .trainerName = _("VALERIE"),
@@ -5047,7 +5047,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2078
-    [TRAINER_VALERIE_4] =
+    [DIFFICULTY_NORMAL][TRAINER_VALERIE_4] =
     {
 #line 2079
         .trainerName = _("VALERIE"),
@@ -5092,7 +5092,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2095
-    [TRAINER_VALERIE_5] =
+    [DIFFICULTY_NORMAL][TRAINER_VALERIE_5] =
     {
 #line 2096
         .trainerName = _("VALERIE"),
@@ -5148,7 +5148,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2116
-    [TRAINER_CINDY_1] =
+    [DIFFICULTY_NORMAL][TRAINER_CINDY_1] =
     {
 #line 2117
         .trainerName = _("CINDY"),
@@ -5186,7 +5186,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2130
-    [TRAINER_DAPHNE] =
+    [DIFFICULTY_NORMAL][TRAINER_DAPHNE] =
     {
 #line 2131
         .trainerName = _("DAPHNE"),
@@ -5251,7 +5251,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2156
-    [TRAINER_GRUNT_SPACE_CENTER_2] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_SPACE_CENTER_2] =
     {
 #line 2157
         .trainerName = _("GRUNT"),
@@ -5305,7 +5305,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2177
-    [TRAINER_CINDY_2] =
+    [DIFFICULTY_NORMAL][TRAINER_CINDY_2] =
     {
 #line 2178
         .trainerName = _("CINDY"),
@@ -5348,7 +5348,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2193
-    [TRAINER_BRIANNA] =
+    [DIFFICULTY_NORMAL][TRAINER_BRIANNA] =
     {
 #line 2194
         .trainerName = _("BRIANNA"),
@@ -5386,7 +5386,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2207
-    [TRAINER_NAOMI] =
+    [DIFFICULTY_NORMAL][TRAINER_NAOMI] =
     {
 #line 2208
         .trainerName = _("NAOMI"),
@@ -5424,7 +5424,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2221
-    [TRAINER_CINDY_3] =
+    [DIFFICULTY_NORMAL][TRAINER_CINDY_3] =
     {
 #line 2222
         .trainerName = _("CINDY"),
@@ -5462,7 +5462,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2235
-    [TRAINER_CINDY_4] =
+    [DIFFICULTY_NORMAL][TRAINER_CINDY_4] =
     {
 #line 2236
         .trainerName = _("CINDY"),
@@ -5500,7 +5500,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2249
-    [TRAINER_CINDY_5] =
+    [DIFFICULTY_NORMAL][TRAINER_CINDY_5] =
     {
 #line 2250
         .trainerName = _("CINDY"),
@@ -5538,7 +5538,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2263
-    [TRAINER_CINDY_6] =
+    [DIFFICULTY_NORMAL][TRAINER_CINDY_6] =
     {
 #line 2264
         .trainerName = _("CINDY"),
@@ -5583,7 +5583,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2281
-    [TRAINER_MELISSA] =
+    [DIFFICULTY_NORMAL][TRAINER_MELISSA] =
     {
 #line 2282
         .trainerName = _("MELISSA"),
@@ -5617,7 +5617,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2294
-    [TRAINER_SHEILA] =
+    [DIFFICULTY_NORMAL][TRAINER_SHEILA] =
     {
 #line 2295
         .trainerName = _("SHEILA"),
@@ -5651,7 +5651,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2307
-    [TRAINER_SHIRLEY] =
+    [DIFFICULTY_NORMAL][TRAINER_SHIRLEY] =
     {
 #line 2308
         .trainerName = _("SHIRLEY"),
@@ -5685,7 +5685,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2320
-    [TRAINER_JESSICA_1] =
+    [DIFFICULTY_NORMAL][TRAINER_JESSICA_1] =
     {
 #line 2321
         .trainerName = _("JESSICA"),
@@ -5744,7 +5744,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2345
-    [TRAINER_CONNIE] =
+    [DIFFICULTY_NORMAL][TRAINER_CONNIE] =
     {
 #line 2346
         .trainerName = _("CONNIE"),
@@ -5778,7 +5778,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2358
-    [TRAINER_BRIDGET] =
+    [DIFFICULTY_NORMAL][TRAINER_BRIDGET] =
     {
 #line 2359
         .trainerName = _("BRIDGET"),
@@ -5812,7 +5812,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2371
-    [TRAINER_OLIVIA] =
+    [DIFFICULTY_NORMAL][TRAINER_OLIVIA] =
     {
 #line 2372
         .trainerName = _("OLIVIA"),
@@ -5888,7 +5888,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2403
-    [TRAINER_TIFFANY] =
+    [DIFFICULTY_NORMAL][TRAINER_TIFFANY] =
     {
 #line 2404
         .trainerName = _("TIFFANY"),
@@ -5933,7 +5933,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2420
-    [TRAINER_JESSICA_2] =
+    [DIFFICULTY_NORMAL][TRAINER_JESSICA_2] =
     {
 #line 2421
         .trainerName = _("JESSICA"),
@@ -5992,7 +5992,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2445
-    [TRAINER_JESSICA_3] =
+    [DIFFICULTY_NORMAL][TRAINER_JESSICA_3] =
     {
 #line 2446
         .trainerName = _("JESSICA"),
@@ -6051,7 +6051,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2470
-    [TRAINER_JESSICA_4] =
+    [DIFFICULTY_NORMAL][TRAINER_JESSICA_4] =
     {
 #line 2471
         .trainerName = _("JESSICA"),
@@ -6110,7 +6110,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2495
-    [TRAINER_JESSICA_5] =
+    [DIFFICULTY_NORMAL][TRAINER_JESSICA_5] =
     {
 #line 2496
         .trainerName = _("JESSICA"),
@@ -6169,7 +6169,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2520
-    [TRAINER_WINSTON_1] =
+    [DIFFICULTY_NORMAL][TRAINER_WINSTON_1] =
     {
 #line 2521
         .trainerName = _("WINSTON"),
@@ -6205,7 +6205,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2534
-    [TRAINER_MOLLIE] =
+    [DIFFICULTY_NORMAL][TRAINER_MOLLIE] =
     {
 #line 2535
         .trainerName = _("MOLLIE"),
@@ -6250,7 +6250,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2551
-    [TRAINER_GARRET] =
+    [DIFFICULTY_NORMAL][TRAINER_GARRET] =
     {
 #line 2552
         .trainerName = _("GARRET"),
@@ -6286,7 +6286,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2565
-    [TRAINER_WINSTON_2] =
+    [DIFFICULTY_NORMAL][TRAINER_WINSTON_2] =
     {
 #line 2566
         .trainerName = _("WINSTON"),
@@ -6322,7 +6322,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2579
-    [TRAINER_WINSTON_3] =
+    [DIFFICULTY_NORMAL][TRAINER_WINSTON_3] =
     {
 #line 2580
         .trainerName = _("WINSTON"),
@@ -6358,7 +6358,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2593
-    [TRAINER_WINSTON_4] =
+    [DIFFICULTY_NORMAL][TRAINER_WINSTON_4] =
     {
 #line 2594
         .trainerName = _("WINSTON"),
@@ -6394,7 +6394,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2607
-    [TRAINER_WINSTON_5] =
+    [DIFFICULTY_NORMAL][TRAINER_WINSTON_5] =
     {
 #line 2608
         .trainerName = _("WINSTON"),
@@ -6437,7 +6437,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2625
-    [TRAINER_STEVE_1] =
+    [DIFFICULTY_NORMAL][TRAINER_STEVE_1] =
     {
 #line 2626
         .trainerName = _("STEVE"),
@@ -6469,7 +6469,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2638
-    [TRAINER_THALIA_1] =
+    [DIFFICULTY_NORMAL][TRAINER_THALIA_1] =
     {
 #line 2639
         .trainerName = _("THALIA"),
@@ -6514,7 +6514,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2655
-    [TRAINER_MARK] =
+    [DIFFICULTY_NORMAL][TRAINER_MARK] =
     {
 #line 2656
         .trainerName = _("MARK"),
@@ -6546,7 +6546,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2668
-    [TRAINER_GRUNT_MT_CHIMNEY_1] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MT_CHIMNEY_1] =
     {
 #line 2669
         .trainerName = _("GRUNT"),
@@ -6580,7 +6580,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2681
-    [TRAINER_STEVE_2] =
+    [DIFFICULTY_NORMAL][TRAINER_STEVE_2] =
     {
 #line 2682
         .trainerName = _("STEVE"),
@@ -6612,7 +6612,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2694
-    [TRAINER_STEVE_3] =
+    [DIFFICULTY_NORMAL][TRAINER_STEVE_3] =
     {
 #line 2695
         .trainerName = _("STEVE"),
@@ -6655,7 +6655,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2711
-    [TRAINER_STEVE_4] =
+    [DIFFICULTY_NORMAL][TRAINER_STEVE_4] =
     {
 #line 2712
         .trainerName = _("STEVE"),
@@ -6698,7 +6698,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2728
-    [TRAINER_STEVE_5] =
+    [DIFFICULTY_NORMAL][TRAINER_STEVE_5] =
     {
 #line 2729
         .trainerName = _("STEVE"),
@@ -6741,7 +6741,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2745
-    [TRAINER_LUIS] =
+    [DIFFICULTY_NORMAL][TRAINER_LUIS] =
     {
 #line 2746
         .trainerName = _("LUIS"),
@@ -6773,7 +6773,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2758
-    [TRAINER_DOMINIK] =
+    [DIFFICULTY_NORMAL][TRAINER_DOMINIK] =
     {
 #line 2759
         .trainerName = _("DOMINIK"),
@@ -6805,7 +6805,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2771
-    [TRAINER_DOUGLAS] =
+    [DIFFICULTY_NORMAL][TRAINER_DOUGLAS] =
     {
 #line 2772
         .trainerName = _("DOUGLAS"),
@@ -6848,7 +6848,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2788
-    [TRAINER_DARRIN] =
+    [DIFFICULTY_NORMAL][TRAINER_DARRIN] =
     {
 #line 2789
         .trainerName = _("DARRIN"),
@@ -6902,7 +6902,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2809
-    [TRAINER_TONY_1] =
+    [DIFFICULTY_NORMAL][TRAINER_TONY_1] =
     {
 #line 2810
         .trainerName = _("TONY"),
@@ -6934,7 +6934,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2822
-    [TRAINER_JEROME] =
+    [DIFFICULTY_NORMAL][TRAINER_JEROME] =
     {
 #line 2823
         .trainerName = _("JEROME"),
@@ -6966,7 +6966,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2835
-    [TRAINER_MATTHEW] =
+    [DIFFICULTY_NORMAL][TRAINER_MATTHEW] =
     {
 #line 2836
         .trainerName = _("MATTHEW"),
@@ -6998,7 +6998,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2848
-    [TRAINER_DAVID] =
+    [DIFFICULTY_NORMAL][TRAINER_DAVID] =
     {
 #line 2849
         .trainerName = _("DAVID"),
@@ -7041,7 +7041,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2865
-    [TRAINER_SPENCER] =
+    [DIFFICULTY_NORMAL][TRAINER_SPENCER] =
     {
 #line 2866
         .trainerName = _("SPENCER"),
@@ -7084,7 +7084,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2882
-    [TRAINER_ROLAND] =
+    [DIFFICULTY_NORMAL][TRAINER_ROLAND] =
     {
 #line 2883
         .trainerName = _("ROLAND"),
@@ -7116,7 +7116,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2895
-    [TRAINER_NOLEN] =
+    [DIFFICULTY_NORMAL][TRAINER_NOLEN] =
     {
 #line 2896
         .trainerName = _("NOLEN"),
@@ -7148,7 +7148,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2908
-    [TRAINER_STAN] =
+    [DIFFICULTY_NORMAL][TRAINER_STAN] =
     {
 #line 2909
         .trainerName = _("STAN"),
@@ -7180,7 +7180,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2921
-    [TRAINER_BARRY] =
+    [DIFFICULTY_NORMAL][TRAINER_BARRY] =
     {
 #line 2922
         .trainerName = _("BARRY"),
@@ -7212,7 +7212,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2934
-    [TRAINER_DEAN] =
+    [DIFFICULTY_NORMAL][TRAINER_DEAN] =
     {
 #line 2935
         .trainerName = _("DEAN"),
@@ -7266,7 +7266,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2955
-    [TRAINER_RODNEY] =
+    [DIFFICULTY_NORMAL][TRAINER_RODNEY] =
     {
 #line 2956
         .trainerName = _("RODNEY"),
@@ -7298,7 +7298,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2968
-    [TRAINER_RICHARD] =
+    [DIFFICULTY_NORMAL][TRAINER_RICHARD] =
     {
 #line 2969
         .trainerName = _("RICHARD"),
@@ -7330,7 +7330,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2981
-    [TRAINER_HERMAN] =
+    [DIFFICULTY_NORMAL][TRAINER_HERMAN] =
     {
 #line 2982
         .trainerName = _("HERMAN"),
@@ -7373,7 +7373,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 2998
-    [TRAINER_SANTIAGO] =
+    [DIFFICULTY_NORMAL][TRAINER_SANTIAGO] =
     {
 #line 2999
         .trainerName = _("SANTIAGO"),
@@ -7416,7 +7416,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3015
-    [TRAINER_GILBERT] =
+    [DIFFICULTY_NORMAL][TRAINER_GILBERT] =
     {
 #line 3016
         .trainerName = _("GILBERT"),
@@ -7448,7 +7448,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3028
-    [TRAINER_FRANKLIN] =
+    [DIFFICULTY_NORMAL][TRAINER_FRANKLIN] =
     {
 #line 3029
         .trainerName = _("FRANKLIN"),
@@ -7480,7 +7480,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3041
-    [TRAINER_KEVIN] =
+    [DIFFICULTY_NORMAL][TRAINER_KEVIN] =
     {
 #line 3042
         .trainerName = _("KEVIN"),
@@ -7512,7 +7512,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3054
-    [TRAINER_JACK] =
+    [DIFFICULTY_NORMAL][TRAINER_JACK] =
     {
 #line 3055
         .trainerName = _("JACK"),
@@ -7544,7 +7544,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3067
-    [TRAINER_DUDLEY] =
+    [DIFFICULTY_NORMAL][TRAINER_DUDLEY] =
     {
 #line 3068
         .trainerName = _("DUDLEY"),
@@ -7598,7 +7598,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3088
-    [TRAINER_CHAD] =
+    [DIFFICULTY_NORMAL][TRAINER_CHAD] =
     {
 #line 3089
         .trainerName = _("CHAD"),
@@ -7641,7 +7641,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3105
-    [TRAINER_TONY_2] =
+    [DIFFICULTY_NORMAL][TRAINER_TONY_2] =
     {
 #line 3106
         .trainerName = _("TONY"),
@@ -7673,7 +7673,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3118
-    [TRAINER_TONY_3] =
+    [DIFFICULTY_NORMAL][TRAINER_TONY_3] =
     {
 #line 3119
         .trainerName = _("TONY"),
@@ -7705,7 +7705,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3131
-    [TRAINER_TONY_4] =
+    [DIFFICULTY_NORMAL][TRAINER_TONY_4] =
     {
 #line 3132
         .trainerName = _("TONY"),
@@ -7748,7 +7748,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3148
-    [TRAINER_TONY_5] =
+    [DIFFICULTY_NORMAL][TRAINER_TONY_5] =
     {
 #line 3149
         .trainerName = _("TONY"),
@@ -7791,7 +7791,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3165
-    [TRAINER_TAKAO] =
+    [DIFFICULTY_NORMAL][TRAINER_TAKAO] =
     {
 #line 3166
         .trainerName = _("TAKAO"),
@@ -7823,7 +7823,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3178
-    [TRAINER_HITOSHI] =
+    [DIFFICULTY_NORMAL][TRAINER_HITOSHI] =
     {
 #line 3179
         .trainerName = _("HITOSHI"),
@@ -7866,7 +7866,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3195
-    [TRAINER_KIYO] =
+    [DIFFICULTY_NORMAL][TRAINER_KIYO] =
     {
 #line 3196
         .trainerName = _("KIYO"),
@@ -7898,7 +7898,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3208
-    [TRAINER_KOICHI] =
+    [DIFFICULTY_NORMAL][TRAINER_KOICHI] =
     {
 #line 3209
         .trainerName = _("KOICHI"),
@@ -7941,7 +7941,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3225
-    [TRAINER_NOB_1] =
+    [DIFFICULTY_NORMAL][TRAINER_NOB_1] =
     {
 #line 3226
         .trainerName = _("NOB"),
@@ -7973,7 +7973,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3238
-    [TRAINER_NOB_2] =
+    [DIFFICULTY_NORMAL][TRAINER_NOB_2] =
     {
 #line 3239
         .trainerName = _("NOB"),
@@ -8005,7 +8005,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3251
-    [TRAINER_NOB_3] =
+    [DIFFICULTY_NORMAL][TRAINER_NOB_3] =
     {
 #line 3252
         .trainerName = _("NOB"),
@@ -8048,7 +8048,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3268
-    [TRAINER_NOB_4] =
+    [DIFFICULTY_NORMAL][TRAINER_NOB_4] =
     {
 #line 3269
         .trainerName = _("NOB"),
@@ -8102,7 +8102,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3289
-    [TRAINER_NOB_5] =
+    [DIFFICULTY_NORMAL][TRAINER_NOB_5] =
     {
 #line 3290
         .trainerName = _("NOB"),
@@ -8169,7 +8169,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3314
-    [TRAINER_YUJI] =
+    [DIFFICULTY_NORMAL][TRAINER_YUJI] =
     {
 #line 3315
         .trainerName = _("YUJI"),
@@ -8212,7 +8212,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3331
-    [TRAINER_DAISUKE] =
+    [DIFFICULTY_NORMAL][TRAINER_DAISUKE] =
     {
 #line 3332
         .trainerName = _("DAISUKE"),
@@ -8244,7 +8244,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3344
-    [TRAINER_ATSUSHI] =
+    [DIFFICULTY_NORMAL][TRAINER_ATSUSHI] =
     {
 #line 3345
         .trainerName = _("ATSUSHI"),
@@ -8276,7 +8276,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3357
-    [TRAINER_KIRK] =
+    [DIFFICULTY_NORMAL][TRAINER_KIRK] =
     {
 #line 3358
         .trainerName = _("KIRK"),
@@ -8332,7 +8332,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3381
-    [TRAINER_GRUNT_AQUA_HIDEOUT_7] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_AQUA_HIDEOUT_7] =
     {
 #line 3382
         .trainerName = _("GRUNT"),
@@ -8377,7 +8377,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3398
-    [TRAINER_GRUNT_AQUA_HIDEOUT_8] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_AQUA_HIDEOUT_8] =
     {
 #line 3399
         .trainerName = _("GRUNT"),
@@ -8409,7 +8409,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3411
-    [TRAINER_SHAWN] =
+    [DIFFICULTY_NORMAL][TRAINER_SHAWN] =
     {
 #line 3412
         .trainerName = _("SHAWN"),
@@ -8452,7 +8452,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3428
-    [TRAINER_FERNANDO_1] =
+    [DIFFICULTY_NORMAL][TRAINER_FERNANDO_1] =
     {
 #line 3429
         .trainerName = _("FERNANDO"),
@@ -8495,7 +8495,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3445
-    [TRAINER_DALTON_1] =
+    [DIFFICULTY_NORMAL][TRAINER_DALTON_1] =
     {
 #line 3446
         .trainerName = _("DALTON"),
@@ -8538,7 +8538,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3462
-    [TRAINER_DALTON_2] =
+    [DIFFICULTY_NORMAL][TRAINER_DALTON_2] =
     {
 #line 3463
         .trainerName = _("DALTON"),
@@ -8592,7 +8592,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3483
-    [TRAINER_DALTON_3] =
+    [DIFFICULTY_NORMAL][TRAINER_DALTON_3] =
     {
 #line 3484
         .trainerName = _("DALTON"),
@@ -8646,7 +8646,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3504
-    [TRAINER_DALTON_4] =
+    [DIFFICULTY_NORMAL][TRAINER_DALTON_4] =
     {
 #line 3505
         .trainerName = _("DALTON"),
@@ -8700,7 +8700,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3525
-    [TRAINER_DALTON_5] =
+    [DIFFICULTY_NORMAL][TRAINER_DALTON_5] =
     {
 #line 3526
         .trainerName = _("DALTON"),
@@ -8754,7 +8754,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3546
-    [TRAINER_COLE] =
+    [DIFFICULTY_NORMAL][TRAINER_COLE] =
     {
 #line 3547
         .trainerName = _("COLE"),
@@ -8786,7 +8786,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3559
-    [TRAINER_JEFF] =
+    [DIFFICULTY_NORMAL][TRAINER_JEFF] =
     {
 #line 3560
         .trainerName = _("JEFF"),
@@ -8829,7 +8829,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3576
-    [TRAINER_AXLE] =
+    [DIFFICULTY_NORMAL][TRAINER_AXLE] =
     {
 #line 3577
         .trainerName = _("AXLE"),
@@ -8861,7 +8861,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3589
-    [TRAINER_JACE] =
+    [DIFFICULTY_NORMAL][TRAINER_JACE] =
     {
 #line 3590
         .trainerName = _("JACE"),
@@ -8893,7 +8893,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3602
-    [TRAINER_KEEGAN] =
+    [DIFFICULTY_NORMAL][TRAINER_KEEGAN] =
     {
 #line 3603
         .trainerName = _("KEEGAN"),
@@ -8925,7 +8925,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3615
-    [TRAINER_BERNIE_1] =
+    [DIFFICULTY_NORMAL][TRAINER_BERNIE_1] =
     {
 #line 3616
         .trainerName = _("BERNIE"),
@@ -8968,7 +8968,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3632
-    [TRAINER_BERNIE_2] =
+    [DIFFICULTY_NORMAL][TRAINER_BERNIE_2] =
     {
 #line 3633
         .trainerName = _("BERNIE"),
@@ -9011,7 +9011,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3649
-    [TRAINER_BERNIE_3] =
+    [DIFFICULTY_NORMAL][TRAINER_BERNIE_3] =
     {
 #line 3650
         .trainerName = _("BERNIE"),
@@ -9054,7 +9054,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3666
-    [TRAINER_BERNIE_4] =
+    [DIFFICULTY_NORMAL][TRAINER_BERNIE_4] =
     {
 #line 3667
         .trainerName = _("BERNIE"),
@@ -9097,7 +9097,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3683
-    [TRAINER_BERNIE_5] =
+    [DIFFICULTY_NORMAL][TRAINER_BERNIE_5] =
     {
 #line 3684
         .trainerName = _("BERNIE"),
@@ -9140,7 +9140,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3700
-    [TRAINER_DREW] =
+    [DIFFICULTY_NORMAL][TRAINER_DREW] =
     {
 #line 3701
         .trainerName = _("DREW"),
@@ -9179,7 +9179,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3717
-    [TRAINER_BEAU] =
+    [DIFFICULTY_NORMAL][TRAINER_BEAU] =
     {
 #line 3718
         .trainerName = _("BEAU"),
@@ -9254,7 +9254,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3750
-    [TRAINER_LARRY] =
+    [DIFFICULTY_NORMAL][TRAINER_LARRY] =
     {
 #line 3751
         .trainerName = _("LARRY"),
@@ -9286,7 +9286,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3763
-    [TRAINER_SHANE] =
+    [DIFFICULTY_NORMAL][TRAINER_SHANE] =
     {
 #line 3764
         .trainerName = _("SHANE"),
@@ -9329,7 +9329,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3780
-    [TRAINER_JUSTIN] =
+    [DIFFICULTY_NORMAL][TRAINER_JUSTIN] =
     {
 #line 3781
         .trainerName = _("JUSTIN"),
@@ -9361,7 +9361,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3793
-    [TRAINER_ETHAN_1] =
+    [DIFFICULTY_NORMAL][TRAINER_ETHAN_1] =
     {
 #line 3794
         .trainerName = _("ETHAN"),
@@ -9404,7 +9404,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3810
-    [TRAINER_AUTUMN] =
+    [DIFFICULTY_NORMAL][TRAINER_AUTUMN] =
     {
 #line 3811
         .trainerName = _("AUTUMN"),
@@ -9438,7 +9438,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3823
-    [TRAINER_TRAVIS] =
+    [DIFFICULTY_NORMAL][TRAINER_TRAVIS] =
     {
 #line 3824
         .trainerName = _("TRAVIS"),
@@ -9470,7 +9470,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3836
-    [TRAINER_ETHAN_2] =
+    [DIFFICULTY_NORMAL][TRAINER_ETHAN_2] =
     {
 #line 3837
         .trainerName = _("ETHAN"),
@@ -9513,7 +9513,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3853
-    [TRAINER_ETHAN_3] =
+    [DIFFICULTY_NORMAL][TRAINER_ETHAN_3] =
     {
 #line 3854
         .trainerName = _("ETHAN"),
@@ -9556,7 +9556,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3870
-    [TRAINER_ETHAN_4] =
+    [DIFFICULTY_NORMAL][TRAINER_ETHAN_4] =
     {
 #line 3871
         .trainerName = _("ETHAN"),
@@ -9610,7 +9610,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3891
-    [TRAINER_ETHAN_5] =
+    [DIFFICULTY_NORMAL][TRAINER_ETHAN_5] =
     {
 #line 3892
         .trainerName = _("ETHAN"),
@@ -9664,7 +9664,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3912
-    [TRAINER_BRENT] =
+    [DIFFICULTY_NORMAL][TRAINER_BRENT] =
     {
 #line 3913
         .trainerName = _("BRENT"),
@@ -9696,7 +9696,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3925
-    [TRAINER_DONALD] =
+    [DIFFICULTY_NORMAL][TRAINER_DONALD] =
     {
 #line 3926
         .trainerName = _("DONALD"),
@@ -9750,7 +9750,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3946
-    [TRAINER_TAYLOR] =
+    [DIFFICULTY_NORMAL][TRAINER_TAYLOR] =
     {
 #line 3947
         .trainerName = _("TAYLOR"),
@@ -9804,7 +9804,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3967
-    [TRAINER_JEFFREY_1] =
+    [DIFFICULTY_NORMAL][TRAINER_JEFFREY_1] =
     {
 #line 3968
         .trainerName = _("JEFFREY"),
@@ -9858,7 +9858,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 3988
-    [TRAINER_DEREK] =
+    [DIFFICULTY_NORMAL][TRAINER_DEREK] =
     {
 #line 3989
         .trainerName = _("DEREK"),
@@ -9901,7 +9901,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4005
-    [TRAINER_JEFFREY_2] =
+    [DIFFICULTY_NORMAL][TRAINER_JEFFREY_2] =
     {
 #line 4006
         .trainerName = _("JEFFREY"),
@@ -9955,7 +9955,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4026
-    [TRAINER_JEFFREY_3] =
+    [DIFFICULTY_NORMAL][TRAINER_JEFFREY_3] =
     {
 #line 4027
         .trainerName = _("JEFFREY"),
@@ -10009,7 +10009,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4047
-    [TRAINER_JEFFREY_4] =
+    [DIFFICULTY_NORMAL][TRAINER_JEFFREY_4] =
     {
 #line 4048
         .trainerName = _("JEFFREY"),
@@ -10074,7 +10074,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4072
-    [TRAINER_JEFFREY_5] =
+    [DIFFICULTY_NORMAL][TRAINER_JEFFREY_5] =
     {
 #line 4073
         .trainerName = _("JEFFREY"),
@@ -10152,7 +10152,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4101
-    [TRAINER_EDWARD] =
+    [DIFFICULTY_NORMAL][TRAINER_EDWARD] =
     {
 #line 4102
         .trainerName = _("EDWARD"),
@@ -10188,7 +10188,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4115
-    [TRAINER_PRESTON] =
+    [DIFFICULTY_NORMAL][TRAINER_PRESTON] =
     {
 #line 4116
         .trainerName = _("PRESTON"),
@@ -10220,7 +10220,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4128
-    [TRAINER_VIRGIL] =
+    [DIFFICULTY_NORMAL][TRAINER_VIRGIL] =
     {
 #line 4129
         .trainerName = _("VIRGIL"),
@@ -10252,7 +10252,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4141
-    [TRAINER_BLAKE] =
+    [DIFFICULTY_NORMAL][TRAINER_BLAKE] =
     {
 #line 4142
         .trainerName = _("BLAKE"),
@@ -10284,7 +10284,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4154
-    [TRAINER_WILLIAM] =
+    [DIFFICULTY_NORMAL][TRAINER_WILLIAM] =
     {
 #line 4155
         .trainerName = _("WILLIAM"),
@@ -10338,7 +10338,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4175
-    [TRAINER_JOSHUA] =
+    [DIFFICULTY_NORMAL][TRAINER_JOSHUA] =
     {
 #line 4176
         .trainerName = _("JOSHUA"),
@@ -10381,7 +10381,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4192
-    [TRAINER_CAMERON_1] =
+    [DIFFICULTY_NORMAL][TRAINER_CAMERON_1] =
     {
 #line 4193
         .trainerName = _("CAMERON"),
@@ -10413,7 +10413,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4205
-    [TRAINER_CAMERON_2] =
+    [DIFFICULTY_NORMAL][TRAINER_CAMERON_2] =
     {
 #line 4206
         .trainerName = _("CAMERON"),
@@ -10456,7 +10456,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4222
-    [TRAINER_CAMERON_3] =
+    [DIFFICULTY_NORMAL][TRAINER_CAMERON_3] =
     {
 #line 4223
         .trainerName = _("CAMERON"),
@@ -10499,7 +10499,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4239
-    [TRAINER_CAMERON_4] =
+    [DIFFICULTY_NORMAL][TRAINER_CAMERON_4] =
     {
 #line 4240
         .trainerName = _("CAMERON"),
@@ -10542,7 +10542,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4256
-    [TRAINER_CAMERON_5] =
+    [DIFFICULTY_NORMAL][TRAINER_CAMERON_5] =
     {
 #line 4257
         .trainerName = _("CAMERON"),
@@ -10585,7 +10585,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4273
-    [TRAINER_JACLYN] =
+    [DIFFICULTY_NORMAL][TRAINER_JACLYN] =
     {
 #line 4274
         .trainerName = _("JACLYN"),
@@ -10623,7 +10623,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4287
-    [TRAINER_HANNAH] =
+    [DIFFICULTY_NORMAL][TRAINER_HANNAH] =
     {
 #line 4288
         .trainerName = _("HANNAH"),
@@ -10657,7 +10657,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4300
-    [TRAINER_SAMANTHA] =
+    [DIFFICULTY_NORMAL][TRAINER_SAMANTHA] =
     {
 #line 4301
         .trainerName = _("SAMANTHA"),
@@ -10691,7 +10691,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4313
-    [TRAINER_MAURA] =
+    [DIFFICULTY_NORMAL][TRAINER_MAURA] =
     {
 #line 4314
         .trainerName = _("MAURA"),
@@ -10725,7 +10725,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4326
-    [TRAINER_KAYLA] =
+    [DIFFICULTY_NORMAL][TRAINER_KAYLA] =
     {
 #line 4327
         .trainerName = _("KAYLA"),
@@ -10781,7 +10781,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4347
-    [TRAINER_ALEXIS] =
+    [DIFFICULTY_NORMAL][TRAINER_ALEXIS] =
     {
 #line 4348
         .trainerName = _("ALEXIS"),
@@ -10826,7 +10826,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4364
-    [TRAINER_JACKI_1] =
+    [DIFFICULTY_NORMAL][TRAINER_JACKI_1] =
     {
 #line 4365
         .trainerName = _("JACKI"),
@@ -10871,7 +10871,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4381
-    [TRAINER_JACKI_2] =
+    [DIFFICULTY_NORMAL][TRAINER_JACKI_2] =
     {
 #line 4382
         .trainerName = _("JACKI"),
@@ -10916,7 +10916,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4398
-    [TRAINER_JACKI_3] =
+    [DIFFICULTY_NORMAL][TRAINER_JACKI_3] =
     {
 #line 4399
         .trainerName = _("JACKI"),
@@ -10961,7 +10961,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4415
-    [TRAINER_JACKI_4] =
+    [DIFFICULTY_NORMAL][TRAINER_JACKI_4] =
     {
 #line 4416
         .trainerName = _("JACKI"),
@@ -11006,7 +11006,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4432
-    [TRAINER_JACKI_5] =
+    [DIFFICULTY_NORMAL][TRAINER_JACKI_5] =
     {
 #line 4433
         .trainerName = _("JACKI"),
@@ -11051,7 +11051,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4449
-    [TRAINER_WALTER_1] =
+    [DIFFICULTY_NORMAL][TRAINER_WALTER_1] =
     {
 #line 4450
         .trainerName = _("WALTER"),
@@ -11083,7 +11083,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4462
-    [TRAINER_MICAH] =
+    [DIFFICULTY_NORMAL][TRAINER_MICAH] =
     {
 #line 4463
         .trainerName = _("MICAH"),
@@ -11126,7 +11126,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4479
-    [TRAINER_THOMAS] =
+    [DIFFICULTY_NORMAL][TRAINER_THOMAS] =
     {
 #line 4480
         .trainerName = _("THOMAS"),
@@ -11158,7 +11158,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4492
-    [TRAINER_WALTER_2] =
+    [DIFFICULTY_NORMAL][TRAINER_WALTER_2] =
     {
 #line 4493
         .trainerName = _("WALTER"),
@@ -11190,7 +11190,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4505
-    [TRAINER_WALTER_3] =
+    [DIFFICULTY_NORMAL][TRAINER_WALTER_3] =
     {
 #line 4506
         .trainerName = _("WALTER"),
@@ -11247,7 +11247,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4530
-    [TRAINER_WALTER_4] =
+    [DIFFICULTY_NORMAL][TRAINER_WALTER_4] =
     {
 #line 4531
         .trainerName = _("WALTER"),
@@ -11303,7 +11303,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4554
-    [TRAINER_WALTER_5] =
+    [DIFFICULTY_NORMAL][TRAINER_WALTER_5] =
     {
 #line 4555
         .trainerName = _("WALTER"),
@@ -11378,7 +11378,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4587
-    [TRAINER_SIDNEY] =
+    [DIFFICULTY_NORMAL][TRAINER_SIDNEY] =
     {
 #line 4588
         .trainerName = _("SIDNEY"),
@@ -11493,7 +11493,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4637
-    [TRAINER_PHOEBE] =
+    [DIFFICULTY_NORMAL][TRAINER_PHOEBE] =
     {
 #line 4638
         .trainerName = _("PHOEBE"),
@@ -11610,7 +11610,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4687
-    [TRAINER_GLACIA] =
+    [DIFFICULTY_NORMAL][TRAINER_GLACIA] =
     {
 #line 4688
         .trainerName = _("GLACIA"),
@@ -11727,7 +11727,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4737
-    [TRAINER_DRAKE] =
+    [DIFFICULTY_NORMAL][TRAINER_DRAKE] =
     {
 #line 4738
         .trainerName = _("DRAKE"),
@@ -11842,7 +11842,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4787
-    [TRAINER_ROXANNE_1] =
+    [DIFFICULTY_NORMAL][TRAINER_ROXANNE_1] =
     {
 #line 4788
         .trainerName = _("ROXANNE"),
@@ -11923,7 +11923,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4821
-    [TRAINER_BRAWLY_1] =
+    [DIFFICULTY_NORMAL][TRAINER_BRAWLY_1] =
     {
 #line 4822
         .trainerName = _("BRAWLY"),
@@ -12002,7 +12002,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4855
-    [TRAINER_WATTSON_1] =
+    [DIFFICULTY_NORMAL][TRAINER_WATTSON_1] =
     {
 #line 4856
         .trainerName = _("WATTSON"),
@@ -12099,7 +12099,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4897
-    [TRAINER_FLANNERY_1] =
+    [DIFFICULTY_NORMAL][TRAINER_FLANNERY_1] =
     {
 #line 4898
         .trainerName = _("FLANNERY"),
@@ -12198,7 +12198,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4939
-    [TRAINER_NORMAN_1] =
+    [DIFFICULTY_NORMAL][TRAINER_NORMAN_1] =
     {
 #line 4940
         .trainerName = _("NORMAN"),
@@ -12295,7 +12295,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 4981
-    [TRAINER_WINONA_1] =
+    [DIFFICULTY_NORMAL][TRAINER_WINONA_1] =
     {
 #line 4982
         .trainerName = _("WINONA"),
@@ -12412,7 +12412,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5031
-    [TRAINER_TATE_AND_LIZA_1] =
+    [DIFFICULTY_NORMAL][TRAINER_TATE_AND_LIZA_1] =
     {
 #line 5032
         .trainerName = _("TATE&LIZA"),
@@ -12511,7 +12511,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5073
-    [TRAINER_JUAN_1] =
+    [DIFFICULTY_NORMAL][TRAINER_JUAN_1] =
     {
 #line 5074
         .trainerName = _("JUAN"),
@@ -12626,7 +12626,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5123
-    [TRAINER_JERRY_1] =
+    [DIFFICULTY_NORMAL][TRAINER_JERRY_1] =
     {
 #line 5124
         .trainerName = _("JERRY"),
@@ -12658,7 +12658,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5136
-    [TRAINER_TED] =
+    [DIFFICULTY_NORMAL][TRAINER_TED] =
     {
 #line 5137
         .trainerName = _("TED"),
@@ -12690,7 +12690,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5149
-    [TRAINER_PAUL] =
+    [DIFFICULTY_NORMAL][TRAINER_PAUL] =
     {
 #line 5150
         .trainerName = _("PAUL"),
@@ -12744,7 +12744,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5170
-    [TRAINER_JERRY_2] =
+    [DIFFICULTY_NORMAL][TRAINER_JERRY_2] =
     {
 #line 5171
         .trainerName = _("JERRY"),
@@ -12787,7 +12787,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5187
-    [TRAINER_JERRY_3] =
+    [DIFFICULTY_NORMAL][TRAINER_JERRY_3] =
     {
 #line 5188
         .trainerName = _("JERRY"),
@@ -12830,7 +12830,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5204
-    [TRAINER_JERRY_4] =
+    [DIFFICULTY_NORMAL][TRAINER_JERRY_4] =
     {
 #line 5205
         .trainerName = _("JERRY"),
@@ -12873,7 +12873,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5221
-    [TRAINER_JERRY_5] =
+    [DIFFICULTY_NORMAL][TRAINER_JERRY_5] =
     {
 #line 5222
         .trainerName = _("JERRY"),
@@ -12927,7 +12927,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5242
-    [TRAINER_KAREN_1] =
+    [DIFFICULTY_NORMAL][TRAINER_KAREN_1] =
     {
 #line 5243
         .trainerName = _("KAREN"),
@@ -12961,7 +12961,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5255
-    [TRAINER_GEORGIA] =
+    [DIFFICULTY_NORMAL][TRAINER_GEORGIA] =
     {
 #line 5256
         .trainerName = _("GEORGIA"),
@@ -13006,7 +13006,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5272
-    [TRAINER_KAREN_2] =
+    [DIFFICULTY_NORMAL][TRAINER_KAREN_2] =
     {
 #line 5273
         .trainerName = _("KAREN"),
@@ -13051,7 +13051,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5289
-    [TRAINER_KAREN_3] =
+    [DIFFICULTY_NORMAL][TRAINER_KAREN_3] =
     {
 #line 5290
         .trainerName = _("KAREN"),
@@ -13096,7 +13096,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5306
-    [TRAINER_KAREN_4] =
+    [DIFFICULTY_NORMAL][TRAINER_KAREN_4] =
     {
 #line 5307
         .trainerName = _("KAREN"),
@@ -13141,7 +13141,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5323
-    [TRAINER_KAREN_5] =
+    [DIFFICULTY_NORMAL][TRAINER_KAREN_5] =
     {
 #line 5324
         .trainerName = _("KAREN"),
@@ -13186,7 +13186,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5340
-    [TRAINER_KATE_AND_JOY] =
+    [DIFFICULTY_NORMAL][TRAINER_KATE_AND_JOY] =
     {
 #line 5341
         .trainerName = _("KATE & JOY"),
@@ -13243,7 +13243,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5365
-    [TRAINER_ANNA_AND_MEG_1] =
+    [DIFFICULTY_NORMAL][TRAINER_ANNA_AND_MEG_1] =
     {
 #line 5366
         .trainerName = _("ANNA & MEG"),
@@ -13299,7 +13299,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5389
-    [TRAINER_ANNA_AND_MEG_2] =
+    [DIFFICULTY_NORMAL][TRAINER_ANNA_AND_MEG_2] =
     {
 #line 5390
         .trainerName = _("ANNA & MEG"),
@@ -13355,7 +13355,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5413
-    [TRAINER_ANNA_AND_MEG_3] =
+    [DIFFICULTY_NORMAL][TRAINER_ANNA_AND_MEG_3] =
     {
 #line 5414
         .trainerName = _("ANNA & MEG"),
@@ -13411,7 +13411,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5437
-    [TRAINER_ANNA_AND_MEG_4] =
+    [DIFFICULTY_NORMAL][TRAINER_ANNA_AND_MEG_4] =
     {
 #line 5438
         .trainerName = _("ANNA & MEG"),
@@ -13467,7 +13467,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5461
-    [TRAINER_ANNA_AND_MEG_5] =
+    [DIFFICULTY_NORMAL][TRAINER_ANNA_AND_MEG_5] =
     {
 #line 5462
         .trainerName = _("ANNA & MEG"),
@@ -13523,7 +13523,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5485
-    [TRAINER_VICTOR] =
+    [DIFFICULTY_NORMAL][TRAINER_VICTOR] =
     {
 #line 5486
         .trainerName = _("VICTOR"),
@@ -13570,7 +13570,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5502
-    [TRAINER_MIGUEL_1] =
+    [DIFFICULTY_NORMAL][TRAINER_MIGUEL_1] =
     {
 #line 5503
         .trainerName = _("MIGUEL"),
@@ -13604,7 +13604,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5515
-    [TRAINER_COLTON] =
+    [DIFFICULTY_NORMAL][TRAINER_COLTON] =
     {
 #line 5516
         .trainerName = _("COLTON"),
@@ -13745,7 +13745,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5572
-    [TRAINER_MIGUEL_2] =
+    [DIFFICULTY_NORMAL][TRAINER_MIGUEL_2] =
     {
 #line 5573
         .trainerName = _("MIGUEL"),
@@ -13779,7 +13779,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5585
-    [TRAINER_MIGUEL_3] =
+    [DIFFICULTY_NORMAL][TRAINER_MIGUEL_3] =
     {
 #line 5586
         .trainerName = _("MIGUEL"),
@@ -13813,7 +13813,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5598
-    [TRAINER_MIGUEL_4] =
+    [DIFFICULTY_NORMAL][TRAINER_MIGUEL_4] =
     {
 #line 5599
         .trainerName = _("MIGUEL"),
@@ -13847,7 +13847,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5611
-    [TRAINER_MIGUEL_5] =
+    [DIFFICULTY_NORMAL][TRAINER_MIGUEL_5] =
     {
 #line 5612
         .trainerName = _("MIGUEL"),
@@ -13881,7 +13881,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5624
-    [TRAINER_VICTORIA] =
+    [DIFFICULTY_NORMAL][TRAINER_VICTORIA] =
     {
 #line 5625
         .trainerName = _("VICTORIA"),
@@ -13917,7 +13917,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5637
-    [TRAINER_VANESSA] =
+    [DIFFICULTY_NORMAL][TRAINER_VANESSA] =
     {
 #line 5638
         .trainerName = _("VANESSA"),
@@ -13953,7 +13953,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5650
-    [TRAINER_BETHANY] =
+    [DIFFICULTY_NORMAL][TRAINER_BETHANY] =
     {
 #line 5651
         .trainerName = _("BETHANY"),
@@ -14015,7 +14015,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5671
-    [TRAINER_ISABEL_1] =
+    [DIFFICULTY_NORMAL][TRAINER_ISABEL_1] =
     {
 #line 5672
         .trainerName = _("ISABEL"),
@@ -14064,7 +14064,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5688
-    [TRAINER_ISABEL_2] =
+    [DIFFICULTY_NORMAL][TRAINER_ISABEL_2] =
     {
 #line 5689
         .trainerName = _("ISABEL"),
@@ -14113,7 +14113,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5705
-    [TRAINER_ISABEL_3] =
+    [DIFFICULTY_NORMAL][TRAINER_ISABEL_3] =
     {
 #line 5706
         .trainerName = _("ISABEL"),
@@ -14162,7 +14162,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5722
-    [TRAINER_ISABEL_4] =
+    [DIFFICULTY_NORMAL][TRAINER_ISABEL_4] =
     {
 #line 5723
         .trainerName = _("ISABEL"),
@@ -14211,7 +14211,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5739
-    [TRAINER_ISABEL_5] =
+    [DIFFICULTY_NORMAL][TRAINER_ISABEL_5] =
     {
 #line 5740
         .trainerName = _("ISABEL"),
@@ -14260,7 +14260,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5756
-    [TRAINER_TIMOTHY_1] =
+    [DIFFICULTY_NORMAL][TRAINER_TIMOTHY_1] =
     {
 #line 5757
         .trainerName = _("TIMOTHY"),
@@ -14292,7 +14292,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5769
-    [TRAINER_TIMOTHY_2] =
+    [DIFFICULTY_NORMAL][TRAINER_TIMOTHY_2] =
     {
 #line 5770
         .trainerName = _("TIMOTHY"),
@@ -14331,7 +14331,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5786
-    [TRAINER_TIMOTHY_3] =
+    [DIFFICULTY_NORMAL][TRAINER_TIMOTHY_3] =
     {
 #line 5787
         .trainerName = _("TIMOTHY"),
@@ -14370,7 +14370,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5803
-    [TRAINER_TIMOTHY_4] =
+    [DIFFICULTY_NORMAL][TRAINER_TIMOTHY_4] =
     {
 #line 5804
         .trainerName = _("TIMOTHY"),
@@ -14409,7 +14409,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5820
-    [TRAINER_TIMOTHY_5] =
+    [DIFFICULTY_NORMAL][TRAINER_TIMOTHY_5] =
     {
 #line 5821
         .trainerName = _("TIMOTHY"),
@@ -14448,7 +14448,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5837
-    [TRAINER_VICKY] =
+    [DIFFICULTY_NORMAL][TRAINER_VICKY] =
     {
 #line 5838
         .trainerName = _("VICKY"),
@@ -14489,7 +14489,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5854
-    [TRAINER_SHELBY_1] =
+    [DIFFICULTY_NORMAL][TRAINER_SHELBY_1] =
     {
 #line 5855
         .trainerName = _("SHELBY"),
@@ -14534,7 +14534,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5871
-    [TRAINER_SHELBY_2] =
+    [DIFFICULTY_NORMAL][TRAINER_SHELBY_2] =
     {
 #line 5872
         .trainerName = _("SHELBY"),
@@ -14579,7 +14579,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5888
-    [TRAINER_SHELBY_3] =
+    [DIFFICULTY_NORMAL][TRAINER_SHELBY_3] =
     {
 #line 5889
         .trainerName = _("SHELBY"),
@@ -14624,7 +14624,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5905
-    [TRAINER_SHELBY_4] =
+    [DIFFICULTY_NORMAL][TRAINER_SHELBY_4] =
     {
 #line 5906
         .trainerName = _("SHELBY"),
@@ -14669,7 +14669,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5922
-    [TRAINER_SHELBY_5] =
+    [DIFFICULTY_NORMAL][TRAINER_SHELBY_5] =
     {
 #line 5923
         .trainerName = _("SHELBY"),
@@ -14714,7 +14714,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5939
-    [TRAINER_CALVIN_1] =
+    [DIFFICULTY_NORMAL][TRAINER_CALVIN_1] =
     {
 #line 5940
         .trainerName = _("CALVIN"),
@@ -14748,7 +14748,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5953
-    [TRAINER_BILLY] =
+    [DIFFICULTY_NORMAL][TRAINER_BILLY] =
     {
 #line 5954
         .trainerName = _("BILLY"),
@@ -14791,7 +14791,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5970
-    [TRAINER_JOSH] =
+    [DIFFICULTY_NORMAL][TRAINER_JOSH] =
     {
 #line 5971
         .trainerName = _("JOSH"),
@@ -14827,7 +14827,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 5984
-    [TRAINER_TOMMY] =
+    [DIFFICULTY_NORMAL][TRAINER_TOMMY] =
     {
 #line 5985
         .trainerName = _("TOMMY"),
@@ -14870,7 +14870,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6001
-    [TRAINER_JOEY] =
+    [DIFFICULTY_NORMAL][TRAINER_JOEY] =
     {
 #line 6002
         .trainerName = _("JOEY"),
@@ -14902,7 +14902,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6014
-    [TRAINER_BEN] =
+    [DIFFICULTY_NORMAL][TRAINER_BEN] =
     {
 #line 6015
         .trainerName = _("BEN"),
@@ -14959,7 +14959,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6039
-    [TRAINER_QUINCY] =
+    [DIFFICULTY_NORMAL][TRAINER_QUINCY] =
     {
 #line 6040
         .trainerName = _("QUINCY"),
@@ -15018,7 +15018,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6065
-    [TRAINER_KATELYNN] =
+    [DIFFICULTY_NORMAL][TRAINER_KATELYNN] =
     {
 #line 6066
         .trainerName = _("KATELYNN"),
@@ -15079,7 +15079,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6091
-    [TRAINER_JAYLEN] =
+    [DIFFICULTY_NORMAL][TRAINER_JAYLEN] =
     {
 #line 6092
         .trainerName = _("JAYLEN"),
@@ -15111,7 +15111,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6104
-    [TRAINER_DILLON] =
+    [DIFFICULTY_NORMAL][TRAINER_DILLON] =
     {
 #line 6105
         .trainerName = _("DILLON"),
@@ -15143,7 +15143,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6117
-    [TRAINER_CALVIN_2] =
+    [DIFFICULTY_NORMAL][TRAINER_CALVIN_2] =
     {
 #line 6118
         .trainerName = _("CALVIN"),
@@ -15175,7 +15175,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6130
-    [TRAINER_CALVIN_3] =
+    [DIFFICULTY_NORMAL][TRAINER_CALVIN_3] =
     {
 #line 6131
         .trainerName = _("CALVIN"),
@@ -15218,7 +15218,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6147
-    [TRAINER_CALVIN_4] =
+    [DIFFICULTY_NORMAL][TRAINER_CALVIN_4] =
     {
 #line 6148
         .trainerName = _("CALVIN"),
@@ -15272,7 +15272,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6168
-    [TRAINER_CALVIN_5] =
+    [DIFFICULTY_NORMAL][TRAINER_CALVIN_5] =
     {
 #line 6169
         .trainerName = _("CALVIN"),
@@ -15326,7 +15326,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6189
-    [TRAINER_EDDIE] =
+    [DIFFICULTY_NORMAL][TRAINER_EDDIE] =
     {
 #line 6190
         .trainerName = _("EDDIE"),
@@ -15369,7 +15369,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6206
-    [TRAINER_ALLEN] =
+    [DIFFICULTY_NORMAL][TRAINER_ALLEN] =
     {
 #line 6207
         .trainerName = _("ALLEN"),
@@ -15412,7 +15412,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6223
-    [TRAINER_TIMMY] =
+    [DIFFICULTY_NORMAL][TRAINER_TIMMY] =
     {
 #line 6224
         .trainerName = _("TIMMY"),
@@ -15455,7 +15455,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6240
-    [TRAINER_WALLACE] =
+    [DIFFICULTY_NORMAL][TRAINER_WALLACE] =
     {
 #line 6241
         .trainerName = _("WALLACE"),
@@ -15588,7 +15588,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6298
-    [TRAINER_ANDREW] =
+    [DIFFICULTY_NORMAL][TRAINER_ANDREW] =
     {
 #line 6299
         .trainerName = _("ANDREW"),
@@ -15642,7 +15642,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6319
-    [TRAINER_IVAN] =
+    [DIFFICULTY_NORMAL][TRAINER_IVAN] =
     {
 #line 6320
         .trainerName = _("IVAN"),
@@ -15696,7 +15696,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6340
-    [TRAINER_CLAUDE] =
+    [DIFFICULTY_NORMAL][TRAINER_CLAUDE] =
     {
 #line 6341
         .trainerName = _("CLAUDE"),
@@ -15750,7 +15750,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6361
-    [TRAINER_ELLIOT_1] =
+    [DIFFICULTY_NORMAL][TRAINER_ELLIOT_1] =
     {
 #line 6362
         .trainerName = _("ELLIOT"),
@@ -15804,7 +15804,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6382
-    [TRAINER_NED] =
+    [DIFFICULTY_NORMAL][TRAINER_NED] =
     {
 #line 6383
         .trainerName = _("NED"),
@@ -15836,7 +15836,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6395
-    [TRAINER_DALE] =
+    [DIFFICULTY_NORMAL][TRAINER_DALE] =
     {
 #line 6396
         .trainerName = _("DALE"),
@@ -15901,7 +15901,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6420
-    [TRAINER_NOLAN] =
+    [DIFFICULTY_NORMAL][TRAINER_NOLAN] =
     {
 #line 6421
         .trainerName = _("NOLAN"),
@@ -15933,7 +15933,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6433
-    [TRAINER_BARNY] =
+    [DIFFICULTY_NORMAL][TRAINER_BARNY] =
     {
 #line 6434
         .trainerName = _("BARNY"),
@@ -15976,7 +15976,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6450
-    [TRAINER_WADE] =
+    [DIFFICULTY_NORMAL][TRAINER_WADE] =
     {
 #line 6451
         .trainerName = _("WADE"),
@@ -16008,7 +16008,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6463
-    [TRAINER_CARTER] =
+    [DIFFICULTY_NORMAL][TRAINER_CARTER] =
     {
 #line 6464
         .trainerName = _("CARTER"),
@@ -16051,7 +16051,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6480
-    [TRAINER_ELLIOT_2] =
+    [DIFFICULTY_NORMAL][TRAINER_ELLIOT_2] =
     {
 #line 6481
         .trainerName = _("ELLIOT"),
@@ -16105,7 +16105,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6501
-    [TRAINER_ELLIOT_3] =
+    [DIFFICULTY_NORMAL][TRAINER_ELLIOT_3] =
     {
 #line 6502
         .trainerName = _("ELLIOT"),
@@ -16170,7 +16170,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6526
-    [TRAINER_ELLIOT_4] =
+    [DIFFICULTY_NORMAL][TRAINER_ELLIOT_4] =
     {
 #line 6527
         .trainerName = _("ELLIOT"),
@@ -16235,7 +16235,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6551
-    [TRAINER_ELLIOT_5] =
+    [DIFFICULTY_NORMAL][TRAINER_ELLIOT_5] =
     {
 #line 6552
         .trainerName = _("ELLIOT"),
@@ -16300,7 +16300,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6576
-    [TRAINER_RONALD] =
+    [DIFFICULTY_NORMAL][TRAINER_RONALD] =
     {
 #line 6577
         .trainerName = _("RONALD"),
@@ -16387,7 +16387,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6609
-    [TRAINER_JACOB] =
+    [DIFFICULTY_NORMAL][TRAINER_JACOB] =
     {
 #line 6610
         .trainerName = _("JACOB"),
@@ -16441,7 +16441,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6630
-    [TRAINER_ANTHONY] =
+    [DIFFICULTY_NORMAL][TRAINER_ANTHONY] =
     {
 #line 6631
         .trainerName = _("ANTHONY"),
@@ -16484,7 +16484,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6647
-    [TRAINER_BENJAMIN_1] =
+    [DIFFICULTY_NORMAL][TRAINER_BENJAMIN_1] =
     {
 #line 6648
         .trainerName = _("BENJAMIN"),
@@ -16516,7 +16516,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6660
-    [TRAINER_BENJAMIN_2] =
+    [DIFFICULTY_NORMAL][TRAINER_BENJAMIN_2] =
     {
 #line 6661
         .trainerName = _("BENJAMIN"),
@@ -16548,7 +16548,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6673
-    [TRAINER_BENJAMIN_3] =
+    [DIFFICULTY_NORMAL][TRAINER_BENJAMIN_3] =
     {
 #line 6674
         .trainerName = _("BENJAMIN"),
@@ -16580,7 +16580,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6686
-    [TRAINER_BENJAMIN_4] =
+    [DIFFICULTY_NORMAL][TRAINER_BENJAMIN_4] =
     {
 #line 6687
         .trainerName = _("BENJAMIN"),
@@ -16612,7 +16612,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6699
-    [TRAINER_BENJAMIN_5] =
+    [DIFFICULTY_NORMAL][TRAINER_BENJAMIN_5] =
     {
 #line 6700
         .trainerName = _("BENJAMIN"),
@@ -16644,7 +16644,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6712
-    [TRAINER_ABIGAIL_1] =
+    [DIFFICULTY_NORMAL][TRAINER_ABIGAIL_1] =
     {
 #line 6713
         .trainerName = _("ABIGAIL"),
@@ -16678,7 +16678,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6725
-    [TRAINER_JASMINE] =
+    [DIFFICULTY_NORMAL][TRAINER_JASMINE] =
     {
 #line 6726
         .trainerName = _("JASMINE"),
@@ -16734,7 +16734,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6746
-    [TRAINER_ABIGAIL_2] =
+    [DIFFICULTY_NORMAL][TRAINER_ABIGAIL_2] =
     {
 #line 6747
         .trainerName = _("ABIGAIL"),
@@ -16768,7 +16768,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6759
-    [TRAINER_ABIGAIL_3] =
+    [DIFFICULTY_NORMAL][TRAINER_ABIGAIL_3] =
     {
 #line 6760
         .trainerName = _("ABIGAIL"),
@@ -16802,7 +16802,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6772
-    [TRAINER_ABIGAIL_4] =
+    [DIFFICULTY_NORMAL][TRAINER_ABIGAIL_4] =
     {
 #line 6773
         .trainerName = _("ABIGAIL"),
@@ -16836,7 +16836,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6785
-    [TRAINER_ABIGAIL_5] =
+    [DIFFICULTY_NORMAL][TRAINER_ABIGAIL_5] =
     {
 #line 6786
         .trainerName = _("ABIGAIL"),
@@ -16870,7 +16870,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6798
-    [TRAINER_DYLAN_1] =
+    [DIFFICULTY_NORMAL][TRAINER_DYLAN_1] =
     {
 #line 6799
         .trainerName = _("DYLAN"),
@@ -16902,7 +16902,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6811
-    [TRAINER_DYLAN_2] =
+    [DIFFICULTY_NORMAL][TRAINER_DYLAN_2] =
     {
 #line 6812
         .trainerName = _("DYLAN"),
@@ -16934,7 +16934,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6824
-    [TRAINER_DYLAN_3] =
+    [DIFFICULTY_NORMAL][TRAINER_DYLAN_3] =
     {
 #line 6825
         .trainerName = _("DYLAN"),
@@ -16966,7 +16966,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6837
-    [TRAINER_DYLAN_4] =
+    [DIFFICULTY_NORMAL][TRAINER_DYLAN_4] =
     {
 #line 6838
         .trainerName = _("DYLAN"),
@@ -16998,7 +16998,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6850
-    [TRAINER_DYLAN_5] =
+    [DIFFICULTY_NORMAL][TRAINER_DYLAN_5] =
     {
 #line 6851
         .trainerName = _("DYLAN"),
@@ -17030,7 +17030,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6863
-    [TRAINER_MARIA_1] =
+    [DIFFICULTY_NORMAL][TRAINER_MARIA_1] =
     {
 #line 6864
         .trainerName = _("MARIA"),
@@ -17064,7 +17064,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6876
-    [TRAINER_MARIA_2] =
+    [DIFFICULTY_NORMAL][TRAINER_MARIA_2] =
     {
 #line 6877
         .trainerName = _("MARIA"),
@@ -17098,7 +17098,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6889
-    [TRAINER_MARIA_3] =
+    [DIFFICULTY_NORMAL][TRAINER_MARIA_3] =
     {
 #line 6890
         .trainerName = _("MARIA"),
@@ -17132,7 +17132,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6902
-    [TRAINER_MARIA_4] =
+    [DIFFICULTY_NORMAL][TRAINER_MARIA_4] =
     {
 #line 6903
         .trainerName = _("MARIA"),
@@ -17166,7 +17166,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6915
-    [TRAINER_MARIA_5] =
+    [DIFFICULTY_NORMAL][TRAINER_MARIA_5] =
     {
 #line 6916
         .trainerName = _("MARIA"),
@@ -17200,7 +17200,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6928
-    [TRAINER_CAMDEN] =
+    [DIFFICULTY_NORMAL][TRAINER_CAMDEN] =
     {
 #line 6929
         .trainerName = _("CAMDEN"),
@@ -17243,7 +17243,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6945
-    [TRAINER_DEMETRIUS] =
+    [DIFFICULTY_NORMAL][TRAINER_DEMETRIUS] =
     {
 #line 6946
         .trainerName = _("DEMETRIUS"),
@@ -17286,7 +17286,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6962
-    [TRAINER_ISAIAH_1] =
+    [DIFFICULTY_NORMAL][TRAINER_ISAIAH_1] =
     {
 #line 6963
         .trainerName = _("ISAIAH"),
@@ -17318,7 +17318,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6975
-    [TRAINER_PABLO_1] =
+    [DIFFICULTY_NORMAL][TRAINER_PABLO_1] =
     {
 #line 6976
         .trainerName = _("PABLO"),
@@ -17361,7 +17361,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 6992
-    [TRAINER_CHASE] =
+    [DIFFICULTY_NORMAL][TRAINER_CHASE] =
     {
 #line 6993
         .trainerName = _("CHASE"),
@@ -17404,7 +17404,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7009
-    [TRAINER_ISAIAH_2] =
+    [DIFFICULTY_NORMAL][TRAINER_ISAIAH_2] =
     {
 #line 7010
         .trainerName = _("ISAIAH"),
@@ -17436,7 +17436,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7022
-    [TRAINER_ISAIAH_3] =
+    [DIFFICULTY_NORMAL][TRAINER_ISAIAH_3] =
     {
 #line 7023
         .trainerName = _("ISAIAH"),
@@ -17468,7 +17468,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7035
-    [TRAINER_ISAIAH_4] =
+    [DIFFICULTY_NORMAL][TRAINER_ISAIAH_4] =
     {
 #line 7036
         .trainerName = _("ISAIAH"),
@@ -17500,7 +17500,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7048
-    [TRAINER_ISAIAH_5] =
+    [DIFFICULTY_NORMAL][TRAINER_ISAIAH_5] =
     {
 #line 7049
         .trainerName = _("ISAIAH"),
@@ -17532,7 +17532,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7061
-    [TRAINER_ISOBEL] =
+    [DIFFICULTY_NORMAL][TRAINER_ISOBEL] =
     {
 #line 7062
         .trainerName = _("ISOBEL"),
@@ -17566,7 +17566,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7074
-    [TRAINER_DONNY] =
+    [DIFFICULTY_NORMAL][TRAINER_DONNY] =
     {
 #line 7075
         .trainerName = _("DONNY"),
@@ -17611,7 +17611,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7091
-    [TRAINER_TALIA] =
+    [DIFFICULTY_NORMAL][TRAINER_TALIA] =
     {
 #line 7092
         .trainerName = _("TALIA"),
@@ -17645,7 +17645,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7104
-    [TRAINER_KATELYN_1] =
+    [DIFFICULTY_NORMAL][TRAINER_KATELYN_1] =
     {
 #line 7105
         .trainerName = _("KATELYN"),
@@ -17679,7 +17679,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7117
-    [TRAINER_ALLISON] =
+    [DIFFICULTY_NORMAL][TRAINER_ALLISON] =
     {
 #line 7118
         .trainerName = _("ALLISON"),
@@ -17724,7 +17724,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7134
-    [TRAINER_KATELYN_2] =
+    [DIFFICULTY_NORMAL][TRAINER_KATELYN_2] =
     {
 #line 7135
         .trainerName = _("KATELYN"),
@@ -17758,7 +17758,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7147
-    [TRAINER_KATELYN_3] =
+    [DIFFICULTY_NORMAL][TRAINER_KATELYN_3] =
     {
 #line 7148
         .trainerName = _("KATELYN"),
@@ -17792,7 +17792,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7160
-    [TRAINER_KATELYN_4] =
+    [DIFFICULTY_NORMAL][TRAINER_KATELYN_4] =
     {
 #line 7161
         .trainerName = _("KATELYN"),
@@ -17826,7 +17826,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7173
-    [TRAINER_KATELYN_5] =
+    [DIFFICULTY_NORMAL][TRAINER_KATELYN_5] =
     {
 #line 7174
         .trainerName = _("KATELYN"),
@@ -17860,7 +17860,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7186
-    [TRAINER_NICOLAS_1] =
+    [DIFFICULTY_NORMAL][TRAINER_NICOLAS_1] =
     {
 #line 7187
         .trainerName = _("NICOLAS"),
@@ -17903,7 +17903,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7203
-    [TRAINER_NICOLAS_2] =
+    [DIFFICULTY_NORMAL][TRAINER_NICOLAS_2] =
     {
 #line 7204
         .trainerName = _("NICOLAS"),
@@ -17946,7 +17946,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7220
-    [TRAINER_NICOLAS_3] =
+    [DIFFICULTY_NORMAL][TRAINER_NICOLAS_3] =
     {
 #line 7221
         .trainerName = _("NICOLAS"),
@@ -17989,7 +17989,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7237
-    [TRAINER_NICOLAS_4] =
+    [DIFFICULTY_NORMAL][TRAINER_NICOLAS_4] =
     {
 #line 7238
         .trainerName = _("NICOLAS"),
@@ -18043,7 +18043,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7258
-    [TRAINER_NICOLAS_5] =
+    [DIFFICULTY_NORMAL][TRAINER_NICOLAS_5] =
     {
 #line 7259
         .trainerName = _("NICOLAS"),
@@ -18099,7 +18099,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7279
-    [TRAINER_AARON] =
+    [DIFFICULTY_NORMAL][TRAINER_AARON] =
     {
 #line 7280
         .trainerName = _("AARON"),
@@ -18138,7 +18138,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7296
-    [TRAINER_PERRY] =
+    [DIFFICULTY_NORMAL][TRAINER_PERRY] =
     {
 #line 7297
         .trainerName = _("PERRY"),
@@ -18170,7 +18170,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7309
-    [TRAINER_HUGH] =
+    [DIFFICULTY_NORMAL][TRAINER_HUGH] =
     {
 #line 7310
         .trainerName = _("HUGH"),
@@ -18213,7 +18213,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7326
-    [TRAINER_PHIL] =
+    [DIFFICULTY_NORMAL][TRAINER_PHIL] =
     {
 #line 7327
         .trainerName = _("PHIL"),
@@ -18245,7 +18245,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7339
-    [TRAINER_JARED] =
+    [DIFFICULTY_NORMAL][TRAINER_JARED] =
     {
 #line 7340
         .trainerName = _("JARED"),
@@ -18299,7 +18299,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7360
-    [TRAINER_HUMBERTO] =
+    [DIFFICULTY_NORMAL][TRAINER_HUMBERTO] =
     {
 #line 7361
         .trainerName = _("HUMBERTO"),
@@ -18331,7 +18331,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7373
-    [TRAINER_PRESLEY] =
+    [DIFFICULTY_NORMAL][TRAINER_PRESLEY] =
     {
 #line 7374
         .trainerName = _("PRESLEY"),
@@ -18374,7 +18374,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7390
-    [TRAINER_EDWARDO] =
+    [DIFFICULTY_NORMAL][TRAINER_EDWARDO] =
     {
 #line 7391
         .trainerName = _("EDWARDO"),
@@ -18417,7 +18417,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7407
-    [TRAINER_COLIN] =
+    [DIFFICULTY_NORMAL][TRAINER_COLIN] =
     {
 #line 7408
         .trainerName = _("COLIN"),
@@ -18460,7 +18460,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7424
-    [TRAINER_ROBERT_1] =
+    [DIFFICULTY_NORMAL][TRAINER_ROBERT_1] =
     {
 #line 7425
         .trainerName = _("ROBERT"),
@@ -18492,7 +18492,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7437
-    [TRAINER_BENNY] =
+    [DIFFICULTY_NORMAL][TRAINER_BENNY] =
     {
 #line 7438
         .trainerName = _("BENNY"),
@@ -18546,7 +18546,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7458
-    [TRAINER_CHESTER] =
+    [DIFFICULTY_NORMAL][TRAINER_CHESTER] =
     {
 #line 7459
         .trainerName = _("CHESTER"),
@@ -18589,7 +18589,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7475
-    [TRAINER_ROBERT_2] =
+    [DIFFICULTY_NORMAL][TRAINER_ROBERT_2] =
     {
 #line 7476
         .trainerName = _("ROBERT"),
@@ -18632,7 +18632,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7492
-    [TRAINER_ROBERT_3] =
+    [DIFFICULTY_NORMAL][TRAINER_ROBERT_3] =
     {
 #line 7493
         .trainerName = _("ROBERT"),
@@ -18675,7 +18675,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7509
-    [TRAINER_ROBERT_4] =
+    [DIFFICULTY_NORMAL][TRAINER_ROBERT_4] =
     {
 #line 7510
         .trainerName = _("ROBERT"),
@@ -18718,7 +18718,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7526
-    [TRAINER_ROBERT_5] =
+    [DIFFICULTY_NORMAL][TRAINER_ROBERT_5] =
     {
 #line 7527
         .trainerName = _("ROBERT"),
@@ -18761,7 +18761,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7543
-    [TRAINER_ALEX] =
+    [DIFFICULTY_NORMAL][TRAINER_ALEX] =
     {
 #line 7544
         .trainerName = _("ALEX"),
@@ -18804,7 +18804,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7560
-    [TRAINER_BECK] =
+    [DIFFICULTY_NORMAL][TRAINER_BECK] =
     {
 #line 7561
         .trainerName = _("BECK"),
@@ -18836,7 +18836,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7573
-    [TRAINER_YASU] =
+    [DIFFICULTY_NORMAL][TRAINER_YASU] =
     {
 #line 7574
         .trainerName = _("YASU"),
@@ -18868,7 +18868,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7586
-    [TRAINER_TAKASHI] =
+    [DIFFICULTY_NORMAL][TRAINER_TAKASHI] =
     {
 #line 7587
         .trainerName = _("TAKASHI"),
@@ -18911,7 +18911,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7603
-    [TRAINER_DIANNE] =
+    [DIFFICULTY_NORMAL][TRAINER_DIANNE] =
     {
 #line 7604
         .trainerName = _("DIANNE"),
@@ -18966,7 +18966,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7624
-    [TRAINER_JANI] =
+    [DIFFICULTY_NORMAL][TRAINER_JANI] =
     {
 #line 7625
         .trainerName = _("JANI"),
@@ -18998,7 +18998,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7636
-    [TRAINER_LAO_1] =
+    [DIFFICULTY_NORMAL][TRAINER_LAO_1] =
     {
 #line 7637
         .trainerName = _("LAO"),
@@ -19071,7 +19071,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7668
-    [TRAINER_LUNG] =
+    [DIFFICULTY_NORMAL][TRAINER_LUNG] =
     {
 #line 7669
         .trainerName = _("LUNG"),
@@ -19112,7 +19112,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7684
-    [TRAINER_LAO_2] =
+    [DIFFICULTY_NORMAL][TRAINER_LAO_2] =
     {
 #line 7685
         .trainerName = _("LAO"),
@@ -19200,7 +19200,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7721
-    [TRAINER_LAO_3] =
+    [DIFFICULTY_NORMAL][TRAINER_LAO_3] =
     {
 #line 7722
         .trainerName = _("LAO"),
@@ -19288,7 +19288,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7758
-    [TRAINER_LAO_4] =
+    [DIFFICULTY_NORMAL][TRAINER_LAO_4] =
     {
 #line 7759
         .trainerName = _("LAO"),
@@ -19374,7 +19374,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7793
-    [TRAINER_LAO_5] =
+    [DIFFICULTY_NORMAL][TRAINER_LAO_5] =
     {
 #line 7794
         .trainerName = _("LAO"),
@@ -19464,7 +19464,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7830
-    [TRAINER_JOCELYN] =
+    [DIFFICULTY_NORMAL][TRAINER_JOCELYN] =
     {
 #line 7831
         .trainerName = _("JOCELYN"),
@@ -19498,7 +19498,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7843
-    [TRAINER_LAURA] =
+    [DIFFICULTY_NORMAL][TRAINER_LAURA] =
     {
 #line 7844
         .trainerName = _("LAURA"),
@@ -19532,7 +19532,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7856
-    [TRAINER_CYNDY_1] =
+    [DIFFICULTY_NORMAL][TRAINER_CYNDY_1] =
     {
 #line 7857
         .trainerName = _("CYNDY"),
@@ -19577,7 +19577,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7873
-    [TRAINER_CORA] =
+    [DIFFICULTY_NORMAL][TRAINER_CORA] =
     {
 #line 7874
         .trainerName = _("CORA"),
@@ -19611,7 +19611,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7886
-    [TRAINER_PAULA] =
+    [DIFFICULTY_NORMAL][TRAINER_PAULA] =
     {
 #line 7887
         .trainerName = _("PAULA"),
@@ -19645,7 +19645,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7899
-    [TRAINER_CYNDY_2] =
+    [DIFFICULTY_NORMAL][TRAINER_CYNDY_2] =
     {
 #line 7900
         .trainerName = _("CYNDY"),
@@ -19690,7 +19690,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7916
-    [TRAINER_CYNDY_3] =
+    [DIFFICULTY_NORMAL][TRAINER_CYNDY_3] =
     {
 #line 7917
         .trainerName = _("CYNDY"),
@@ -19735,7 +19735,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7933
-    [TRAINER_CYNDY_4] =
+    [DIFFICULTY_NORMAL][TRAINER_CYNDY_4] =
     {
 #line 7934
         .trainerName = _("CYNDY"),
@@ -19780,7 +19780,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7950
-    [TRAINER_CYNDY_5] =
+    [DIFFICULTY_NORMAL][TRAINER_CYNDY_5] =
     {
 #line 7951
         .trainerName = _("CYNDY"),
@@ -19825,7 +19825,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7967
-    [TRAINER_MADELINE_1] =
+    [DIFFICULTY_NORMAL][TRAINER_MADELINE_1] =
     {
 #line 7968
         .trainerName = _("MADELINE"),
@@ -19866,7 +19866,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 7984
-    [TRAINER_CLARISSA] =
+    [DIFFICULTY_NORMAL][TRAINER_CLARISSA] =
     {
 #line 7985
         .trainerName = _("CLARISSA"),
@@ -19911,7 +19911,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8001
-    [TRAINER_ANGELICA] =
+    [DIFFICULTY_NORMAL][TRAINER_ANGELICA] =
     {
 #line 8002
         .trainerName = _("ANGELICA"),
@@ -19952,7 +19952,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8018
-    [TRAINER_MADELINE_2] =
+    [DIFFICULTY_NORMAL][TRAINER_MADELINE_2] =
     {
 #line 8019
         .trainerName = _("MADELINE"),
@@ -19993,7 +19993,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8035
-    [TRAINER_MADELINE_3] =
+    [DIFFICULTY_NORMAL][TRAINER_MADELINE_3] =
     {
 #line 8036
         .trainerName = _("MADELINE"),
@@ -20034,7 +20034,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8052
-    [TRAINER_MADELINE_4] =
+    [DIFFICULTY_NORMAL][TRAINER_MADELINE_4] =
     {
 #line 8053
         .trainerName = _("MADELINE"),
@@ -20093,7 +20093,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8077
-    [TRAINER_MADELINE_5] =
+    [DIFFICULTY_NORMAL][TRAINER_MADELINE_5] =
     {
 #line 8078
         .trainerName = _("MADELINE"),
@@ -20152,7 +20152,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8102
-    [TRAINER_BEVERLY] =
+    [DIFFICULTY_NORMAL][TRAINER_BEVERLY] =
     {
 #line 8103
         .trainerName = _("BEVERLY"),
@@ -20197,7 +20197,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8119
-    [TRAINER_IMANI] =
+    [DIFFICULTY_NORMAL][TRAINER_IMANI] =
     {
 #line 8120
         .trainerName = _("IMANI"),
@@ -20231,7 +20231,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8132
-    [TRAINER_KYLA] =
+    [DIFFICULTY_NORMAL][TRAINER_KYLA] =
     {
 #line 8133
         .trainerName = _("KYLA"),
@@ -20265,7 +20265,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8145
-    [TRAINER_DENISE] =
+    [DIFFICULTY_NORMAL][TRAINER_DENISE] =
     {
 #line 8146
         .trainerName = _("DENISE"),
@@ -20310,7 +20310,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8162
-    [TRAINER_BETH] =
+    [DIFFICULTY_NORMAL][TRAINER_BETH] =
     {
 #line 8163
         .trainerName = _("BETH"),
@@ -20344,7 +20344,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8175
-    [TRAINER_TARA] =
+    [DIFFICULTY_NORMAL][TRAINER_TARA] =
     {
 #line 8176
         .trainerName = _("TARA"),
@@ -20389,7 +20389,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8192
-    [TRAINER_MISSY] =
+    [DIFFICULTY_NORMAL][TRAINER_MISSY] =
     {
 #line 8193
         .trainerName = _("MISSY"),
@@ -20423,7 +20423,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8205
-    [TRAINER_ALICE] =
+    [DIFFICULTY_NORMAL][TRAINER_ALICE] =
     {
 #line 8206
         .trainerName = _("ALICE"),
@@ -20479,7 +20479,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8226
-    [TRAINER_JENNY_1] =
+    [DIFFICULTY_NORMAL][TRAINER_JENNY_1] =
     {
 #line 8227
         .trainerName = _("JENNY"),
@@ -20513,7 +20513,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8239
-    [TRAINER_GRACE] =
+    [DIFFICULTY_NORMAL][TRAINER_GRACE] =
     {
 #line 8240
         .trainerName = _("GRACE"),
@@ -20547,7 +20547,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8252
-    [TRAINER_TANYA] =
+    [DIFFICULTY_NORMAL][TRAINER_TANYA] =
     {
 #line 8253
         .trainerName = _("TANYA"),
@@ -20581,7 +20581,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8265
-    [TRAINER_SHARON] =
+    [DIFFICULTY_NORMAL][TRAINER_SHARON] =
     {
 #line 8266
         .trainerName = _("SHARON"),
@@ -20615,7 +20615,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8278
-    [TRAINER_NIKKI] =
+    [DIFFICULTY_NORMAL][TRAINER_NIKKI] =
     {
 #line 8279
         .trainerName = _("NIKKI"),
@@ -20660,7 +20660,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8295
-    [TRAINER_BRENDA] =
+    [DIFFICULTY_NORMAL][TRAINER_BRENDA] =
     {
 #line 8296
         .trainerName = _("BRENDA"),
@@ -20694,7 +20694,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8308
-    [TRAINER_KATIE] =
+    [DIFFICULTY_NORMAL][TRAINER_KATIE] =
     {
 #line 8309
         .trainerName = _("KATIE"),
@@ -20739,7 +20739,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8325
-    [TRAINER_SUSIE] =
+    [DIFFICULTY_NORMAL][TRAINER_SUSIE] =
     {
 #line 8326
         .trainerName = _("SUSIE"),
@@ -20773,7 +20773,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8338
-    [TRAINER_KARA] =
+    [DIFFICULTY_NORMAL][TRAINER_KARA] =
     {
 #line 8339
         .trainerName = _("KARA"),
@@ -20807,7 +20807,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8351
-    [TRAINER_DANA] =
+    [DIFFICULTY_NORMAL][TRAINER_DANA] =
     {
 #line 8352
         .trainerName = _("DANA"),
@@ -20841,7 +20841,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8364
-    [TRAINER_SIENNA] =
+    [DIFFICULTY_NORMAL][TRAINER_SIENNA] =
     {
 #line 8365
         .trainerName = _("SIENNA"),
@@ -20886,7 +20886,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8381
-    [TRAINER_DEBRA] =
+    [DIFFICULTY_NORMAL][TRAINER_DEBRA] =
     {
 #line 8382
         .trainerName = _("DEBRA"),
@@ -20920,7 +20920,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8394
-    [TRAINER_LINDA] =
+    [DIFFICULTY_NORMAL][TRAINER_LINDA] =
     {
 #line 8395
         .trainerName = _("LINDA"),
@@ -20965,7 +20965,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8411
-    [TRAINER_KAYLEE] =
+    [DIFFICULTY_NORMAL][TRAINER_KAYLEE] =
     {
 #line 8412
         .trainerName = _("KAYLEE"),
@@ -21010,7 +21010,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8428
-    [TRAINER_LAUREL] =
+    [DIFFICULTY_NORMAL][TRAINER_LAUREL] =
     {
 #line 8429
         .trainerName = _("LAUREL"),
@@ -21055,7 +21055,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8445
-    [TRAINER_CARLEE] =
+    [DIFFICULTY_NORMAL][TRAINER_CARLEE] =
     {
 #line 8446
         .trainerName = _("CARLEE"),
@@ -21089,7 +21089,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8458
-    [TRAINER_JENNY_2] =
+    [DIFFICULTY_NORMAL][TRAINER_JENNY_2] =
     {
 #line 8459
         .trainerName = _("JENNY"),
@@ -21123,7 +21123,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8471
-    [TRAINER_JENNY_3] =
+    [DIFFICULTY_NORMAL][TRAINER_JENNY_3] =
     {
 #line 8472
         .trainerName = _("JENNY"),
@@ -21157,7 +21157,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8484
-    [TRAINER_JENNY_4] =
+    [DIFFICULTY_NORMAL][TRAINER_JENNY_4] =
     {
 #line 8485
         .trainerName = _("JENNY"),
@@ -21202,7 +21202,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8501
-    [TRAINER_JENNY_5] =
+    [DIFFICULTY_NORMAL][TRAINER_JENNY_5] =
     {
 #line 8502
         .trainerName = _("JENNY"),
@@ -21258,7 +21258,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8522
-    [TRAINER_HEIDI] =
+    [DIFFICULTY_NORMAL][TRAINER_HEIDI] =
     {
 #line 8523
         .trainerName = _("HEIDI"),
@@ -21317,7 +21317,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8547
-    [TRAINER_BECKY] =
+    [DIFFICULTY_NORMAL][TRAINER_BECKY] =
     {
 #line 8548
         .trainerName = _("BECKY"),
@@ -21376,7 +21376,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8572
-    [TRAINER_CAROL] =
+    [DIFFICULTY_NORMAL][TRAINER_CAROL] =
     {
 #line 8573
         .trainerName = _("CAROL"),
@@ -21421,7 +21421,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8589
-    [TRAINER_NANCY] =
+    [DIFFICULTY_NORMAL][TRAINER_NANCY] =
     {
 #line 8590
         .trainerName = _("NANCY"),
@@ -21466,7 +21466,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8606
-    [TRAINER_MARTHA] =
+    [DIFFICULTY_NORMAL][TRAINER_MARTHA] =
     {
 #line 8607
         .trainerName = _("MARTHA"),
@@ -21511,7 +21511,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8623
-    [TRAINER_DIANA_1] =
+    [DIFFICULTY_NORMAL][TRAINER_DIANA_1] =
     {
 #line 8624
         .trainerName = _("DIANA"),
@@ -21567,7 +21567,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8644
-    [TRAINER_CEDRIC] =
+    [DIFFICULTY_NORMAL][TRAINER_CEDRIC] =
     {
 #line 8645
         .trainerName = _("CEDRIC"),
@@ -21606,7 +21606,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8661
-    [TRAINER_IRENE] =
+    [DIFFICULTY_NORMAL][TRAINER_IRENE] =
     {
 #line 8662
         .trainerName = _("IRENE"),
@@ -21651,7 +21651,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8678
-    [TRAINER_DIANA_2] =
+    [DIFFICULTY_NORMAL][TRAINER_DIANA_2] =
     {
 #line 8679
         .trainerName = _("DIANA"),
@@ -21707,7 +21707,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8699
-    [TRAINER_DIANA_3] =
+    [DIFFICULTY_NORMAL][TRAINER_DIANA_3] =
     {
 #line 8700
         .trainerName = _("DIANA"),
@@ -21763,7 +21763,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8720
-    [TRAINER_DIANA_4] =
+    [DIFFICULTY_NORMAL][TRAINER_DIANA_4] =
     {
 #line 8721
         .trainerName = _("DIANA"),
@@ -21819,7 +21819,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8741
-    [TRAINER_DIANA_5] =
+    [DIFFICULTY_NORMAL][TRAINER_DIANA_5] =
     {
 #line 8742
         .trainerName = _("DIANA"),
@@ -21875,7 +21875,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8762
-    [TRAINER_AMY_AND_LIV_1] =
+    [DIFFICULTY_NORMAL][TRAINER_AMY_AND_LIV_1] =
     {
 #line 8763
         .trainerName = _("AMY & LIV"),
@@ -21918,7 +21918,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8779
-    [TRAINER_AMY_AND_LIV_2] =
+    [DIFFICULTY_NORMAL][TRAINER_AMY_AND_LIV_2] =
     {
 #line 8780
         .trainerName = _("AMY & LIV"),
@@ -21961,7 +21961,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8796
-    [TRAINER_GINA_AND_MIA_1] =
+    [DIFFICULTY_NORMAL][TRAINER_GINA_AND_MIA_1] =
     {
 #line 8797
         .trainerName = _("GINA & MIA"),
@@ -22004,7 +22004,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8813
-    [TRAINER_MIU_AND_YUKI] =
+    [DIFFICULTY_NORMAL][TRAINER_MIU_AND_YUKI] =
     {
 #line 8814
         .trainerName = _("MIU & YUKI"),
@@ -22047,7 +22047,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8830
-    [TRAINER_AMY_AND_LIV_3] =
+    [DIFFICULTY_NORMAL][TRAINER_AMY_AND_LIV_3] =
     {
 #line 8831
         .trainerName = _("AMY & LIV"),
@@ -22090,7 +22090,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8847
-    [TRAINER_GINA_AND_MIA_2] =
+    [DIFFICULTY_NORMAL][TRAINER_GINA_AND_MIA_2] =
     {
 #line 8848
         .trainerName = _("GINA & MIA"),
@@ -22143,7 +22143,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8868
-    [TRAINER_AMY_AND_LIV_4] =
+    [DIFFICULTY_NORMAL][TRAINER_AMY_AND_LIV_4] =
     {
 #line 8869
         .trainerName = _("AMY & LIV"),
@@ -22186,7 +22186,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8885
-    [TRAINER_AMY_AND_LIV_5] =
+    [DIFFICULTY_NORMAL][TRAINER_AMY_AND_LIV_5] =
     {
 #line 8886
         .trainerName = _("AMY & LIV"),
@@ -22243,7 +22243,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8910
-    [TRAINER_AMY_AND_LIV_6] =
+    [DIFFICULTY_NORMAL][TRAINER_AMY_AND_LIV_6] =
     {
 #line 8911
         .trainerName = _("AMY & LIV"),
@@ -22300,7 +22300,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8935
-    [TRAINER_HUEY] =
+    [DIFFICULTY_NORMAL][TRAINER_HUEY] =
     {
 #line 8936
         .trainerName = _("HUEY"),
@@ -22343,7 +22343,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8952
-    [TRAINER_EDMOND] =
+    [DIFFICULTY_NORMAL][TRAINER_EDMOND] =
     {
 #line 8953
         .trainerName = _("EDMOND"),
@@ -22375,7 +22375,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8965
-    [TRAINER_ERNEST_1] =
+    [DIFFICULTY_NORMAL][TRAINER_ERNEST_1] =
     {
 #line 8966
         .trainerName = _("ERNEST"),
@@ -22418,7 +22418,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 8982
-    [TRAINER_DWAYNE] =
+    [DIFFICULTY_NORMAL][TRAINER_DWAYNE] =
     {
 #line 8983
         .trainerName = _("DWAYNE"),
@@ -22472,7 +22472,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9003
-    [TRAINER_PHILLIP] =
+    [DIFFICULTY_NORMAL][TRAINER_PHILLIP] =
     {
 #line 9004
         .trainerName = _("PHILLIP"),
@@ -22515,7 +22515,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9020
-    [TRAINER_LEONARD] =
+    [DIFFICULTY_NORMAL][TRAINER_LEONARD] =
     {
 #line 9021
         .trainerName = _("LEONARD"),
@@ -22569,7 +22569,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9041
-    [TRAINER_DUNCAN] =
+    [DIFFICULTY_NORMAL][TRAINER_DUNCAN] =
     {
 #line 9042
         .trainerName = _("DUNCAN"),
@@ -22612,7 +22612,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9058
-    [TRAINER_ERNEST_2] =
+    [DIFFICULTY_NORMAL][TRAINER_ERNEST_2] =
     {
 #line 9059
         .trainerName = _("ERNEST"),
@@ -22666,7 +22666,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9079
-    [TRAINER_ERNEST_3] =
+    [DIFFICULTY_NORMAL][TRAINER_ERNEST_3] =
     {
 #line 9080
         .trainerName = _("ERNEST"),
@@ -22720,7 +22720,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9100
-    [TRAINER_ERNEST_4] =
+    [DIFFICULTY_NORMAL][TRAINER_ERNEST_4] =
     {
 #line 9101
         .trainerName = _("ERNEST"),
@@ -22774,7 +22774,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9121
-    [TRAINER_ERNEST_5] =
+    [DIFFICULTY_NORMAL][TRAINER_ERNEST_5] =
     {
 #line 9122
         .trainerName = _("ERNEST"),
@@ -22828,7 +22828,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9142
-    [TRAINER_ELI] =
+    [DIFFICULTY_NORMAL][TRAINER_ELI] =
     {
 #line 9143
         .trainerName = _("ELI"),
@@ -22860,7 +22860,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9155
-    [TRAINER_ANNIKA] =
+    [DIFFICULTY_NORMAL][TRAINER_ANNIKA] =
     {
 #line 9156
         .trainerName = _("ANNIKA"),
@@ -22923,7 +22923,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9180
-    [TRAINER_JAZMYN] =
+    [DIFFICULTY_NORMAL][TRAINER_JAZMYN] =
     {
 #line 9181
         .trainerName = _("JAZMYN"),
@@ -22959,7 +22959,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9194
-    [TRAINER_JONAS] =
+    [DIFFICULTY_NORMAL][TRAINER_JONAS] =
     {
 #line 9195
         .trainerName = _("JONAS"),
@@ -22998,7 +22998,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9211
-    [TRAINER_KAYLEY] =
+    [DIFFICULTY_NORMAL][TRAINER_KAYLEY] =
     {
 #line 9212
         .trainerName = _("KAYLEY"),
@@ -23039,7 +23039,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9228
-    [TRAINER_AURON] =
+    [DIFFICULTY_NORMAL][TRAINER_AURON] =
     {
 #line 9229
         .trainerName = _("AURON"),
@@ -23082,7 +23082,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9245
-    [TRAINER_KELVIN] =
+    [DIFFICULTY_NORMAL][TRAINER_KELVIN] =
     {
 #line 9246
         .trainerName = _("KELVIN"),
@@ -23125,7 +23125,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9262
-    [TRAINER_MARLEY] =
+    [DIFFICULTY_NORMAL][TRAINER_MARLEY] =
     {
 #line 9263
         .trainerName = _("MARLEY"),
@@ -23168,7 +23168,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9280
-    [TRAINER_REYNA] =
+    [DIFFICULTY_NORMAL][TRAINER_REYNA] =
     {
 #line 9281
         .trainerName = _("REYNA"),
@@ -23213,7 +23213,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9297
-    [TRAINER_HUDSON] =
+    [DIFFICULTY_NORMAL][TRAINER_HUDSON] =
     {
 #line 9298
         .trainerName = _("HUDSON"),
@@ -23245,7 +23245,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9310
-    [TRAINER_CONOR] =
+    [DIFFICULTY_NORMAL][TRAINER_CONOR] =
     {
 #line 9311
         .trainerName = _("CONOR"),
@@ -23288,7 +23288,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9327
-    [TRAINER_EDWIN_1] =
+    [DIFFICULTY_NORMAL][TRAINER_EDWIN_1] =
     {
 #line 9328
         .trainerName = _("EDWIN"),
@@ -23331,7 +23331,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9344
-    [TRAINER_HECTOR] =
+    [DIFFICULTY_NORMAL][TRAINER_HECTOR] =
     {
 #line 9345
         .trainerName = _("HECTOR"),
@@ -23374,7 +23374,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9361
-    [TRAINER_TABITHA_MOSSDEEP] =
+    [DIFFICULTY_NORMAL][TRAINER_TABITHA_MOSSDEEP] =
     {
 #line 9362
         .trainerName = _("TABITHA"),
@@ -23428,7 +23428,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9382
-    [TRAINER_EDWIN_2] =
+    [DIFFICULTY_NORMAL][TRAINER_EDWIN_2] =
     {
 #line 9383
         .trainerName = _("EDWIN"),
@@ -23471,7 +23471,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9399
-    [TRAINER_EDWIN_3] =
+    [DIFFICULTY_NORMAL][TRAINER_EDWIN_3] =
     {
 #line 9400
         .trainerName = _("EDWIN"),
@@ -23514,7 +23514,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9416
-    [TRAINER_EDWIN_4] =
+    [DIFFICULTY_NORMAL][TRAINER_EDWIN_4] =
     {
 #line 9417
         .trainerName = _("EDWIN"),
@@ -23557,7 +23557,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9433
-    [TRAINER_EDWIN_5] =
+    [DIFFICULTY_NORMAL][TRAINER_EDWIN_5] =
     {
 #line 9434
         .trainerName = _("EDWIN"),
@@ -23600,7 +23600,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9450
-    [TRAINER_WALLY_VR_1] =
+    [DIFFICULTY_NORMAL][TRAINER_WALLY_VR_1] =
     {
 #line 9451
         .trainerName = _("WALLY"),
@@ -23713,7 +23713,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9500
-    [TRAINER_BRENDAN_ROUTE_103_MUDKIP] =
+    [DIFFICULTY_NORMAL][TRAINER_BRENDAN_ROUTE_103_MUDKIP] =
     {
 #line 9501
         .trainerName = _("BRENDAN"),
@@ -23745,7 +23745,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9513
-    [TRAINER_BRENDAN_ROUTE_110_MUDKIP] =
+    [DIFFICULTY_NORMAL][TRAINER_BRENDAN_ROUTE_110_MUDKIP] =
     {
 #line 9514
         .trainerName = _("BRENDAN"),
@@ -23799,7 +23799,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9534
-    [TRAINER_BRENDAN_ROUTE_119_MUDKIP] =
+    [DIFFICULTY_NORMAL][TRAINER_BRENDAN_ROUTE_119_MUDKIP] =
     {
 #line 9535
         .trainerName = _("BRENDAN"),
@@ -23853,7 +23853,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9555
-    [TRAINER_BRENDAN_ROUTE_103_TREECKO] =
+    [DIFFICULTY_NORMAL][TRAINER_BRENDAN_ROUTE_103_TREECKO] =
     {
 #line 9556
         .trainerName = _("BRENDAN"),
@@ -23885,7 +23885,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9568
-    [TRAINER_BRENDAN_ROUTE_110_TREECKO] =
+    [DIFFICULTY_NORMAL][TRAINER_BRENDAN_ROUTE_110_TREECKO] =
     {
 #line 9569
         .trainerName = _("BRENDAN"),
@@ -23939,7 +23939,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9589
-    [TRAINER_BRENDAN_ROUTE_119_TREECKO] =
+    [DIFFICULTY_NORMAL][TRAINER_BRENDAN_ROUTE_119_TREECKO] =
     {
 #line 9590
         .trainerName = _("BRENDAN"),
@@ -23993,7 +23993,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9610
-    [TRAINER_BRENDAN_ROUTE_103_TORCHIC] =
+    [DIFFICULTY_NORMAL][TRAINER_BRENDAN_ROUTE_103_TORCHIC] =
     {
 #line 9611
         .trainerName = _("BRENDAN"),
@@ -24025,7 +24025,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9623
-    [TRAINER_BRENDAN_ROUTE_110_TORCHIC] =
+    [DIFFICULTY_NORMAL][TRAINER_BRENDAN_ROUTE_110_TORCHIC] =
     {
 #line 9624
         .trainerName = _("BRENDAN"),
@@ -24079,7 +24079,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9644
-    [TRAINER_BRENDAN_ROUTE_119_TORCHIC] =
+    [DIFFICULTY_NORMAL][TRAINER_BRENDAN_ROUTE_119_TORCHIC] =
     {
 #line 9645
         .trainerName = _("BRENDAN"),
@@ -24133,7 +24133,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9665
-    [TRAINER_MAY_ROUTE_103_MUDKIP] =
+    [DIFFICULTY_NORMAL][TRAINER_MAY_ROUTE_103_MUDKIP] =
     {
 #line 9666
         .trainerName = _("MAY"),
@@ -24167,7 +24167,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9678
-    [TRAINER_MAY_ROUTE_110_MUDKIP] =
+    [DIFFICULTY_NORMAL][TRAINER_MAY_ROUTE_110_MUDKIP] =
     {
 #line 9679
         .trainerName = _("MAY"),
@@ -24223,7 +24223,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9699
-    [TRAINER_MAY_ROUTE_119_MUDKIP] =
+    [DIFFICULTY_NORMAL][TRAINER_MAY_ROUTE_119_MUDKIP] =
     {
 #line 9700
         .trainerName = _("MAY"),
@@ -24279,7 +24279,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9720
-    [TRAINER_MAY_ROUTE_103_TREECKO] =
+    [DIFFICULTY_NORMAL][TRAINER_MAY_ROUTE_103_TREECKO] =
     {
 #line 9721
         .trainerName = _("MAY"),
@@ -24313,7 +24313,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9733
-    [TRAINER_MAY_ROUTE_110_TREECKO] =
+    [DIFFICULTY_NORMAL][TRAINER_MAY_ROUTE_110_TREECKO] =
     {
 #line 9734
         .trainerName = _("MAY"),
@@ -24369,7 +24369,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9754
-    [TRAINER_MAY_ROUTE_119_TREECKO] =
+    [DIFFICULTY_NORMAL][TRAINER_MAY_ROUTE_119_TREECKO] =
     {
 #line 9755
         .trainerName = _("MAY"),
@@ -24425,7 +24425,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9775
-    [TRAINER_MAY_ROUTE_103_TORCHIC] =
+    [DIFFICULTY_NORMAL][TRAINER_MAY_ROUTE_103_TORCHIC] =
     {
 #line 9776
         .trainerName = _("MAY"),
@@ -24459,7 +24459,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9788
-    [TRAINER_MAY_ROUTE_110_TORCHIC] =
+    [DIFFICULTY_NORMAL][TRAINER_MAY_ROUTE_110_TORCHIC] =
     {
 #line 9789
         .trainerName = _("MAY"),
@@ -24515,7 +24515,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9809
-    [TRAINER_MAY_ROUTE_119_TORCHIC] =
+    [DIFFICULTY_NORMAL][TRAINER_MAY_ROUTE_119_TORCHIC] =
     {
 #line 9810
         .trainerName = _("MAY"),
@@ -24571,7 +24571,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9830
-    [TRAINER_ISAAC_1] =
+    [DIFFICULTY_NORMAL][TRAINER_ISAAC_1] =
     {
 #line 9831
         .trainerName = _("ISAAC"),
@@ -24658,7 +24658,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9863
-    [TRAINER_DAVIS] =
+    [DIFFICULTY_NORMAL][TRAINER_DAVIS] =
     {
 #line 9864
         .trainerName = _("DAVIS"),
@@ -24690,7 +24690,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9876
-    [TRAINER_MITCHELL] =
+    [DIFFICULTY_NORMAL][TRAINER_MITCHELL] =
     {
 #line 9877
         .trainerName = _("MITCHELL"),
@@ -24747,7 +24747,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9901
-    [TRAINER_ISAAC_2] =
+    [DIFFICULTY_NORMAL][TRAINER_ISAAC_2] =
     {
 #line 9902
         .trainerName = _("ISAAC"),
@@ -24834,7 +24834,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9934
-    [TRAINER_ISAAC_3] =
+    [DIFFICULTY_NORMAL][TRAINER_ISAAC_3] =
     {
 #line 9935
         .trainerName = _("ISAAC"),
@@ -24921,7 +24921,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 9967
-    [TRAINER_ISAAC_4] =
+    [DIFFICULTY_NORMAL][TRAINER_ISAAC_4] =
     {
 #line 9968
         .trainerName = _("ISAAC"),
@@ -25008,7 +25008,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10000
-    [TRAINER_ISAAC_5] =
+    [DIFFICULTY_NORMAL][TRAINER_ISAAC_5] =
     {
 #line 10001
         .trainerName = _("ISAAC"),
@@ -25095,7 +25095,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10033
-    [TRAINER_LYDIA_1] =
+    [DIFFICULTY_NORMAL][TRAINER_LYDIA_1] =
     {
 #line 10034
         .trainerName = _("LYDIA"),
@@ -25184,7 +25184,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10066
-    [TRAINER_HALLE] =
+    [DIFFICULTY_NORMAL][TRAINER_HALLE] =
     {
 #line 10067
         .trainerName = _("HALLE"),
@@ -25231,7 +25231,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10084
-    [TRAINER_GARRISON] =
+    [DIFFICULTY_NORMAL][TRAINER_GARRISON] =
     {
 #line 10085
         .trainerName = _("GARRISON"),
@@ -25263,7 +25263,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10097
-    [TRAINER_LYDIA_2] =
+    [DIFFICULTY_NORMAL][TRAINER_LYDIA_2] =
     {
 #line 10098
         .trainerName = _("LYDIA"),
@@ -25352,7 +25352,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10130
-    [TRAINER_LYDIA_3] =
+    [DIFFICULTY_NORMAL][TRAINER_LYDIA_3] =
     {
 #line 10131
         .trainerName = _("LYDIA"),
@@ -25441,7 +25441,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10163
-    [TRAINER_LYDIA_4] =
+    [DIFFICULTY_NORMAL][TRAINER_LYDIA_4] =
     {
 #line 10164
         .trainerName = _("LYDIA"),
@@ -25530,7 +25530,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10196
-    [TRAINER_LYDIA_5] =
+    [DIFFICULTY_NORMAL][TRAINER_LYDIA_5] =
     {
 #line 10197
         .trainerName = _("LYDIA"),
@@ -25619,7 +25619,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10229
-    [TRAINER_JACKSON_1] =
+    [DIFFICULTY_NORMAL][TRAINER_JACKSON_1] =
     {
 #line 10230
         .trainerName = _("JACKSON"),
@@ -25653,7 +25653,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10243
-    [TRAINER_LORENZO] =
+    [DIFFICULTY_NORMAL][TRAINER_LORENZO] =
     {
 #line 10244
         .trainerName = _("LORENZO"),
@@ -25709,7 +25709,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10265
-    [TRAINER_SEBASTIAN] =
+    [DIFFICULTY_NORMAL][TRAINER_SEBASTIAN] =
     {
 #line 10266
         .trainerName = _("SEBASTIAN"),
@@ -25743,7 +25743,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10279
-    [TRAINER_JACKSON_2] =
+    [DIFFICULTY_NORMAL][TRAINER_JACKSON_2] =
     {
 #line 10280
         .trainerName = _("JACKSON"),
@@ -25777,7 +25777,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10293
-    [TRAINER_JACKSON_3] =
+    [DIFFICULTY_NORMAL][TRAINER_JACKSON_3] =
     {
 #line 10294
         .trainerName = _("JACKSON"),
@@ -25811,7 +25811,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10307
-    [TRAINER_JACKSON_4] =
+    [DIFFICULTY_NORMAL][TRAINER_JACKSON_4] =
     {
 #line 10308
         .trainerName = _("JACKSON"),
@@ -25845,7 +25845,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10321
-    [TRAINER_JACKSON_5] =
+    [DIFFICULTY_NORMAL][TRAINER_JACKSON_5] =
     {
 #line 10322
         .trainerName = _("JACKSON"),
@@ -25890,7 +25890,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10339
-    [TRAINER_CATHERINE_1] =
+    [DIFFICULTY_NORMAL][TRAINER_CATHERINE_1] =
     {
 #line 10340
         .trainerName = _("CATHERINE"),
@@ -25937,7 +25937,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10357
-    [TRAINER_JENNA] =
+    [DIFFICULTY_NORMAL][TRAINER_JENNA] =
     {
 #line 10358
         .trainerName = _("JENNA"),
@@ -25995,7 +25995,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10379
-    [TRAINER_SOPHIA] =
+    [DIFFICULTY_NORMAL][TRAINER_SOPHIA] =
     {
 #line 10380
         .trainerName = _("SOPHIA"),
@@ -26042,7 +26042,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10397
-    [TRAINER_CATHERINE_2] =
+    [DIFFICULTY_NORMAL][TRAINER_CATHERINE_2] =
     {
 #line 10398
         .trainerName = _("CATHERINE"),
@@ -26089,7 +26089,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10415
-    [TRAINER_CATHERINE_3] =
+    [DIFFICULTY_NORMAL][TRAINER_CATHERINE_3] =
     {
 #line 10416
         .trainerName = _("CATHERINE"),
@@ -26136,7 +26136,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10433
-    [TRAINER_CATHERINE_4] =
+    [DIFFICULTY_NORMAL][TRAINER_CATHERINE_4] =
     {
 #line 10434
         .trainerName = _("CATHERINE"),
@@ -26183,7 +26183,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10451
-    [TRAINER_CATHERINE_5] =
+    [DIFFICULTY_NORMAL][TRAINER_CATHERINE_5] =
     {
 #line 10452
         .trainerName = _("CATHERINE"),
@@ -26230,7 +26230,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10469
-    [TRAINER_JULIO] =
+    [DIFFICULTY_NORMAL][TRAINER_JULIO] =
     {
 #line 10470
         .trainerName = _("JULIO"),
@@ -26262,7 +26262,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10482
-    [TRAINER_GRUNT_SEAFLOOR_CAVERN_5] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_SEAFLOOR_CAVERN_5] =
     {
 #line 10483
         .trainerName = _("GRUNT"),
@@ -26305,7 +26305,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10499
-    [TRAINER_GRUNT_UNUSED] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_UNUSED] =
     {
 #line 10500
         .trainerName = _("GRUNT"),
@@ -26350,7 +26350,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10516
-    [TRAINER_GRUNT_MT_PYRE_4] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MT_PYRE_4] =
     {
 #line 10517
         .trainerName = _("GRUNT"),
@@ -26395,7 +26395,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10533
-    [TRAINER_GRUNT_JAGGED_PASS] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_JAGGED_PASS] =
     {
 #line 10534
         .trainerName = _("GRUNT"),
@@ -26438,7 +26438,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10550
-    [TRAINER_MARC] =
+    [DIFFICULTY_NORMAL][TRAINER_MARC] =
     {
 #line 10551
         .trainerName = _("MARC"),
@@ -26481,7 +26481,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10567
-    [TRAINER_BRENDEN] =
+    [DIFFICULTY_NORMAL][TRAINER_BRENDEN] =
     {
 #line 10568
         .trainerName = _("BRENDEN"),
@@ -26513,7 +26513,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10580
-    [TRAINER_LILITH] =
+    [DIFFICULTY_NORMAL][TRAINER_LILITH] =
     {
 #line 10581
         .trainerName = _("LILITH"),
@@ -26547,7 +26547,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10593
-    [TRAINER_CRISTIAN] =
+    [DIFFICULTY_NORMAL][TRAINER_CRISTIAN] =
     {
 #line 10594
         .trainerName = _("CRISTIAN"),
@@ -26579,7 +26579,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10606
-    [TRAINER_SYLVIA] =
+    [DIFFICULTY_NORMAL][TRAINER_SYLVIA] =
     {
 #line 10607
         .trainerName = _("SYLVIA"),
@@ -26613,7 +26613,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10619
-    [TRAINER_LEONARDO] =
+    [DIFFICULTY_NORMAL][TRAINER_LEONARDO] =
     {
 #line 10620
         .trainerName = _("LEONARDO"),
@@ -26645,7 +26645,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10632
-    [TRAINER_ATHENA] =
+    [DIFFICULTY_NORMAL][TRAINER_ATHENA] =
     {
 #line 10633
         .trainerName = _("ATHENA"),
@@ -26703,7 +26703,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10655
-    [TRAINER_HARRISON] =
+    [DIFFICULTY_NORMAL][TRAINER_HARRISON] =
     {
 #line 10656
         .trainerName = _("HARRISON"),
@@ -26735,7 +26735,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10668
-    [TRAINER_GRUNT_MT_CHIMNEY_2] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MT_CHIMNEY_2] =
     {
 #line 10669
         .trainerName = _("GRUNT"),
@@ -26767,7 +26767,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10681
-    [TRAINER_CLARENCE] =
+    [DIFFICULTY_NORMAL][TRAINER_CLARENCE] =
     {
 #line 10682
         .trainerName = _("CLARENCE"),
@@ -26799,7 +26799,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10694
-    [TRAINER_TERRY] =
+    [DIFFICULTY_NORMAL][TRAINER_TERRY] =
     {
 #line 10695
         .trainerName = _("TERRY"),
@@ -26833,7 +26833,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10707
-    [TRAINER_NATE] =
+    [DIFFICULTY_NORMAL][TRAINER_NATE] =
     {
 #line 10708
         .trainerName = _("NATE"),
@@ -26865,7 +26865,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10720
-    [TRAINER_KATHLEEN] =
+    [DIFFICULTY_NORMAL][TRAINER_KATHLEEN] =
     {
 #line 10721
         .trainerName = _("KATHLEEN"),
@@ -26899,7 +26899,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10733
-    [TRAINER_CLIFFORD] =
+    [DIFFICULTY_NORMAL][TRAINER_CLIFFORD] =
     {
 #line 10734
         .trainerName = _("CLIFFORD"),
@@ -26931,7 +26931,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10746
-    [TRAINER_NICHOLAS] =
+    [DIFFICULTY_NORMAL][TRAINER_NICHOLAS] =
     {
 #line 10747
         .trainerName = _("NICHOLAS"),
@@ -26963,7 +26963,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10759
-    [TRAINER_GRUNT_SPACE_CENTER_3] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_SPACE_CENTER_3] =
     {
 #line 10760
         .trainerName = _("GRUNT"),
@@ -27008,7 +27008,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10776
-    [TRAINER_GRUNT_SPACE_CENTER_4] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_SPACE_CENTER_4] =
     {
 #line 10777
         .trainerName = _("GRUNT"),
@@ -27040,7 +27040,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10789
-    [TRAINER_GRUNT_SPACE_CENTER_5] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_SPACE_CENTER_5] =
     {
 #line 10790
         .trainerName = _("GRUNT"),
@@ -27072,7 +27072,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10802
-    [TRAINER_GRUNT_SPACE_CENTER_6] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_SPACE_CENTER_6] =
     {
 #line 10803
         .trainerName = _("GRUNT"),
@@ -27104,7 +27104,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10815
-    [TRAINER_GRUNT_SPACE_CENTER_7] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_SPACE_CENTER_7] =
     {
 #line 10816
         .trainerName = _("GRUNT"),
@@ -27136,7 +27136,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10828
-    [TRAINER_MACEY] =
+    [DIFFICULTY_NORMAL][TRAINER_MACEY] =
     {
 #line 10829
         .trainerName = _("MACEY"),
@@ -27170,7 +27170,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10841
-    [TRAINER_BRENDAN_RUSTBORO_TREECKO] =
+    [DIFFICULTY_NORMAL][TRAINER_BRENDAN_RUSTBORO_TREECKO] =
     {
 #line 10842
         .trainerName = _("BRENDAN"),
@@ -27213,7 +27213,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10858
-    [TRAINER_BRENDAN_RUSTBORO_MUDKIP] =
+    [DIFFICULTY_NORMAL][TRAINER_BRENDAN_RUSTBORO_MUDKIP] =
     {
 #line 10859
         .trainerName = _("BRENDAN"),
@@ -27256,7 +27256,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10875
-    [TRAINER_PAXTON] =
+    [DIFFICULTY_NORMAL][TRAINER_PAXTON] =
     {
 #line 10876
         .trainerName = _("PAXTON"),
@@ -27299,7 +27299,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10892
-    [TRAINER_ISABELLA] =
+    [DIFFICULTY_NORMAL][TRAINER_ISABELLA] =
     {
 #line 10893
         .trainerName = _("ISABELLA"),
@@ -27333,7 +27333,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10905
-    [TRAINER_GRUNT_WEATHER_INST_5] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_WEATHER_INST_5] =
     {
 #line 10906
         .trainerName = _("GRUNT"),
@@ -27378,7 +27378,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10922
-    [TRAINER_TABITHA_MT_CHIMNEY] =
+    [DIFFICULTY_NORMAL][TRAINER_TABITHA_MT_CHIMNEY] =
     {
 #line 10923
         .trainerName = _("TABITHA"),
@@ -27443,7 +27443,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10947
-    [TRAINER_JONATHAN] =
+    [DIFFICULTY_NORMAL][TRAINER_JONATHAN] =
     {
 #line 10948
         .trainerName = _("JONATHAN"),
@@ -27488,7 +27488,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10965
-    [TRAINER_BRENDAN_RUSTBORO_TORCHIC] =
+    [DIFFICULTY_NORMAL][TRAINER_BRENDAN_RUSTBORO_TORCHIC] =
     {
 #line 10966
         .trainerName = _("BRENDAN"),
@@ -27531,7 +27531,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10982
-    [TRAINER_MAY_RUSTBORO_MUDKIP] =
+    [DIFFICULTY_NORMAL][TRAINER_MAY_RUSTBORO_MUDKIP] =
     {
 #line 10983
         .trainerName = _("MAY"),
@@ -27576,7 +27576,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 10999
-    [TRAINER_MAXIE_MAGMA_HIDEOUT] =
+    [DIFFICULTY_NORMAL][TRAINER_MAXIE_MAGMA_HIDEOUT] =
     {
 #line 11000
         .trainerName = _("MAXIE"),
@@ -27632,7 +27632,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11021
-    [TRAINER_MAXIE_MT_CHIMNEY] =
+    [DIFFICULTY_NORMAL][TRAINER_MAXIE_MT_CHIMNEY] =
     {
 #line 11022
         .trainerName = _("MAXIE"),
@@ -27688,7 +27688,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11043
-    [TRAINER_TIANA] =
+    [DIFFICULTY_NORMAL][TRAINER_TIANA] =
     {
 #line 11044
         .trainerName = _("TIANA"),
@@ -27733,7 +27733,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11060
-    [TRAINER_HALEY_1] =
+    [DIFFICULTY_NORMAL][TRAINER_HALEY_1] =
     {
 #line 11061
         .trainerName = _("HALEY"),
@@ -27778,7 +27778,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11077
-    [TRAINER_JANICE] =
+    [DIFFICULTY_NORMAL][TRAINER_JANICE] =
     {
 #line 11078
         .trainerName = _("JANICE"),
@@ -27812,7 +27812,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11090
-    [TRAINER_VIVI] =
+    [DIFFICULTY_NORMAL][TRAINER_VIVI] =
     {
 #line 11091
         .trainerName = _("VIVI"),
@@ -27868,7 +27868,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11111
-    [TRAINER_HALEY_2] =
+    [DIFFICULTY_NORMAL][TRAINER_HALEY_2] =
     {
 #line 11112
         .trainerName = _("HALEY"),
@@ -27913,7 +27913,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11128
-    [TRAINER_HALEY_3] =
+    [DIFFICULTY_NORMAL][TRAINER_HALEY_3] =
     {
 #line 11129
         .trainerName = _("HALEY"),
@@ -27958,7 +27958,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11145
-    [TRAINER_HALEY_4] =
+    [DIFFICULTY_NORMAL][TRAINER_HALEY_4] =
     {
 #line 11146
         .trainerName = _("HALEY"),
@@ -28003,7 +28003,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11162
-    [TRAINER_HALEY_5] =
+    [DIFFICULTY_NORMAL][TRAINER_HALEY_5] =
     {
 #line 11163
         .trainerName = _("HALEY"),
@@ -28059,7 +28059,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11183
-    [TRAINER_SALLY] =
+    [DIFFICULTY_NORMAL][TRAINER_SALLY] =
     {
 #line 11184
         .trainerName = _("SALLY"),
@@ -28093,7 +28093,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11196
-    [TRAINER_ROBIN] =
+    [DIFFICULTY_NORMAL][TRAINER_ROBIN] =
     {
 #line 11197
         .trainerName = _("ROBIN"),
@@ -28149,7 +28149,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11217
-    [TRAINER_ANDREA] =
+    [DIFFICULTY_NORMAL][TRAINER_ANDREA] =
     {
 #line 11218
         .trainerName = _("ANDREA"),
@@ -28183,7 +28183,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11230
-    [TRAINER_CRISSY] =
+    [DIFFICULTY_NORMAL][TRAINER_CRISSY] =
     {
 #line 11231
         .trainerName = _("CRISSY"),
@@ -28228,7 +28228,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11247
-    [TRAINER_RICK] =
+    [DIFFICULTY_NORMAL][TRAINER_RICK] =
     {
 #line 11248
         .trainerName = _("RICK"),
@@ -28271,7 +28271,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11264
-    [TRAINER_LYLE] =
+    [DIFFICULTY_NORMAL][TRAINER_LYLE] =
     {
 #line 11265
         .trainerName = _("LYLE"),
@@ -28336,7 +28336,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11289
-    [TRAINER_JOSE] =
+    [DIFFICULTY_NORMAL][TRAINER_JOSE] =
     {
 #line 11290
         .trainerName = _("JOSE"),
@@ -28379,7 +28379,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11306
-    [TRAINER_DOUG] =
+    [DIFFICULTY_NORMAL][TRAINER_DOUG] =
     {
 #line 11307
         .trainerName = _("DOUG"),
@@ -28422,7 +28422,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11323
-    [TRAINER_GREG] =
+    [DIFFICULTY_NORMAL][TRAINER_GREG] =
     {
 #line 11324
         .trainerName = _("GREG"),
@@ -28465,7 +28465,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11340
-    [TRAINER_KENT] =
+    [DIFFICULTY_NORMAL][TRAINER_KENT] =
     {
 #line 11341
         .trainerName = _("KENT"),
@@ -28497,7 +28497,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11353
-    [TRAINER_JAMES_1] =
+    [DIFFICULTY_NORMAL][TRAINER_JAMES_1] =
     {
 #line 11354
         .trainerName = _("JAMES"),
@@ -28540,7 +28540,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11370
-    [TRAINER_JAMES_2] =
+    [DIFFICULTY_NORMAL][TRAINER_JAMES_2] =
     {
 #line 11371
         .trainerName = _("JAMES"),
@@ -28572,7 +28572,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11383
-    [TRAINER_JAMES_3] =
+    [DIFFICULTY_NORMAL][TRAINER_JAMES_3] =
     {
 #line 11384
         .trainerName = _("JAMES"),
@@ -28615,7 +28615,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11400
-    [TRAINER_JAMES_4] =
+    [DIFFICULTY_NORMAL][TRAINER_JAMES_4] =
     {
 #line 11401
         .trainerName = _("JAMES"),
@@ -28669,7 +28669,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11421
-    [TRAINER_JAMES_5] =
+    [DIFFICULTY_NORMAL][TRAINER_JAMES_5] =
     {
 #line 11422
         .trainerName = _("JAMES"),
@@ -28734,7 +28734,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11446
-    [TRAINER_BRICE] =
+    [DIFFICULTY_NORMAL][TRAINER_BRICE] =
     {
 #line 11447
         .trainerName = _("BRICE"),
@@ -28777,7 +28777,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11463
-    [TRAINER_TRENT_1] =
+    [DIFFICULTY_NORMAL][TRAINER_TRENT_1] =
     {
 #line 11464
         .trainerName = _("TRENT"),
@@ -28831,7 +28831,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11484
-    [TRAINER_LENNY] =
+    [DIFFICULTY_NORMAL][TRAINER_LENNY] =
     {
 #line 11485
         .trainerName = _("LENNY"),
@@ -28874,7 +28874,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11501
-    [TRAINER_LUCAS_1] =
+    [DIFFICULTY_NORMAL][TRAINER_LUCAS_1] =
     {
 #line 11502
         .trainerName = _("LUCAS"),
@@ -28917,7 +28917,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11518
-    [TRAINER_ALAN] =
+    [DIFFICULTY_NORMAL][TRAINER_ALAN] =
     {
 #line 11519
         .trainerName = _("ALAN"),
@@ -28971,7 +28971,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11539
-    [TRAINER_CLARK] =
+    [DIFFICULTY_NORMAL][TRAINER_CLARK] =
     {
 #line 11540
         .trainerName = _("CLARK"),
@@ -29003,7 +29003,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11552
-    [TRAINER_ERIC] =
+    [DIFFICULTY_NORMAL][TRAINER_ERIC] =
     {
 #line 11553
         .trainerName = _("ERIC"),
@@ -29046,7 +29046,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11569
-    [TRAINER_LUCAS_2] =
+    [DIFFICULTY_NORMAL][TRAINER_LUCAS_2] =
     {
 #line 11570
         .trainerName = _("LUCAS"),
@@ -29083,7 +29083,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11584
-    [TRAINER_MIKE_1] =
+    [DIFFICULTY_NORMAL][TRAINER_MIKE_1] =
     {
 #line 11585
         .trainerName = _("MIKE"),
@@ -29136,7 +29136,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11605
-    [TRAINER_MIKE_2] =
+    [DIFFICULTY_NORMAL][TRAINER_MIKE_2] =
     {
 #line 11606
         .trainerName = _("MIKE"),
@@ -29190,7 +29190,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11626
-    [TRAINER_TRENT_2] =
+    [DIFFICULTY_NORMAL][TRAINER_TRENT_2] =
     {
 #line 11627
         .trainerName = _("TRENT"),
@@ -29255,7 +29255,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11651
-    [TRAINER_TRENT_3] =
+    [DIFFICULTY_NORMAL][TRAINER_TRENT_3] =
     {
 #line 11652
         .trainerName = _("TRENT"),
@@ -29320,7 +29320,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11676
-    [TRAINER_TRENT_4] =
+    [DIFFICULTY_NORMAL][TRAINER_TRENT_4] =
     {
 #line 11677
         .trainerName = _("TRENT"),
@@ -29385,7 +29385,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11701
-    [TRAINER_TRENT_5] =
+    [DIFFICULTY_NORMAL][TRAINER_TRENT_5] =
     {
 #line 11702
         .trainerName = _("TRENT"),
@@ -29450,7 +29450,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11726
-    [TRAINER_DEZ_AND_LUKE] =
+    [DIFFICULTY_NORMAL][TRAINER_DEZ_AND_LUKE] =
     {
 #line 11727
         .trainerName = _("DEZ & LUKE"),
@@ -29493,7 +29493,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11743
-    [TRAINER_LEA_AND_JED] =
+    [DIFFICULTY_NORMAL][TRAINER_LEA_AND_JED] =
     {
 #line 11744
         .trainerName = _("LEA & JED"),
@@ -29536,7 +29536,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11760
-    [TRAINER_KIRA_AND_DAN_1] =
+    [DIFFICULTY_NORMAL][TRAINER_KIRA_AND_DAN_1] =
     {
 #line 11761
         .trainerName = _("KIRA & DAN"),
@@ -29579,7 +29579,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11777
-    [TRAINER_KIRA_AND_DAN_2] =
+    [DIFFICULTY_NORMAL][TRAINER_KIRA_AND_DAN_2] =
     {
 #line 11778
         .trainerName = _("KIRA & DAN"),
@@ -29622,7 +29622,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11794
-    [TRAINER_KIRA_AND_DAN_3] =
+    [DIFFICULTY_NORMAL][TRAINER_KIRA_AND_DAN_3] =
     {
 #line 11795
         .trainerName = _("KIRA & DAN"),
@@ -29665,7 +29665,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11811
-    [TRAINER_KIRA_AND_DAN_4] =
+    [DIFFICULTY_NORMAL][TRAINER_KIRA_AND_DAN_4] =
     {
 #line 11812
         .trainerName = _("KIRA & DAN"),
@@ -29708,7 +29708,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11828
-    [TRAINER_KIRA_AND_DAN_5] =
+    [DIFFICULTY_NORMAL][TRAINER_KIRA_AND_DAN_5] =
     {
 #line 11829
         .trainerName = _("KIRA & DAN"),
@@ -29751,7 +29751,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11845
-    [TRAINER_JOHANNA] =
+    [DIFFICULTY_NORMAL][TRAINER_JOHANNA] =
     {
 #line 11846
         .trainerName = _("JOHANNA"),
@@ -29785,7 +29785,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11858
-    [TRAINER_GERALD] =
+    [DIFFICULTY_NORMAL][TRAINER_GERALD] =
     {
 #line 11859
         .trainerName = _("GERALD"),
@@ -29826,7 +29826,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11876
-    [TRAINER_VIVIAN] =
+    [DIFFICULTY_NORMAL][TRAINER_VIVIAN] =
     {
 #line 11877
         .trainerName = _("VIVIAN"),
@@ -29885,7 +29885,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11901
-    [TRAINER_DANIELLE] =
+    [DIFFICULTY_NORMAL][TRAINER_DANIELLE] =
     {
 #line 11902
         .trainerName = _("DANIELLE"),
@@ -29926,7 +29926,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11918
-    [TRAINER_HIDEO] =
+    [DIFFICULTY_NORMAL][TRAINER_HIDEO] =
     {
 #line 11919
         .trainerName = _("HIDEO"),
@@ -29983,7 +29983,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11943
-    [TRAINER_KEIGO] =
+    [DIFFICULTY_NORMAL][TRAINER_KEIGO] =
     {
 #line 11944
         .trainerName = _("KEIGO"),
@@ -30040,7 +30040,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11968
-    [TRAINER_RILEY] =
+    [DIFFICULTY_NORMAL][TRAINER_RILEY] =
     {
 #line 11969
         .trainerName = _("RILEY"),
@@ -30097,7 +30097,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 11993
-    [TRAINER_FLINT] =
+    [DIFFICULTY_NORMAL][TRAINER_FLINT] =
     {
 #line 11994
         .trainerName = _("FLINT"),
@@ -30140,7 +30140,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12010
-    [TRAINER_ASHLEY] =
+    [DIFFICULTY_NORMAL][TRAINER_ASHLEY] =
     {
 #line 12011
         .trainerName = _("ASHLEY"),
@@ -30196,7 +30196,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12031
-    [TRAINER_WALLY_MAUVILLE] =
+    [DIFFICULTY_NORMAL][TRAINER_WALLY_MAUVILLE] =
     {
 #line 12032
         .trainerName = _("WALLY"),
@@ -30228,7 +30228,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12044
-    [TRAINER_WALLY_VR_2] =
+    [DIFFICULTY_NORMAL][TRAINER_WALLY_VR_2] =
     {
 #line 12045
         .trainerName = _("WALLY"),
@@ -30341,7 +30341,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12094
-    [TRAINER_WALLY_VR_3] =
+    [DIFFICULTY_NORMAL][TRAINER_WALLY_VR_3] =
     {
 #line 12095
         .trainerName = _("WALLY"),
@@ -30454,7 +30454,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12144
-    [TRAINER_WALLY_VR_4] =
+    [DIFFICULTY_NORMAL][TRAINER_WALLY_VR_4] =
     {
 #line 12145
         .trainerName = _("WALLY"),
@@ -30567,7 +30567,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12194
-    [TRAINER_WALLY_VR_5] =
+    [DIFFICULTY_NORMAL][TRAINER_WALLY_VR_5] =
     {
 #line 12195
         .trainerName = _("WALLY"),
@@ -30680,7 +30680,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12244
-    [TRAINER_BRENDAN_LILYCOVE_MUDKIP] =
+    [DIFFICULTY_NORMAL][TRAINER_BRENDAN_LILYCOVE_MUDKIP] =
     {
 #line 12245
         .trainerName = _("BRENDAN"),
@@ -30745,7 +30745,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12269
-    [TRAINER_BRENDAN_LILYCOVE_TREECKO] =
+    [DIFFICULTY_NORMAL][TRAINER_BRENDAN_LILYCOVE_TREECKO] =
     {
 #line 12270
         .trainerName = _("BRENDAN"),
@@ -30810,7 +30810,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12294
-    [TRAINER_BRENDAN_LILYCOVE_TORCHIC] =
+    [DIFFICULTY_NORMAL][TRAINER_BRENDAN_LILYCOVE_TORCHIC] =
     {
 #line 12295
         .trainerName = _("BRENDAN"),
@@ -30875,7 +30875,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12319
-    [TRAINER_MAY_LILYCOVE_MUDKIP] =
+    [DIFFICULTY_NORMAL][TRAINER_MAY_LILYCOVE_MUDKIP] =
     {
 #line 12320
         .trainerName = _("MAY"),
@@ -30942,7 +30942,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12344
-    [TRAINER_MAY_LILYCOVE_TREECKO] =
+    [DIFFICULTY_NORMAL][TRAINER_MAY_LILYCOVE_TREECKO] =
     {
 #line 12345
         .trainerName = _("MAY"),
@@ -31009,7 +31009,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12369
-    [TRAINER_MAY_LILYCOVE_TORCHIC] =
+    [DIFFICULTY_NORMAL][TRAINER_MAY_LILYCOVE_TORCHIC] =
     {
 #line 12370
         .trainerName = _("MAY"),
@@ -31076,7 +31076,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12394
-    [TRAINER_JONAH] =
+    [DIFFICULTY_NORMAL][TRAINER_JONAH] =
     {
 #line 12395
         .trainerName = _("JONAH"),
@@ -31130,7 +31130,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12415
-    [TRAINER_HENRY] =
+    [DIFFICULTY_NORMAL][TRAINER_HENRY] =
     {
 #line 12416
         .trainerName = _("HENRY"),
@@ -31173,7 +31173,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12432
-    [TRAINER_ROGER] =
+    [DIFFICULTY_NORMAL][TRAINER_ROGER] =
     {
 #line 12433
         .trainerName = _("ROGER"),
@@ -31227,7 +31227,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12453
-    [TRAINER_ALEXA] =
+    [DIFFICULTY_NORMAL][TRAINER_ALEXA] =
     {
 #line 12454
         .trainerName = _("ALEXA"),
@@ -31274,7 +31274,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12471
-    [TRAINER_RUBEN] =
+    [DIFFICULTY_NORMAL][TRAINER_RUBEN] =
     {
 #line 12472
         .trainerName = _("RUBEN"),
@@ -31319,7 +31319,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12489
-    [TRAINER_KOJI_1] =
+    [DIFFICULTY_NORMAL][TRAINER_KOJI_1] =
     {
 #line 12490
         .trainerName = _("KOJI"),
@@ -31351,7 +31351,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12502
-    [TRAINER_WAYNE] =
+    [DIFFICULTY_NORMAL][TRAINER_WAYNE] =
     {
 #line 12503
         .trainerName = _("WAYNE"),
@@ -31405,7 +31405,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12523
-    [TRAINER_AIDAN] =
+    [DIFFICULTY_NORMAL][TRAINER_AIDAN] =
     {
 #line 12524
         .trainerName = _("AIDAN"),
@@ -31448,7 +31448,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12540
-    [TRAINER_REED] =
+    [DIFFICULTY_NORMAL][TRAINER_REED] =
     {
 #line 12541
         .trainerName = _("REED"),
@@ -31491,7 +31491,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12557
-    [TRAINER_TISHA] =
+    [DIFFICULTY_NORMAL][TRAINER_TISHA] =
     {
 #line 12558
         .trainerName = _("TISHA"),
@@ -31525,7 +31525,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12570
-    [TRAINER_TORI_AND_TIA] =
+    [DIFFICULTY_NORMAL][TRAINER_TORI_AND_TIA] =
     {
 #line 12571
         .trainerName = _("TORI & TIA"),
@@ -31568,7 +31568,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12587
-    [TRAINER_KIM_AND_IRIS] =
+    [DIFFICULTY_NORMAL][TRAINER_KIM_AND_IRIS] =
     {
 #line 12588
         .trainerName = _("KIM & IRIS"),
@@ -31625,7 +31625,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12612
-    [TRAINER_TYRA_AND_IVY] =
+    [DIFFICULTY_NORMAL][TRAINER_TYRA_AND_IVY] =
     {
 #line 12613
         .trainerName = _("TYRA & IVY"),
@@ -31682,7 +31682,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12637
-    [TRAINER_MEL_AND_PAUL] =
+    [DIFFICULTY_NORMAL][TRAINER_MEL_AND_PAUL] =
     {
 #line 12638
         .trainerName = _("MEL & PAUL"),
@@ -31739,7 +31739,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12662
-    [TRAINER_JOHN_AND_JAY_1] =
+    [DIFFICULTY_NORMAL][TRAINER_JOHN_AND_JAY_1] =
     {
 #line 12663
         .trainerName = _("JOHN & JAY"),
@@ -31796,7 +31796,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12687
-    [TRAINER_JOHN_AND_JAY_2] =
+    [DIFFICULTY_NORMAL][TRAINER_JOHN_AND_JAY_2] =
     {
 #line 12688
         .trainerName = _("JOHN & JAY"),
@@ -31853,7 +31853,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12712
-    [TRAINER_JOHN_AND_JAY_3] =
+    [DIFFICULTY_NORMAL][TRAINER_JOHN_AND_JAY_3] =
     {
 #line 12713
         .trainerName = _("JOHN & JAY"),
@@ -31910,7 +31910,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12737
-    [TRAINER_JOHN_AND_JAY_4] =
+    [DIFFICULTY_NORMAL][TRAINER_JOHN_AND_JAY_4] =
     {
 #line 12738
         .trainerName = _("JOHN & JAY"),
@@ -31967,7 +31967,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12762
-    [TRAINER_JOHN_AND_JAY_5] =
+    [DIFFICULTY_NORMAL][TRAINER_JOHN_AND_JAY_5] =
     {
 #line 12763
         .trainerName = _("JOHN & JAY"),
@@ -32024,7 +32024,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12787
-    [TRAINER_RELI_AND_IAN] =
+    [DIFFICULTY_NORMAL][TRAINER_RELI_AND_IAN] =
     {
 #line 12788
         .trainerName = _("RELI & IAN"),
@@ -32067,7 +32067,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12804
-    [TRAINER_LILA_AND_ROY_1] =
+    [DIFFICULTY_NORMAL][TRAINER_LILA_AND_ROY_1] =
     {
 #line 12805
         .trainerName = _("LILA & ROY"),
@@ -32110,7 +32110,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12821
-    [TRAINER_LILA_AND_ROY_2] =
+    [DIFFICULTY_NORMAL][TRAINER_LILA_AND_ROY_2] =
     {
 #line 12822
         .trainerName = _("LILA & ROY"),
@@ -32153,7 +32153,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12838
-    [TRAINER_LILA_AND_ROY_3] =
+    [DIFFICULTY_NORMAL][TRAINER_LILA_AND_ROY_3] =
     {
 #line 12839
         .trainerName = _("LILA & ROY"),
@@ -32196,7 +32196,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12855
-    [TRAINER_LILA_AND_ROY_4] =
+    [DIFFICULTY_NORMAL][TRAINER_LILA_AND_ROY_4] =
     {
 #line 12856
         .trainerName = _("LILA & ROY"),
@@ -32239,7 +32239,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12872
-    [TRAINER_LILA_AND_ROY_5] =
+    [DIFFICULTY_NORMAL][TRAINER_LILA_AND_ROY_5] =
     {
 #line 12873
         .trainerName = _("LILA & ROY"),
@@ -32282,7 +32282,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12889
-    [TRAINER_LISA_AND_RAY] =
+    [DIFFICULTY_NORMAL][TRAINER_LISA_AND_RAY] =
     {
 #line 12890
         .trainerName = _("LISA & RAY"),
@@ -32325,7 +32325,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12906
-    [TRAINER_CHRIS] =
+    [DIFFICULTY_NORMAL][TRAINER_CHRIS] =
     {
 #line 12907
         .trainerName = _("CHRIS"),
@@ -32390,7 +32390,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12931
-    [TRAINER_DAWSON] =
+    [DIFFICULTY_NORMAL][TRAINER_DAWSON] =
     {
 #line 12932
         .trainerName = _("DAWSON"),
@@ -32435,7 +32435,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12948
-    [TRAINER_SARAH] =
+    [DIFFICULTY_NORMAL][TRAINER_SARAH] =
     {
 #line 12949
         .trainerName = _("SARAH"),
@@ -32484,7 +32484,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12966
-    [TRAINER_DARIAN] =
+    [DIFFICULTY_NORMAL][TRAINER_DARIAN] =
     {
 #line 12967
         .trainerName = _("DARIAN"),
@@ -32516,7 +32516,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12979
-    [TRAINER_HAILEY] =
+    [DIFFICULTY_NORMAL][TRAINER_HAILEY] =
     {
 #line 12980
         .trainerName = _("HAILEY"),
@@ -32550,7 +32550,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 12992
-    [TRAINER_CHANDLER] =
+    [DIFFICULTY_NORMAL][TRAINER_CHANDLER] =
     {
 #line 12993
         .trainerName = _("CHANDLER"),
@@ -32593,7 +32593,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13009
-    [TRAINER_KALEB] =
+    [DIFFICULTY_NORMAL][TRAINER_KALEB] =
     {
 #line 13010
         .trainerName = _("KALEB"),
@@ -32640,7 +32640,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13026
-    [TRAINER_JOSEPH] =
+    [DIFFICULTY_NORMAL][TRAINER_JOSEPH] =
     {
 #line 13027
         .trainerName = _("JOSEPH"),
@@ -32683,7 +32683,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13043
-    [TRAINER_ALYSSA] =
+    [DIFFICULTY_NORMAL][TRAINER_ALYSSA] =
     {
 #line 13044
         .trainerName = _("ALYSSA"),
@@ -32717,7 +32717,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13056
-    [TRAINER_MARCOS] =
+    [DIFFICULTY_NORMAL][TRAINER_MARCOS] =
     {
 #line 13057
         .trainerName = _("MARCOS"),
@@ -32749,7 +32749,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13069
-    [TRAINER_RHETT] =
+    [DIFFICULTY_NORMAL][TRAINER_RHETT] =
     {
 #line 13070
         .trainerName = _("RHETT"),
@@ -32781,7 +32781,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13082
-    [TRAINER_TYRON] =
+    [DIFFICULTY_NORMAL][TRAINER_TYRON] =
     {
 #line 13083
         .trainerName = _("TYRON"),
@@ -32813,7 +32813,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13095
-    [TRAINER_CELINA] =
+    [DIFFICULTY_NORMAL][TRAINER_CELINA] =
     {
 #line 13096
         .trainerName = _("CELINA"),
@@ -32847,7 +32847,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13108
-    [TRAINER_BIANCA] =
+    [DIFFICULTY_NORMAL][TRAINER_BIANCA] =
     {
 #line 13109
         .trainerName = _("BIANCA"),
@@ -32881,7 +32881,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13121
-    [TRAINER_HAYDEN] =
+    [DIFFICULTY_NORMAL][TRAINER_HAYDEN] =
     {
 #line 13122
         .trainerName = _("HAYDEN"),
@@ -32913,7 +32913,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13134
-    [TRAINER_SOPHIE] =
+    [DIFFICULTY_NORMAL][TRAINER_SOPHIE] =
     {
 #line 13135
         .trainerName = _("SOPHIE"),
@@ -32958,7 +32958,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13151
-    [TRAINER_COBY] =
+    [DIFFICULTY_NORMAL][TRAINER_COBY] =
     {
 #line 13152
         .trainerName = _("COBY"),
@@ -33001,7 +33001,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13168
-    [TRAINER_LAWRENCE] =
+    [DIFFICULTY_NORMAL][TRAINER_LAWRENCE] =
     {
 #line 13169
         .trainerName = _("LAWRENCE"),
@@ -33044,7 +33044,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13185
-    [TRAINER_WYATT] =
+    [DIFFICULTY_NORMAL][TRAINER_WYATT] =
     {
 #line 13186
         .trainerName = _("WYATT"),
@@ -33087,7 +33087,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13202
-    [TRAINER_ANGELINA] =
+    [DIFFICULTY_NORMAL][TRAINER_ANGELINA] =
     {
 #line 13203
         .trainerName = _("ANGELINA"),
@@ -33132,7 +33132,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13219
-    [TRAINER_KAI] =
+    [DIFFICULTY_NORMAL][TRAINER_KAI] =
     {
 #line 13220
         .trainerName = _("KAI"),
@@ -33164,7 +33164,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13232
-    [TRAINER_CHARLOTTE] =
+    [DIFFICULTY_NORMAL][TRAINER_CHARLOTTE] =
     {
 #line 13233
         .trainerName = _("CHARLOTTE"),
@@ -33198,7 +33198,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13245
-    [TRAINER_DEANDRE] =
+    [DIFFICULTY_NORMAL][TRAINER_DEANDRE] =
     {
 #line 13246
         .trainerName = _("DEANDRE"),
@@ -33252,7 +33252,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13266
-    [TRAINER_GRUNT_MAGMA_HIDEOUT_1] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_1] =
     {
 #line 13267
         .trainerName = _("GRUNT"),
@@ -33284,7 +33284,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13279
-    [TRAINER_GRUNT_MAGMA_HIDEOUT_2] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_2] =
     {
 #line 13280
         .trainerName = _("GRUNT"),
@@ -33316,7 +33316,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13292
-    [TRAINER_GRUNT_MAGMA_HIDEOUT_3] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_3] =
     {
 #line 13293
         .trainerName = _("GRUNT"),
@@ -33348,7 +33348,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13305
-    [TRAINER_GRUNT_MAGMA_HIDEOUT_4] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_4] =
     {
 #line 13306
         .trainerName = _("GRUNT"),
@@ -33391,7 +33391,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13322
-    [TRAINER_GRUNT_MAGMA_HIDEOUT_5] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_5] =
     {
 #line 13323
         .trainerName = _("GRUNT"),
@@ -33434,7 +33434,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13339
-    [TRAINER_GRUNT_MAGMA_HIDEOUT_6] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_6] =
     {
 #line 13340
         .trainerName = _("GRUNT"),
@@ -33466,7 +33466,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13352
-    [TRAINER_GRUNT_MAGMA_HIDEOUT_7] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_7] =
     {
 #line 13353
         .trainerName = _("GRUNT"),
@@ -33498,7 +33498,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13365
-    [TRAINER_GRUNT_MAGMA_HIDEOUT_8] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_8] =
     {
 #line 13366
         .trainerName = _("GRUNT"),
@@ -33530,7 +33530,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13378
-    [TRAINER_GRUNT_MAGMA_HIDEOUT_9] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_9] =
     {
 #line 13379
         .trainerName = _("GRUNT"),
@@ -33562,7 +33562,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13391
-    [TRAINER_GRUNT_MAGMA_HIDEOUT_10] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_10] =
     {
 #line 13392
         .trainerName = _("GRUNT"),
@@ -33594,7 +33594,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13404
-    [TRAINER_GRUNT_MAGMA_HIDEOUT_11] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_11] =
     {
 #line 13405
         .trainerName = _("GRUNT"),
@@ -33626,7 +33626,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13417
-    [TRAINER_GRUNT_MAGMA_HIDEOUT_12] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_12] =
     {
 #line 13418
         .trainerName = _("GRUNT"),
@@ -33658,7 +33658,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13430
-    [TRAINER_GRUNT_MAGMA_HIDEOUT_13] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_13] =
     {
 #line 13431
         .trainerName = _("GRUNT"),
@@ -33690,7 +33690,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13443
-    [TRAINER_GRUNT_MAGMA_HIDEOUT_14] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_14] =
     {
 #line 13444
         .trainerName = _("GRUNT"),
@@ -33724,7 +33724,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13456
-    [TRAINER_GRUNT_MAGMA_HIDEOUT_15] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_15] =
     {
 #line 13457
         .trainerName = _("GRUNT"),
@@ -33758,7 +33758,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13469
-    [TRAINER_GRUNT_MAGMA_HIDEOUT_16] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_16] =
     {
 #line 13470
         .trainerName = _("GRUNT"),
@@ -33792,7 +33792,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13482
-    [TRAINER_TABITHA_MAGMA_HIDEOUT] =
+    [DIFFICULTY_NORMAL][TRAINER_TABITHA_MAGMA_HIDEOUT] =
     {
 #line 13483
         .trainerName = _("TABITHA"),
@@ -33857,7 +33857,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13507
-    [TRAINER_DARCY] =
+    [DIFFICULTY_NORMAL][TRAINER_DARCY] =
     {
 #line 13508
         .trainerName = _("DARCY"),
@@ -33904,7 +33904,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13525
-    [TRAINER_MAXIE_MOSSDEEP] =
+    [DIFFICULTY_NORMAL][TRAINER_MAXIE_MOSSDEEP] =
     {
 #line 13526
         .trainerName = _("MAXIE"),
@@ -33958,7 +33958,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13546
-    [TRAINER_PETE] =
+    [DIFFICULTY_NORMAL][TRAINER_PETE] =
     {
 #line 13547
         .trainerName = _("PETE"),
@@ -33990,7 +33990,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13559
-    [TRAINER_ISABELLE] =
+    [DIFFICULTY_NORMAL][TRAINER_ISABELLE] =
     {
 #line 13560
         .trainerName = _("ISABELLE"),
@@ -34024,7 +34024,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13572
-    [TRAINER_ANDRES_1] =
+    [DIFFICULTY_NORMAL][TRAINER_ANDRES_1] =
     {
 #line 13573
         .trainerName = _("ANDRES"),
@@ -34067,7 +34067,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13589
-    [TRAINER_JOSUE] =
+    [DIFFICULTY_NORMAL][TRAINER_JOSUE] =
     {
 #line 13590
         .trainerName = _("JOSUE"),
@@ -34110,7 +34110,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13606
-    [TRAINER_CAMRON] =
+    [DIFFICULTY_NORMAL][TRAINER_CAMRON] =
     {
 #line 13607
         .trainerName = _("CAMRON"),
@@ -34142,7 +34142,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13619
-    [TRAINER_CORY_1] =
+    [DIFFICULTY_NORMAL][TRAINER_CORY_1] =
     {
 #line 13620
         .trainerName = _("CORY"),
@@ -34196,7 +34196,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13640
-    [TRAINER_CAROLINA] =
+    [DIFFICULTY_NORMAL][TRAINER_CAROLINA] =
     {
 #line 13641
         .trainerName = _("CAROLINA"),
@@ -34254,7 +34254,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13662
-    [TRAINER_ELIJAH] =
+    [DIFFICULTY_NORMAL][TRAINER_ELIJAH] =
     {
 #line 13663
         .trainerName = _("ELIJAH"),
@@ -34297,7 +34297,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13679
-    [TRAINER_CELIA] =
+    [DIFFICULTY_NORMAL][TRAINER_CELIA] =
     {
 #line 13680
         .trainerName = _("CELIA"),
@@ -34342,7 +34342,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13696
-    [TRAINER_BRYAN] =
+    [DIFFICULTY_NORMAL][TRAINER_BRYAN] =
     {
 #line 13697
         .trainerName = _("BRYAN"),
@@ -34385,7 +34385,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13713
-    [TRAINER_BRANDEN] =
+    [DIFFICULTY_NORMAL][TRAINER_BRANDEN] =
     {
 #line 13714
         .trainerName = _("BRANDEN"),
@@ -34428,7 +34428,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13730
-    [TRAINER_BRYANT] =
+    [DIFFICULTY_NORMAL][TRAINER_BRYANT] =
     {
 #line 13731
         .trainerName = _("BRYANT"),
@@ -34471,7 +34471,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13747
-    [TRAINER_SHAYLA] =
+    [DIFFICULTY_NORMAL][TRAINER_SHAYLA] =
     {
 #line 13748
         .trainerName = _("SHAYLA"),
@@ -34516,7 +34516,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13764
-    [TRAINER_KYRA] =
+    [DIFFICULTY_NORMAL][TRAINER_KYRA] =
     {
 #line 13765
         .trainerName = _("KYRA"),
@@ -34561,7 +34561,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13781
-    [TRAINER_JAIDEN] =
+    [DIFFICULTY_NORMAL][TRAINER_JAIDEN] =
     {
 #line 13782
         .trainerName = _("JAIDEN"),
@@ -34604,7 +34604,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13798
-    [TRAINER_ALIX] =
+    [DIFFICULTY_NORMAL][TRAINER_ALIX] =
     {
 #line 13799
         .trainerName = _("ALIX"),
@@ -34649,7 +34649,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13815
-    [TRAINER_HELENE] =
+    [DIFFICULTY_NORMAL][TRAINER_HELENE] =
     {
 #line 13816
         .trainerName = _("HELENE"),
@@ -34694,7 +34694,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13832
-    [TRAINER_MARLENE] =
+    [DIFFICULTY_NORMAL][TRAINER_MARLENE] =
     {
 #line 13833
         .trainerName = _("MARLENE"),
@@ -34739,7 +34739,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13849
-    [TRAINER_DEVAN] =
+    [DIFFICULTY_NORMAL][TRAINER_DEVAN] =
     {
 #line 13850
         .trainerName = _("DEVAN"),
@@ -34782,7 +34782,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13866
-    [TRAINER_JOHNSON] =
+    [DIFFICULTY_NORMAL][TRAINER_JOHNSON] =
     {
 #line 13867
         .trainerName = _("JOHNSON"),
@@ -34825,7 +34825,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13883
-    [TRAINER_MELINA] =
+    [DIFFICULTY_NORMAL][TRAINER_MELINA] =
     {
 #line 13884
         .trainerName = _("MELINA"),
@@ -34859,7 +34859,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13896
-    [TRAINER_BRANDI] =
+    [DIFFICULTY_NORMAL][TRAINER_BRANDI] =
     {
 #line 13897
         .trainerName = _("BRANDI"),
@@ -34893,7 +34893,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13909
-    [TRAINER_AISHA] =
+    [DIFFICULTY_NORMAL][TRAINER_AISHA] =
     {
 #line 13910
         .trainerName = _("AISHA"),
@@ -34927,7 +34927,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13922
-    [TRAINER_MAKAYLA] =
+    [DIFFICULTY_NORMAL][TRAINER_MAKAYLA] =
     {
 #line 13923
         .trainerName = _("MAKAYLA"),
@@ -34974,7 +34974,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13940
-    [TRAINER_FABIAN] =
+    [DIFFICULTY_NORMAL][TRAINER_FABIAN] =
     {
 #line 13941
         .trainerName = _("FABIAN"),
@@ -35006,7 +35006,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13953
-    [TRAINER_DAYTON] =
+    [DIFFICULTY_NORMAL][TRAINER_DAYTON] =
     {
 #line 13954
         .trainerName = _("DAYTON"),
@@ -35049,7 +35049,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13970
-    [TRAINER_RACHEL] =
+    [DIFFICULTY_NORMAL][TRAINER_RACHEL] =
     {
 #line 13971
         .trainerName = _("RACHEL"),
@@ -35083,7 +35083,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 13983
-    [TRAINER_LEONEL] =
+    [DIFFICULTY_NORMAL][TRAINER_LEONEL] =
     {
 #line 13984
         .trainerName = _("LEONEL"),
@@ -35123,7 +35123,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14000
-    [TRAINER_CALLIE] =
+    [DIFFICULTY_NORMAL][TRAINER_CALLIE] =
     {
 #line 14001
         .trainerName = _("CALLIE"),
@@ -35168,7 +35168,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14017
-    [TRAINER_CALE] =
+    [DIFFICULTY_NORMAL][TRAINER_CALE] =
     {
 #line 14018
         .trainerName = _("CALE"),
@@ -35211,7 +35211,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14034
-    [TRAINER_MYLES] =
+    [DIFFICULTY_NORMAL][TRAINER_MYLES] =
     {
 #line 14035
         .trainerName = _("MYLES"),
@@ -35298,7 +35298,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14067
-    [TRAINER_PAT] =
+    [DIFFICULTY_NORMAL][TRAINER_PAT] =
     {
 #line 14068
         .trainerName = _("PAT"),
@@ -35387,7 +35387,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14100
-    [TRAINER_CRISTIN_1] =
+    [DIFFICULTY_NORMAL][TRAINER_CRISTIN_1] =
     {
 #line 14101
         .trainerName = _("CRISTIN"),
@@ -35434,7 +35434,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14118
-    [TRAINER_MAY_RUSTBORO_TREECKO] =
+    [DIFFICULTY_NORMAL][TRAINER_MAY_RUSTBORO_TREECKO] =
     {
 #line 14119
         .trainerName = _("MAY"),
@@ -35479,7 +35479,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14135
-    [TRAINER_MAY_RUSTBORO_TORCHIC] =
+    [DIFFICULTY_NORMAL][TRAINER_MAY_RUSTBORO_TORCHIC] =
     {
 #line 14136
         .trainerName = _("MAY"),
@@ -35524,7 +35524,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14152
-    [TRAINER_ROXANNE_2] =
+    [DIFFICULTY_NORMAL][TRAINER_ROXANNE_2] =
     {
 #line 14153
         .trainerName = _("ROXANNE"),
@@ -35625,7 +35625,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14194
-    [TRAINER_ROXANNE_3] =
+    [DIFFICULTY_NORMAL][TRAINER_ROXANNE_3] =
     {
 #line 14195
         .trainerName = _("ROXANNE"),
@@ -35744,7 +35744,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14244
-    [TRAINER_ROXANNE_4] =
+    [DIFFICULTY_NORMAL][TRAINER_ROXANNE_4] =
     {
 #line 14245
         .trainerName = _("ROXANNE"),
@@ -35863,7 +35863,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14294
-    [TRAINER_ROXANNE_5] =
+    [DIFFICULTY_NORMAL][TRAINER_ROXANNE_5] =
     {
 #line 14295
         .trainerName = _("ROXANNE"),
@@ -36000,7 +36000,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14352
-    [TRAINER_BRAWLY_2] =
+    [DIFFICULTY_NORMAL][TRAINER_BRAWLY_2] =
     {
 #line 14353
         .trainerName = _("BRAWLY"),
@@ -36099,7 +36099,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14394
-    [TRAINER_BRAWLY_3] =
+    [DIFFICULTY_NORMAL][TRAINER_BRAWLY_3] =
     {
 #line 14395
         .trainerName = _("BRAWLY"),
@@ -36198,7 +36198,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14436
-    [TRAINER_BRAWLY_4] =
+    [DIFFICULTY_NORMAL][TRAINER_BRAWLY_4] =
     {
 #line 14437
         .trainerName = _("BRAWLY"),
@@ -36315,7 +36315,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14486
-    [TRAINER_BRAWLY_5] =
+    [DIFFICULTY_NORMAL][TRAINER_BRAWLY_5] =
     {
 #line 14487
         .trainerName = _("BRAWLY"),
@@ -36450,7 +36450,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14544
-    [TRAINER_WATTSON_2] =
+    [DIFFICULTY_NORMAL][TRAINER_WATTSON_2] =
     {
 #line 14545
         .trainerName = _("WATTSON"),
@@ -36549,7 +36549,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14586
-    [TRAINER_WATTSON_3] =
+    [DIFFICULTY_NORMAL][TRAINER_WATTSON_3] =
     {
 #line 14587
         .trainerName = _("WATTSON"),
@@ -36666,7 +36666,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14636
-    [TRAINER_WATTSON_4] =
+    [DIFFICULTY_NORMAL][TRAINER_WATTSON_4] =
     {
 #line 14637
         .trainerName = _("WATTSON"),
@@ -36783,7 +36783,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14686
-    [TRAINER_WATTSON_5] =
+    [DIFFICULTY_NORMAL][TRAINER_WATTSON_5] =
     {
 #line 14687
         .trainerName = _("WATTSON"),
@@ -36918,7 +36918,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14744
-    [TRAINER_FLANNERY_2] =
+    [DIFFICULTY_NORMAL][TRAINER_FLANNERY_2] =
     {
 #line 14745
         .trainerName = _("FLANNERY"),
@@ -37021,7 +37021,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14786
-    [TRAINER_FLANNERY_3] =
+    [DIFFICULTY_NORMAL][TRAINER_FLANNERY_3] =
     {
 #line 14787
         .trainerName = _("FLANNERY"),
@@ -37142,7 +37142,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14836
-    [TRAINER_FLANNERY_4] =
+    [DIFFICULTY_NORMAL][TRAINER_FLANNERY_4] =
     {
 #line 14837
         .trainerName = _("FLANNERY"),
@@ -37281,7 +37281,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14894
-    [TRAINER_FLANNERY_5] =
+    [DIFFICULTY_NORMAL][TRAINER_FLANNERY_5] =
     {
 #line 14895
         .trainerName = _("FLANNERY"),
@@ -37420,7 +37420,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14952
-    [TRAINER_NORMAN_2] =
+    [DIFFICULTY_NORMAL][TRAINER_NORMAN_2] =
     {
 #line 14953
         .trainerName = _("NORMAN"),
@@ -37519,7 +37519,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 14994
-    [TRAINER_NORMAN_3] =
+    [DIFFICULTY_NORMAL][TRAINER_NORMAN_3] =
     {
 #line 14995
         .trainerName = _("NORMAN"),
@@ -37636,7 +37636,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15044
-    [TRAINER_NORMAN_4] =
+    [DIFFICULTY_NORMAL][TRAINER_NORMAN_4] =
     {
 #line 15045
         .trainerName = _("NORMAN"),
@@ -37753,7 +37753,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15094
-    [TRAINER_NORMAN_5] =
+    [DIFFICULTY_NORMAL][TRAINER_NORMAN_5] =
     {
 #line 15095
         .trainerName = _("NORMAN"),
@@ -37888,7 +37888,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15152
-    [TRAINER_WINONA_2] =
+    [DIFFICULTY_NORMAL][TRAINER_WINONA_2] =
     {
 #line 15153
         .trainerName = _("WINONA"),
@@ -38007,7 +38007,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15202
-    [TRAINER_WINONA_3] =
+    [DIFFICULTY_NORMAL][TRAINER_WINONA_3] =
     {
 #line 15203
         .trainerName = _("WINONA"),
@@ -38144,7 +38144,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15260
-    [TRAINER_WINONA_4] =
+    [DIFFICULTY_NORMAL][TRAINER_WINONA_4] =
     {
 #line 15261
         .trainerName = _("WINONA"),
@@ -38281,7 +38281,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15318
-    [TRAINER_WINONA_5] =
+    [DIFFICULTY_NORMAL][TRAINER_WINONA_5] =
     {
 #line 15319
         .trainerName = _("WINONA"),
@@ -38418,7 +38418,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15376
-    [TRAINER_TATE_AND_LIZA_2] =
+    [DIFFICULTY_NORMAL][TRAINER_TATE_AND_LIZA_2] =
     {
 #line 15377
         .trainerName = _("TATE&LIZA"),
@@ -38537,7 +38537,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15426
-    [TRAINER_TATE_AND_LIZA_3] =
+    [DIFFICULTY_NORMAL][TRAINER_TATE_AND_LIZA_3] =
     {
 #line 15427
         .trainerName = _("TATE&LIZA"),
@@ -38674,7 +38674,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15484
-    [TRAINER_TATE_AND_LIZA_4] =
+    [DIFFICULTY_NORMAL][TRAINER_TATE_AND_LIZA_4] =
     {
 #line 15485
         .trainerName = _("TATE&LIZA"),
@@ -38811,7 +38811,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15542
-    [TRAINER_TATE_AND_LIZA_5] =
+    [DIFFICULTY_NORMAL][TRAINER_TATE_AND_LIZA_5] =
     {
 #line 15543
         .trainerName = _("TATE&LIZA"),
@@ -38948,7 +38948,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15600
-    [TRAINER_JUAN_2] =
+    [DIFFICULTY_NORMAL][TRAINER_JUAN_2] =
     {
 #line 15601
         .trainerName = _("JUAN"),
@@ -39065,7 +39065,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15650
-    [TRAINER_JUAN_3] =
+    [DIFFICULTY_NORMAL][TRAINER_JUAN_3] =
     {
 #line 15651
         .trainerName = _("JUAN"),
@@ -39182,7 +39182,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15700
-    [TRAINER_JUAN_4] =
+    [DIFFICULTY_NORMAL][TRAINER_JUAN_4] =
     {
 #line 15701
         .trainerName = _("JUAN"),
@@ -39317,7 +39317,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15758
-    [TRAINER_JUAN_5] =
+    [DIFFICULTY_NORMAL][TRAINER_JUAN_5] =
     {
 #line 15759
         .trainerName = _("JUAN"),
@@ -39452,7 +39452,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15816
-    [TRAINER_ANGELO] =
+    [DIFFICULTY_NORMAL][TRAINER_ANGELO] =
     {
 #line 15817
         .trainerName = _("ANGELO"),
@@ -39507,7 +39507,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15839
-    [TRAINER_DARIUS] =
+    [DIFFICULTY_NORMAL][TRAINER_DARIUS] =
     {
 #line 15840
         .trainerName = _("DARIUS"),
@@ -39539,7 +39539,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15852
-    [TRAINER_STEVEN] =
+    [DIFFICULTY_NORMAL][TRAINER_STEVEN] =
     {
 #line 15853
         .trainerName = _("STEVEN"),
@@ -39672,7 +39672,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15910
-    [TRAINER_ANABEL] =
+    [DIFFICULTY_NORMAL][TRAINER_ANABEL] =
     {
 #line 15911
         .trainerName = _("ANABEL"),
@@ -39706,7 +39706,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15923
-    [TRAINER_TUCKER] =
+    [DIFFICULTY_NORMAL][TRAINER_TUCKER] =
     {
 #line 15924
         .trainerName = _("TUCKER"),
@@ -39738,7 +39738,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15936
-    [TRAINER_SPENSER] =
+    [DIFFICULTY_NORMAL][TRAINER_SPENSER] =
     {
 #line 15937
         .trainerName = _("SPENSER"),
@@ -39770,7 +39770,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15949
-    [TRAINER_GRETA] =
+    [DIFFICULTY_NORMAL][TRAINER_GRETA] =
     {
 #line 15950
         .trainerName = _("GRETA"),
@@ -39804,7 +39804,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15962
-    [TRAINER_NOLAND] =
+    [DIFFICULTY_NORMAL][TRAINER_NOLAND] =
     {
 #line 15963
         .trainerName = _("NOLAND"),
@@ -39836,7 +39836,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15975
-    [TRAINER_LUCY] =
+    [DIFFICULTY_NORMAL][TRAINER_LUCY] =
     {
 #line 15976
         .trainerName = _("LUCY"),
@@ -39870,7 +39870,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 15988
-    [TRAINER_BRANDON] =
+    [DIFFICULTY_NORMAL][TRAINER_BRANDON] =
     {
 #line 15989
         .trainerName = _("BRANDON"),
@@ -39902,7 +39902,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16001
-    [TRAINER_ANDRES_2] =
+    [DIFFICULTY_NORMAL][TRAINER_ANDRES_2] =
     {
 #line 16002
         .trainerName = _("ANDRES"),
@@ -39945,7 +39945,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16018
-    [TRAINER_ANDRES_3] =
+    [DIFFICULTY_NORMAL][TRAINER_ANDRES_3] =
     {
 #line 16019
         .trainerName = _("ANDRES"),
@@ -39999,7 +39999,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16039
-    [TRAINER_ANDRES_4] =
+    [DIFFICULTY_NORMAL][TRAINER_ANDRES_4] =
     {
 #line 16040
         .trainerName = _("ANDRES"),
@@ -40053,7 +40053,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16060
-    [TRAINER_ANDRES_5] =
+    [DIFFICULTY_NORMAL][TRAINER_ANDRES_5] =
     {
 #line 16061
         .trainerName = _("ANDRES"),
@@ -40107,7 +40107,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16081
-    [TRAINER_CORY_2] =
+    [DIFFICULTY_NORMAL][TRAINER_CORY_2] =
     {
 #line 16082
         .trainerName = _("CORY"),
@@ -40161,7 +40161,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16102
-    [TRAINER_CORY_3] =
+    [DIFFICULTY_NORMAL][TRAINER_CORY_3] =
     {
 #line 16103
         .trainerName = _("CORY"),
@@ -40215,7 +40215,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16123
-    [TRAINER_CORY_4] =
+    [DIFFICULTY_NORMAL][TRAINER_CORY_4] =
     {
 #line 16124
         .trainerName = _("CORY"),
@@ -40269,7 +40269,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16144
-    [TRAINER_CORY_5] =
+    [DIFFICULTY_NORMAL][TRAINER_CORY_5] =
     {
 #line 16145
         .trainerName = _("CORY"),
@@ -40323,7 +40323,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16165
-    [TRAINER_PABLO_2] =
+    [DIFFICULTY_NORMAL][TRAINER_PABLO_2] =
     {
 #line 16166
         .trainerName = _("PABLO"),
@@ -40366,7 +40366,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16182
-    [TRAINER_PABLO_3] =
+    [DIFFICULTY_NORMAL][TRAINER_PABLO_3] =
     {
 #line 16183
         .trainerName = _("PABLO"),
@@ -40420,7 +40420,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16203
-    [TRAINER_PABLO_4] =
+    [DIFFICULTY_NORMAL][TRAINER_PABLO_4] =
     {
 #line 16204
         .trainerName = _("PABLO"),
@@ -40474,7 +40474,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16224
-    [TRAINER_PABLO_5] =
+    [DIFFICULTY_NORMAL][TRAINER_PABLO_5] =
     {
 #line 16225
         .trainerName = _("PABLO"),
@@ -40528,7 +40528,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16245
-    [TRAINER_KOJI_2] =
+    [DIFFICULTY_NORMAL][TRAINER_KOJI_2] =
     {
 #line 16246
         .trainerName = _("KOJI"),
@@ -40571,7 +40571,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16262
-    [TRAINER_KOJI_3] =
+    [DIFFICULTY_NORMAL][TRAINER_KOJI_3] =
     {
 #line 16263
         .trainerName = _("KOJI"),
@@ -40625,7 +40625,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16283
-    [TRAINER_KOJI_4] =
+    [DIFFICULTY_NORMAL][TRAINER_KOJI_4] =
     {
 #line 16284
         .trainerName = _("KOJI"),
@@ -40679,7 +40679,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16304
-    [TRAINER_KOJI_5] =
+    [DIFFICULTY_NORMAL][TRAINER_KOJI_5] =
     {
 #line 16305
         .trainerName = _("KOJI"),
@@ -40733,7 +40733,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16325
-    [TRAINER_CRISTIN_2] =
+    [DIFFICULTY_NORMAL][TRAINER_CRISTIN_2] =
     {
 #line 16326
         .trainerName = _("CRISTIN"),
@@ -40780,7 +40780,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16343
-    [TRAINER_CRISTIN_3] =
+    [DIFFICULTY_NORMAL][TRAINER_CRISTIN_3] =
     {
 #line 16344
         .trainerName = _("CRISTIN"),
@@ -40838,7 +40838,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16365
-    [TRAINER_CRISTIN_4] =
+    [DIFFICULTY_NORMAL][TRAINER_CRISTIN_4] =
     {
 #line 16366
         .trainerName = _("CRISTIN"),
@@ -40896,7 +40896,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16387
-    [TRAINER_CRISTIN_5] =
+    [DIFFICULTY_NORMAL][TRAINER_CRISTIN_5] =
     {
 #line 16388
         .trainerName = _("CRISTIN"),
@@ -40954,7 +40954,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16409
-    [TRAINER_FERNANDO_2] =
+    [DIFFICULTY_NORMAL][TRAINER_FERNANDO_2] =
     {
 #line 16410
         .trainerName = _("FERNANDO"),
@@ -41008,7 +41008,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16430
-    [TRAINER_FERNANDO_3] =
+    [DIFFICULTY_NORMAL][TRAINER_FERNANDO_3] =
     {
 #line 16431
         .trainerName = _("FERNANDO"),
@@ -41062,7 +41062,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16451
-    [TRAINER_FERNANDO_4] =
+    [DIFFICULTY_NORMAL][TRAINER_FERNANDO_4] =
     {
 #line 16452
         .trainerName = _("FERNANDO"),
@@ -41116,7 +41116,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16472
-    [TRAINER_FERNANDO_5] =
+    [DIFFICULTY_NORMAL][TRAINER_FERNANDO_5] =
     {
 #line 16473
         .trainerName = _("FERNANDO"),
@@ -41170,7 +41170,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16493
-    [TRAINER_SAWYER_2] =
+    [DIFFICULTY_NORMAL][TRAINER_SAWYER_2] =
     {
 #line 16494
         .trainerName = _("SAWYER"),
@@ -41213,7 +41213,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16510
-    [TRAINER_SAWYER_3] =
+    [DIFFICULTY_NORMAL][TRAINER_SAWYER_3] =
     {
 #line 16511
         .trainerName = _("SAWYER"),
@@ -41267,7 +41267,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16531
-    [TRAINER_SAWYER_4] =
+    [DIFFICULTY_NORMAL][TRAINER_SAWYER_4] =
     {
 #line 16532
         .trainerName = _("SAWYER"),
@@ -41321,7 +41321,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16552
-    [TRAINER_SAWYER_5] =
+    [DIFFICULTY_NORMAL][TRAINER_SAWYER_5] =
     {
 #line 16553
         .trainerName = _("SAWYER"),
@@ -41375,7 +41375,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16573
-    [TRAINER_GABRIELLE_2] =
+    [DIFFICULTY_NORMAL][TRAINER_GABRIELLE_2] =
     {
 #line 16574
         .trainerName = _("GABRIELLE"),
@@ -41464,7 +41464,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16606
-    [TRAINER_GABRIELLE_3] =
+    [DIFFICULTY_NORMAL][TRAINER_GABRIELLE_3] =
     {
 #line 16607
         .trainerName = _("GABRIELLE"),
@@ -41553,7 +41553,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16639
-    [TRAINER_GABRIELLE_4] =
+    [DIFFICULTY_NORMAL][TRAINER_GABRIELLE_4] =
     {
 #line 16640
         .trainerName = _("GABRIELLE"),
@@ -41642,7 +41642,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16672
-    [TRAINER_GABRIELLE_5] =
+    [DIFFICULTY_NORMAL][TRAINER_GABRIELLE_5] =
     {
 #line 16673
         .trainerName = _("GABRIELLE"),
@@ -41731,7 +41731,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16705
-    [TRAINER_THALIA_2] =
+    [DIFFICULTY_NORMAL][TRAINER_THALIA_2] =
     {
 #line 16706
         .trainerName = _("THALIA"),
@@ -41776,7 +41776,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16722
-    [TRAINER_THALIA_3] =
+    [DIFFICULTY_NORMAL][TRAINER_THALIA_3] =
     {
 #line 16723
         .trainerName = _("THALIA"),
@@ -41832,7 +41832,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16743
-    [TRAINER_THALIA_4] =
+    [DIFFICULTY_NORMAL][TRAINER_THALIA_4] =
     {
 #line 16744
         .trainerName = _("THALIA"),
@@ -41888,7 +41888,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16764
-    [TRAINER_THALIA_5] =
+    [DIFFICULTY_NORMAL][TRAINER_THALIA_5] =
     {
 #line 16765
         .trainerName = _("THALIA"),
@@ -41944,7 +41944,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16785
-    [TRAINER_MARIELA] =
+    [DIFFICULTY_NORMAL][TRAINER_MARIELA] =
     {
 #line 16786
         .trainerName = _("MARIELA"),
@@ -41976,7 +41976,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16797
-    [TRAINER_ALVARO] =
+    [DIFFICULTY_NORMAL][TRAINER_ALVARO] =
     {
 #line 16798
         .trainerName = _("ALVARO"),
@@ -42017,7 +42017,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16813
-    [TRAINER_EVERETT] =
+    [DIFFICULTY_NORMAL][TRAINER_EVERETT] =
     {
 #line 16814
         .trainerName = _("EVERETT"),
@@ -42047,7 +42047,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16825
-    [TRAINER_RED] =
+    [DIFFICULTY_NORMAL][TRAINER_RED] =
     {
 #line 16826
         .trainerName = _("RED"),
@@ -42077,7 +42077,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16837
-    [TRAINER_LEAF] =
+    [DIFFICULTY_NORMAL][TRAINER_LEAF] =
     {
 #line 16838
         .trainerName = _("LEAF"),
@@ -42109,7 +42109,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16849
-    [TRAINER_BRENDAN_PLACEHOLDER] =
+    [DIFFICULTY_NORMAL][TRAINER_BRENDAN_PLACEHOLDER] =
     {
 #line 16850
         .trainerName = _("BRENDAN"),
@@ -42139,7 +42139,7 @@ F_TRAINER_FEMALE |
         },
     },
 #line 16861
-    [TRAINER_MAY_PLACEHOLDER] =
+    [DIFFICULTY_NORMAL][TRAINER_MAY_PLACEHOLDER] =
     {
 #line 16862
         .trainerName = _("MAY"),
