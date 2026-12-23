@@ -28,7 +28,6 @@
 #include "task.h"
 #include "constants/rgb.h"
 #include "constants/songs.h"
-#include "party_menu.h"
 
 /*
  * Move relearner state machine
@@ -736,8 +735,6 @@ static void DoMoveRelearnerMain(void)
     case MENU_STATE_RETURN_TO_FIELD:
         if (!gPaletteFade.active)
         {
-            bool8 returnToParty = FALSE;
-
             if (gInitialSummaryScreenCallback != NULL)
             {
                 switch (gRelearnMode)
@@ -753,10 +750,6 @@ static void DoMoveRelearnerMain(void)
                     break;
                 }
             }
-            else if (FlagGet(FLAG_PARTY_MOVES))
-            {
-                returnToParty = TRUE;
-            }
             else
             {
                 SetMainCallback2(CB2_ReturnToField);
@@ -764,11 +757,6 @@ static void DoMoveRelearnerMain(void)
 
             FreeMoveRelearnerResources();
             gRelearnMode = RELEARN_MODE_NONE;
-            if (returnToParty)
-            {
-                CB2_ReturnToPartyMenuFromSummaryScreen();
-                FlagClear(FLAG_PARTY_MOVES);
-            }
         }
         break;
     case MENU_STATE_FADE_FROM_SUMMARY_SCREEN:
