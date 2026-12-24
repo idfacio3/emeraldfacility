@@ -6582,6 +6582,29 @@ enum PokemonCry GetCryIdBySpecies(enum Species species)
     return gSpeciesInfo[species].cryId;
 }
 
+// The Facility: custom regional stones and two-way "swap" cross-evolutions
+// (A evolves into B and B evolves back into A) don't count as family links
+// when working out a species' pre-evolution. Without this, pre-evolution
+// lookups loop forever (e.g. Rattata <-> Rattata-Alola, Articuno <-> Zapdos).
+static bool32 IsSwapEvolution(enum Species source, const struct Evolution *evo)
+{
+    const struct Evolution *back;
+    u32 k;
+
+    if (evo->method == EVO_ITEM && evo->param >= ITEM_ALOLA_STONE && evo->param <= ITEM_UNOVA_STONE)
+        return TRUE;
+
+    back = GetSpeciesEvolutions(evo->targetSpecies);
+    if (back == NULL)
+        return FALSE;
+    for (k = 0; back[k].method != EVOLUTIONS_END; k++)
+    {
+        if (SanitizeSpeciesId(back[k].targetSpecies) == source)
+            return TRUE;
+    }
+    return FALSE;
+}
+
 enum Species GetSpeciesPreEvolution(enum Species species)
 {
     int i, j;
@@ -6597,12 +6620,27 @@ enum Species GetSpeciesPreEvolution(enum Species species)
 
         for (j = 0; evolutions[j].method != EVOLUTIONS_END; j++)
         {
-            if (IsSpeciesEnabled(evolutions[j].targetSpecies) && SanitizeSpeciesId(evolutions[j].targetSpecies) == species)
+            if (IsSpeciesEnabled(evolutions[j].targetSpecies) && SanitizeSpeciesId(evolutions[j].targetSpecies) == species
+             && !IsSwapEvolution(i, &evolutions[j]))
                 return i;
         }
     }
 
     return SPECIES_NONE;
+}
+
+// The Facility: walks back to the base form, capped so a bad evolution loop can never hang the game.
+enum Species GetSpeciesBaseForm(enum Species species)
+{
+    u32 steps;
+    for (steps = 0; steps < MAX_PRE_EVO_STEPS; steps++)
+    {
+        enum Species pre = GetSpeciesPreEvolution(species);
+        if (pre == SPECIES_NONE)
+            break;
+        species = pre;
+    }
+    return species;
 }
 
 void UpdateDaysPassedSinceFormChange(u16 days)

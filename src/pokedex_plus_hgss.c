@@ -5067,7 +5067,8 @@ static bool8 CalculateMoves(void)
     if (HGSS_SHOW_EGG_MOVES_FOR_EVOS)
     {
         enum Species preSpecies = species;
-        while (preSpecies != SPECIES_NONE)
+        u32 preEvoSteps = 0;
+        while (preSpecies != SPECIES_NONE && preEvoSteps++ < MAX_PRE_EVO_STEPS)
         {
             numEggMoves = GetEggMovesBySpecies(preSpecies, statsMovesEgg);
             preSpecies = GetSpeciesPreEvolution(preSpecies);
@@ -5103,8 +5104,7 @@ static enum Move GetSelectedMove(enum Species species, u32 selected)
         if (!HGSS_SHOW_EGG_MOVES_FOR_EVOS)
             return GetSpeciesEggMoves(species)[selected];
         enum Species preSpecies = species;
-        while (GetSpeciesPreEvolution(preSpecies) != SPECIES_NONE)
-            preSpecies = GetSpeciesPreEvolution(preSpecies);
+        preSpecies = GetSpeciesBaseForm(preSpecies);
         return GetSpeciesEggMoves(preSpecies)[selected];
     }
     selected -= sPokedexView->numEggMoves;
