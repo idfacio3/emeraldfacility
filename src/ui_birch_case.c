@@ -128,24 +128,99 @@ struct MonChoiceData{ // This is the format used to define a mon, everything lef
 };
 
 //
-//  Making Changes Here Changes The Options In The UI. This is where you define your mons
+//  The Facility: each ball picks ONE option from its pool, once per save file.
+//  The pick is based on the player's trainer ID, so it's stable across soft resets
+//  and reopening the case, but different on every new save.
 //
-static const struct MonChoiceData sStarterChoices[9] = 
+//  To add options, add more lines to a ball's pool (same format as the existing line).
+//  A pool with one line always gives that Pokemon.
+//
+static const struct MonChoiceData sPool_TopFirst[] =
 {
-    [BALL_TOP_FIRST]        = {SPECIES_FROAKIE, 6, ITEM_MYSTIC_WATER, BALL_LUXURY, NATURE_JOLLY, 1, MON_MALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_GROWL, MOVE_POUND, MOVE_WATER_GUN, MOVE_FIRE_PLEDGE}, 0, 0, 0},
-    [BALL_TOP_SECOND]       = {SPECIES_SPRIGATITO, 6, ITEM_MIRACLE_SEED, BALL_DUSK, NATURE_JOLLY, 1, MON_FEMALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_TAIL_WHIP, MOVE_SCRATCH, MOVE_LEAFAGE, MOVE_WATER_PLEDGE}, 0, 0, 0},
-    [BALL_MIDDLE_FIRST]     = {SPECIES_SCORBUNNY, 6, ITEM_CHARCOAL, BALL_PREMIER, NATURE_JOLLY, 1, MON_FEMALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_GROWL, MOVE_TACKLE, MOVE_EMBER, MOVE_GRASS_PLEDGE}, 1, 0, 0},
-
-    [BALL_TOP_THIRD]        = {SPECIES_AXEW, 6, ITEM_DRAGON_FANG, BALL_FRIEND, NATURE_JOLLY, 1, MON_MALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_LEER, MOVE_SCRATCH, MOVE_BITE, MOVE_SPIRIT_BREAK}, 0, 0, 0},
-    [BALL_TOP_FOURTH]       = {SPECIES_TINKATINK, 6, ITEM_FAIRY_FEATHER, BALL_DREAM, NATURE_JOLLY, 1, MON_FEMALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_ASTONISH, MOVE_FAIRY_WIND, MOVE_BABY_DOLL_EYES, MOVE_CRABHAMMER}, 0, 0, 0},
-    [BALL_MIDDLE_THIRD]     = {SPECIES_GASTLY, 6, ITEM_SPELL_TAG, BALL_MOON, NATURE_JOLLY, 0, MON_FEMALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_LICK, MOVE_CONFUSE_RAY, MOVE_HYPNOSIS, MOVE_STRANGE_STEAM}, 1, 0, 0},
-
-    [BALL_MIDDLE_SECOND]    = {SPECIES_LILLIPUP, 6, ITEM_SILK_SCARF, BALL_TIMER, NATURE_JOLLY, 0, MON_MALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_LEER, MOVE_TACKLE, MOVE_WORK_UP, MOVE_MYSTICAL_POWER}, 0, 0, 0},
-    [BALL_BOTTOM_FIRST]     = {SPECIES_EEVEE, 6, ITEM_EVIOLITE, BALL_BEAST, NATURE_JOLLY, 2, MON_FEMALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_COVET, MOVE_TACKLE, MOVE_SAND_ATTACK, MOVE_HIDDEN_POWER}, 1, 0, 0},
-    [BALL_BOTTOM_SECOND]    = {SPECIES_PIKACHU, 6, ITEM_MAGNET, BALL_ULTRA, NATURE_JOLLY, 0, MON_MALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_QUICK_ATTACK, MOVE_NUZZLE, MOVE_THUNDER_SHOCK, MOVE_ICE_FANG}, 1, 0, 0},
-
-    
+    {SPECIES_FROAKIE, 6, ITEM_MYSTIC_WATER, BALL_LUXURY, NATURE_JOLLY, 1, MON_MALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_GROWL, MOVE_POUND, MOVE_WATER_GUN, MOVE_FIRE_PLEDGE}, 0, 0, 0},
 };
+
+static const struct MonChoiceData sPool_TopSecond[] =
+{
+    {SPECIES_SPRIGATITO, 6, ITEM_MIRACLE_SEED, BALL_DUSK, NATURE_JOLLY, 1, MON_FEMALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_TAIL_WHIP, MOVE_SCRATCH, MOVE_LEAFAGE, MOVE_WATER_PLEDGE}, 0, 0, 0},
+};
+
+static const struct MonChoiceData sPool_MiddleFirst[] =
+{
+    {SPECIES_SCORBUNNY, 6, ITEM_CHARCOAL, BALL_PREMIER, NATURE_JOLLY, 1, MON_FEMALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_GROWL, MOVE_TACKLE, MOVE_EMBER, MOVE_GRASS_PLEDGE}, 1, 0, 0},
+};
+
+static const struct MonChoiceData sPool_TopThird[] =
+{
+    {SPECIES_AXEW, 6, ITEM_DRAGON_FANG, BALL_FRIEND, NATURE_JOLLY, 1, MON_MALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_LEER, MOVE_SCRATCH, MOVE_BITE, MOVE_SPIRIT_BREAK}, 0, 0, 0},
+};
+
+static const struct MonChoiceData sPool_TopFourth[] =
+{
+    {SPECIES_TINKATINK, 6, ITEM_FAIRY_FEATHER, BALL_DREAM, NATURE_JOLLY, 1, MON_FEMALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_ASTONISH, MOVE_FAIRY_WIND, MOVE_BABY_DOLL_EYES, MOVE_CRABHAMMER}, 0, 0, 0},
+};
+
+static const struct MonChoiceData sPool_MiddleThird[] =
+{
+    {SPECIES_GASTLY, 6, ITEM_SPELL_TAG, BALL_MOON, NATURE_JOLLY, 0, MON_FEMALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_LICK, MOVE_CONFUSE_RAY, MOVE_HYPNOSIS, MOVE_STRANGE_STEAM}, 1, 0, 0},
+};
+
+static const struct MonChoiceData sPool_MiddleSecond[] =
+{
+    {SPECIES_LILLIPUP, 6, ITEM_SILK_SCARF, BALL_TIMER, NATURE_JOLLY, 0, MON_MALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_LEER, MOVE_TACKLE, MOVE_WORK_UP, MOVE_MYSTICAL_POWER}, 0, 0, 0},
+};
+
+static const struct MonChoiceData sPool_BottomFirst[] =
+{
+    {SPECIES_EEVEE, 6, ITEM_EVIOLITE, BALL_BEAST, NATURE_JOLLY, 2, MON_FEMALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_COVET, MOVE_TACKLE, MOVE_SAND_ATTACK, MOVE_HIDDEN_POWER}, 1, 0, 0},
+};
+
+static const struct MonChoiceData sPool_BottomSecond[] =
+{
+    {SPECIES_PIKACHU, 6, ITEM_MAGNET, BALL_ULTRA, NATURE_JOLLY, 0, MON_MALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_QUICK_ATTACK, MOVE_NUZZLE, MOVE_THUNDER_SHOCK, MOVE_ICE_FANG}, 1, 0, 0},
+};
+
+#define STARTER_POOL(pool) {pool, ARRAY_COUNT(pool)}
+
+static const struct
+{
+    const struct MonChoiceData *options;
+    u8 count;
+} sStarterPools[9] =
+{
+    [BALL_TOP_FIRST] = STARTER_POOL(sPool_TopFirst),
+    [BALL_TOP_SECOND] = STARTER_POOL(sPool_TopSecond),
+    [BALL_MIDDLE_FIRST] = STARTER_POOL(sPool_MiddleFirst),
+    [BALL_TOP_THIRD] = STARTER_POOL(sPool_TopThird),
+    [BALL_TOP_FOURTH] = STARTER_POOL(sPool_TopFourth),
+    [BALL_MIDDLE_THIRD] = STARTER_POOL(sPool_MiddleThird),
+    [BALL_MIDDLE_SECOND] = STARTER_POOL(sPool_MiddleSecond),
+    [BALL_BOTTOM_FIRST] = STARTER_POOL(sPool_BottomFirst),
+    [BALL_BOTTOM_SECOND] = STARTER_POOL(sPool_BottomSecond),
+};
+
+// Filled in by BirchCase_RollStarters() when the case opens.
+EWRAM_DATA static struct MonChoiceData sStarterChoices[9] = {0};
+
+static void BirchCase_RollStarters(void)
+{
+    u32 otId = gSaveBlock2Ptr->playerTrainerId[0]
+             | (gSaveBlock2Ptr->playerTrainerId[1] << 8)
+             | (gSaveBlock2Ptr->playerTrainerId[2] << 16)
+             | (gSaveBlock2Ptr->playerTrainerId[3] << 24);
+    u32 i;
+
+    for (i = 0; i < ARRAY_COUNT(sStarterPools); i++)
+    {
+        u32 x = otId ^ ((i + 1) * 0x9E3779B9);
+        x ^= x >> 16;
+        x *= 0x7FEB352D;
+        x ^= x >> 15;
+        x *= 0x846CA68B;
+        x ^= x >> 16;
+        sStarterChoices[i] = sStarterPools[i].options[x % sStarterPools[i].count];
+    }
+}
 
 //==========EWRAM==========//
 static EWRAM_DATA struct MenuResources *sBirchCaseDataPtr = NULL;
@@ -503,6 +578,7 @@ void BirchCase_Init(MainCallback callback)
     sBirchCaseDataPtr->savedCallback = callback;
 
     sBirchCaseDataPtr->handSpriteId = SPRITE_NONE;
+    BirchCase_RollStarters();
 
     for(i=0; i < 9; i++)
     {
