@@ -661,6 +661,15 @@ void Script_RequestWriteVar_Internal(u32 varId)
 
 void StartNewPokeballCaseUI(void)
 {
+    gBirchCaseMode = BIRCH_CASE_MODE_NORMAL;
+    FadeScreen(FADE_TO_BLACK, 0);
+    CreateTask(Task_OpenBirchCase, 0);
+}
+
+// The Facility: the secret case (opened with the Secret Key) shows 9 random catch-zone Pokemon.
+void StartSecretPokeballCaseUI(void)
+{
+    gBirchCaseMode = BIRCH_CASE_MODE_SECRET;
     FadeScreen(FADE_TO_BLACK, 0);
     CreateTask(Task_OpenBirchCase, 0);
 }

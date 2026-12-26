@@ -1,44 +1,193 @@
 mapscripts EmeraldFacilityEntrance_MapScripts {}
 
-script EmeraldFacilityEntrance_EventScript_StarterCase{
+// Object local IDs in this map (order in Porymap's object list):
+//   1 = starter case box, 2 = secret case box, 6 = welcome bot, 10 = Pokedex
+const LOCALID_STARTER_CASE = 1
+const LOCALID_SECRET_CASE = 2
+const LOCALID_WELCOME_BOT = 6
+const LOCALID_POKEDEX = 10
 
-    lockall
-    msgbox ("Choose your starter.")
-        callnative(StartNewPokeballCaseUI)
-         waitstate
-            if(var(VAR_RESULT) == MON_GIVEN_TO_PARTY){
-                playfanfare(MUS_OBTAIN_ITEM)
-                msgbox("You have chosen your starter!")
-                removeobject(1)
-                setflag(FLAG_UNUSED_0x020)
-            }                    
-    waitmessage
-    releaseall
-    end
-    
-}
 // ---------------------------------------------------------------------------
-// Placeholders: real versions coming once the objects are placed in Porymap.
+// Starter case
+// ---------------------------------------------------------------------------
+script EmeraldFacilityEntrance_EventScript_StarterCase {
+    lockall
+    msgbox("Choose your starter.")
+    callnative(StartNewPokeballCaseUI)
+    waitstate
+    if (var(VAR_RESULT) != MON_CANT_GIVE) {
+        playfanfare(MUS_OBTAIN_ITEM)
+        msgbox("You have chosen your starter!")
+        waitfanfare
+        removeobject(LOCALID_STARTER_CASE)
+        setflag(FLAG_FACILITY_STARTER_CHOSEN)
+    }
+    releaseall
+}
+
+// ---------------------------------------------------------------------------
+// Secret case (needs the Secret Key hidden in this room)
+// ---------------------------------------------------------------------------
+script EmeraldFacilityEntrance_EventScript_SecretCase {
+    lockall
+    checkitem(ITEM_SECRET_KEY)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox(format("This case is locked tight. There's a small keyhole on the front."))
+        releaseall
+        end
+    }
+    msgbox(format("The Secret Key fits the lock! A different set of Pokémon is inside."))
+    callnative(StartSecretPokeballCaseUI)
+    waitstate
+    if (var(VAR_RESULT) != MON_CANT_GIVE) {
+        playfanfare(MUS_OBTAIN_ITEM)
+        msgbox("You took a Pokémon from the secret case!")
+        waitfanfare
+        removeobject(LOCALID_SECRET_CASE)
+        setflag(FLAG_FACILITY_SECRET_STARTER_CHOSEN)
+    }
+    releaseall
+}
+
+// ---------------------------------------------------------------------------
+// Welcome bot: stops the player at the checkpoint and hands over the Running Shoes
 // ---------------------------------------------------------------------------
 script EmeraldFacilityEntrance_EventScript_Checkpoint {
     lockall
-    msgbox("Checkpoint (placeholder).")
-    setvar(VAR_TEMP_0, 1)
+    playse(SE_PIN)
+    applymovement(LOCALID_WELCOME_BOT, Common_Movement_ExclamationMark)
+    waitmovement(0)
+    turnobject(LOCALID_WELCOME_BOT, DIR_EAST)
+    turnobject(OBJ_EVENT_ID_PLAYER, DIR_WEST)
+    msgbox(format("Welcome to Emerald Facility! Please put on these shoes."))
+    setflag(FLAG_SYS_B_DASH)
+    playfanfare(MUS_OBTAIN_ITEM)
+    msgbox(format("{PLAYER} put on the Running Shoes!"))
+    waitfanfare
+    msgbox(format("Hold the B Button to run."))
+    call(EmeraldFacilityEntrance_EventScript_WelcomeSpeech)
+    setvar(VAR_FACILITY_ENTRANCE_STATE, 1)
     releaseall
 }
 
+script EmeraldFacilityEntrance_EventScript_WelcomeBot {
+    lock
+    faceplayer
+    if (var(VAR_FACILITY_ENTRANCE_STATE) == 0) {
+        // Talked to before crossing the checkpoint: same greeting, same shoes.
+        msgbox(format("Welcome to Emerald Facility! Please put on these shoes."))
+        setflag(FLAG_SYS_B_DASH)
+        playfanfare(MUS_OBTAIN_ITEM)
+        msgbox(format("{PLAYER} put on the Running Shoes!"))
+        waitfanfare
+        msgbox(format("Hold the B Button to run."))
+        setvar(VAR_FACILITY_ENTRANCE_STATE, 1)
+    }
+    call(EmeraldFacilityEntrance_EventScript_WelcomeSpeech)
+    release
+}
+
+script EmeraldFacilityEntrance_EventScript_WelcomeSpeech {
+    msgbox(format("Up ahead, you can select your starter Pokémon from the case and pick up your Pokédex."))
+    msgbox(format("You may also customize your battle experience with battle items like the Tera Orb and the Z-Power Ring!"))
+    msgbox(format("Just remember: whatever items you pick will also be enabled for the facility's bots!"))
+    msgbox(format("Again, welcome to Emerald Facility."))
+    return
+}
+
+// ---------------------------------------------------------------------------
+// Pokedex
+// ---------------------------------------------------------------------------
+script EmeraldFacilityEntrance_EventScript_Pokedex {
+    lockall
+    playfanfare(MUS_OBTAIN_ITEM)
+    msgbox(format("{PLAYER} received the Pokédex!"))
+    waitfanfare
+    setflag(FLAG_SYS_POKEDEX_GET)
+    setflag(FLAG_RECEIVED_POKEDEX_FROM_BIRCH)
+    special(SetUnlockedPokedexFlags)
+    special(EnableNationalPokedex)
+    removeobject(LOCALID_POKEDEX)
+    setflag(FLAG_FACILITY_GOT_POKEDEX)
+    releaseall
+}
+
+// ---------------------------------------------------------------------------
+// Battle gimmick items. Reversible: the ball stays, and talking to it again
+// offers to put the item back. Having the item in the bag is what turns the
+// gimmick on, for the player AND for the facility's bots.
+// ---------------------------------------------------------------------------
 script EmeraldFacilityEntrance_EventScript_MegaRing {
-    msgbox("Mega Ring (placeholder).", MSGBOX_NPC)
+    lock
+    checkitem(ITEM_MEGA_RING)
+    if (var(VAR_RESULT) == TRUE) {
+        msgbox(format("Put the Mega Ring back? You and the bots will no longer be able to Mega Evolve."), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == YES) {
+            removeitem(ITEM_MEGA_RING)
+            msgbox("You put the Mega Ring back.")
+        }
+    } else {
+        msgbox(format("It's a Mega Ring! It lets Pokémon holding a Mega Stone Mega Evolve. The bots will be able to Mega Evolve too. Take it?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == YES) {
+            giveitem(ITEM_MEGA_RING)
+        }
+    }
+    release
 }
 
 script EmeraldFacilityEntrance_EventScript_ZRing {
-    msgbox("Z-Power Ring (placeholder).", MSGBOX_NPC)
+    lock
+    checkitem(ITEM_Z_POWER_RING)
+    if (var(VAR_RESULT) == TRUE) {
+        msgbox(format("Put the Z-Power Ring back? You and the bots will no longer be able to use Z-Moves."), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == YES) {
+            removeitem(ITEM_Z_POWER_RING)
+            msgbox("You put the Z-Power Ring back.")
+        }
+    } else {
+        msgbox(format("It's a Z-Power Ring! It lets Pokémon holding a Z-Crystal use Z-Moves. The bots will be able to use Z-Moves too. Take it?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == YES) {
+            giveitem(ITEM_Z_POWER_RING)
+        }
+    }
+    release
 }
 
 script EmeraldFacilityEntrance_EventScript_DynamaxBand {
-    msgbox("Dynamax Band (placeholder).", MSGBOX_NPC)
+    lock
+    checkitem(ITEM_DYNAMAX_BAND)
+    if (var(VAR_RESULT) == TRUE) {
+        msgbox(format("Put the Dynamax Band back? You and the bots will no longer be able to Dynamax."), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == YES) {
+            removeitem(ITEM_DYNAMAX_BAND)
+            clearflag(FLAG_FACILITY_DYNAMAX_ENABLED)
+            msgbox("You put the Dynamax Band back.")
+        }
+    } else {
+        msgbox(format("It's a Dynamax Band! It lets your Pokémon Dynamax in battle. The bots will be able to Dynamax too. Take it?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == YES) {
+            giveitem(ITEM_DYNAMAX_BAND)
+            setflag(FLAG_FACILITY_DYNAMAX_ENABLED)
+        }
+    }
+    release
 }
 
 script EmeraldFacilityEntrance_EventScript_TeraOrb {
-    msgbox("Tera Orb (placeholder).", MSGBOX_NPC)
+    lock
+    checkitem(ITEM_TERA_ORB)
+    if (var(VAR_RESULT) == TRUE) {
+        msgbox(format("Put the Tera Orb back? You and the bots will no longer be able to Terastallize."), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == YES) {
+            removeitem(ITEM_TERA_ORB)
+            msgbox("You put the Tera Orb back.")
+        }
+    } else {
+        msgbox(format("It's a Tera Orb! It lets your Pokémon Terastallize once, then recharges at a Pokémon Center. The bots will be able to Terastallize too. Take it?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == YES) {
+            giveitem(ITEM_TERA_ORB)
+            setflag(FLAG_FACILITY_TERA_ORB_CHARGED)
+        }
+    }
+    release
 }

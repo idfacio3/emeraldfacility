@@ -120,6 +120,8 @@ bool32 CanUseZMove(enum BattlerId battler)
         || (!(gBattleTypeFlags & BATTLE_TYPE_MULTI) && position == B_POSITION_PLAYER_RIGHT))
         && !CheckBagHasItem(ITEM_Z_POWER_RING, 1))
         return FALSE;
+    if (!FacilityGimmickUnlockedForBots(battler, ITEM_Z_POWER_RING))
+        return FALSE;
 
     // Add '| BATTLE_TYPE_FRONTIER' to below if issues occur
     if (gBattleTypeFlags & (BATTLE_TYPE_SAFARI | BATTLE_TYPE_CATCH_TUTORIAL))

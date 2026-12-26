@@ -51,11 +51,11 @@
 
 #else
 
-#define FLAG_UNUSED_0x020    0x20 // Unused Flag
-#define FLAG_UNUSED_0x021    0x21 // Unused Flag
-#define FLAG_UNUSED_0x022    0x22 // Unused Flag
-#define FLAG_UNUSED_0x023    0x23 // Unused Flag
-#define FLAG_UNUSED_0x024    0x24 // Unused Flag
+#define FLAG_FACILITY_STARTER_CHOSEN                     0x20 // The Facility: picked a starter from the case
+#define FLAG_FACILITY_SECRET_STARTER_CHOSEN              0x21 // The Facility: picked from the secret case
+#define FLAG_FACILITY_GOT_POKEDEX                        0x22 // The Facility: took the Pokedex in the entrance
+#define FLAG_FACILITY_TERA_ORB_CHARGED                   0x23 // The Facility: Tera Orb charge (B_FLAG_TERA_ORB_CHARGED)
+#define FLAG_FACILITY_DYNAMAX_ENABLED                    0x24 // The Facility: Dynamax allowed (B_FLAG_DYNAMAX_BATTLE)
 #define FLAG_UNUSED_0x025    0x25 // Unused Flag
 #define FLAG_UNUSED_0x026    0x26 // Unused Flag
 #define FLAG_UNUSED_0x027    0x27 // Unused Flag
@@ -665,7 +665,7 @@
 #define FLAG_HIDDEN_ITEM_ROUTE_105_BIG_PEARL                 (FLAG_HIDDEN_ITEMS_START + 0x6F)
 
 #define FLAG_UNUSED_0x264  0x264 // Unused Flag
-#define FLAG_UNUSED_0x265  0x265 // Unused Flag
+#define FLAG_HIDDEN_ITEM_FACILITY_ENTRANCE_SECRET_KEY    0x265 // The Facility: hidden Secret Key in the entrance
 #define FLAG_UNUSED_0x266  0x266 // Unused Flag
 #define FLAG_UNUSED_0x267  0x267 // Unused Flag
 #define FLAG_UNUSED_0x268  0x268 // Unused Flag

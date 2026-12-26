@@ -137,14 +137,14 @@ struct MonChoiceData{ // This is the format used to define a mon, everything lef
 //
 static const struct MonChoiceData sPool_TopFirst[] =
 {
-    {SPECIES_FROAKIE, 6, ITEM_MYSTIC_WATER, BALL_LUXURY, NATURE_JOLLY, 1, MON_MALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_POUND, MOVE_GROWL, MOVE_BUBBLE, MOVE_NONE}, 0, 0, 0},
+    {SPECIES_FROAKIE, 6, ITEM_MYSTIC_WATER, BALL_LUXURY, NATURE_JOLLY, 2, MON_MALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_POUND, MOVE_GROWL, MOVE_BUBBLE, MOVE_NONE}, 0, 0, 0},
     {SPECIES_POPPLIO, 6, ITEM_MYSTIC_WATER, BALL_LUXURY, NATURE_JOLLY, 0, MON_FEMALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_POUND, MOVE_WATER_GUN, MOVE_GROWL, MOVE_NONE}, 0, 0, 0},
     {SPECIES_MUDKIP, 6, ITEM_MYSTIC_WATER, BALL_LUXURY, NATURE_JOLLY, 0, MON_MALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_TACKLE, MOVE_GROWL, MOVE_MUD_SLAP, MOVE_NONE}, 0, 0, 0},
 };
 
 static const struct MonChoiceData sPool_TopSecond[] =
 {
-    {SPECIES_SPRIGATITO, 6, ITEM_MIRACLE_SEED, BALL_DUSK, NATURE_JOLLY, 1, MON_FEMALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_SCRATCH, MOVE_TAIL_WHIP, MOVE_LEAFAGE, MOVE_NONE}, 0, 0, 0},
+    {SPECIES_SPRIGATITO, 6, ITEM_MIRACLE_SEED, BALL_DUSK, NATURE_JOLLY, 2, MON_FEMALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_SCRATCH, MOVE_TAIL_WHIP, MOVE_LEAFAGE, MOVE_NONE}, 0, 0, 0},
     {SPECIES_ROWLET, 6, ITEM_MIRACLE_SEED, BALL_DUSK, NATURE_JOLLY, 0, MON_MALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_TACKLE, MOVE_LEAFAGE, MOVE_GROWL, MOVE_NONE}, 0, 0, 0},
     {SPECIES_TREECKO, 6, ITEM_MIRACLE_SEED, BALL_DUSK, NATURE_JOLLY, 0, MON_FEMALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_POUND, MOVE_LEER, MOVE_ABSORB, MOVE_NONE}, 0, 0, 0},
 };
@@ -200,11 +200,13 @@ static const struct MonChoiceData sPool_BottomSecond[] =
 
 #define STARTER_POOL(pool) {pool, ARRAY_COUNT(pool)}
 
-static const struct
+struct StarterPool
 {
     const struct MonChoiceData *options;
     u8 count;
-} sStarterPools[9] =
+};
+
+static const struct StarterPool sStarterPools[9] =
 {
     [BALL_TOP_FIRST] = STARTER_POOL(sPool_TopFirst),
     [BALL_TOP_SECOND] = STARTER_POOL(sPool_TopSecond),
@@ -217,6 +219,72 @@ static const struct
     [BALL_BOTTOM_SECOND] = STARTER_POOL(sPool_BottomSecond),
 };
 
+
+//
+//  The Facility: SECRET case (opened with the Secret Key). Same format as above, separate lists.
+//  PLACEHOLDERS: replace the Magikarp lines with the real picks.
+//
+static const struct MonChoiceData sSecretPool_TopFirst[] =
+{
+    {SPECIES_MAGIKARP, 6, ITEM_NONE, BALL_POKE, NATURE_JOLLY, 0, MON_MALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_SPLASH, MOVE_NONE, MOVE_NONE, MOVE_NONE}, 0, 0, 0}, // PLACEHOLDER
+};
+
+static const struct MonChoiceData sSecretPool_TopSecond[] =
+{
+    {SPECIES_MAGIKARP, 6, ITEM_NONE, BALL_POKE, NATURE_JOLLY, 0, MON_MALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_SPLASH, MOVE_NONE, MOVE_NONE, MOVE_NONE}, 0, 0, 0}, // PLACEHOLDER
+};
+
+static const struct MonChoiceData sSecretPool_MiddleFirst[] =
+{
+    {SPECIES_MAGIKARP, 6, ITEM_NONE, BALL_POKE, NATURE_JOLLY, 0, MON_MALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_SPLASH, MOVE_NONE, MOVE_NONE, MOVE_NONE}, 0, 0, 0}, // PLACEHOLDER
+};
+
+static const struct MonChoiceData sSecretPool_TopThird[] =
+{
+    {SPECIES_MAGIKARP, 6, ITEM_NONE, BALL_POKE, NATURE_JOLLY, 0, MON_MALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_SPLASH, MOVE_NONE, MOVE_NONE, MOVE_NONE}, 0, 0, 0}, // PLACEHOLDER
+};
+
+static const struct MonChoiceData sSecretPool_TopFourth[] =
+{
+    {SPECIES_MAGIKARP, 6, ITEM_NONE, BALL_POKE, NATURE_JOLLY, 0, MON_MALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_SPLASH, MOVE_NONE, MOVE_NONE, MOVE_NONE}, 0, 0, 0}, // PLACEHOLDER
+};
+
+static const struct MonChoiceData sSecretPool_MiddleThird[] =
+{
+    {SPECIES_MAGIKARP, 6, ITEM_NONE, BALL_POKE, NATURE_JOLLY, 0, MON_MALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_SPLASH, MOVE_NONE, MOVE_NONE, MOVE_NONE}, 0, 0, 0}, // PLACEHOLDER
+};
+
+static const struct MonChoiceData sSecretPool_MiddleSecond[] =
+{
+    {SPECIES_MAGIKARP, 6, ITEM_NONE, BALL_POKE, NATURE_JOLLY, 0, MON_MALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_SPLASH, MOVE_NONE, MOVE_NONE, MOVE_NONE}, 0, 0, 0}, // PLACEHOLDER
+};
+
+static const struct MonChoiceData sSecretPool_BottomFirst[] =
+{
+    {SPECIES_MAGIKARP, 6, ITEM_NONE, BALL_POKE, NATURE_JOLLY, 0, MON_MALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_SPLASH, MOVE_NONE, MOVE_NONE, MOVE_NONE}, 0, 0, 0}, // PLACEHOLDER
+};
+
+static const struct MonChoiceData sSecretPool_BottomSecond[] =
+{
+    {SPECIES_MAGIKARP, 6, ITEM_NONE, BALL_POKE, NATURE_JOLLY, 0, MON_MALE, {0, 0, 0, 0, 0, 0}, {31, 31, 31, 31, 31, 31}, {MOVE_SPLASH, MOVE_NONE, MOVE_NONE, MOVE_NONE}, 0, 0, 0}, // PLACEHOLDER
+};
+
+static const struct StarterPool sSecretStarterPools[9] =
+{
+    [BALL_TOP_FIRST] = STARTER_POOL(sSecretPool_TopFirst),
+    [BALL_TOP_SECOND] = STARTER_POOL(sSecretPool_TopSecond),
+    [BALL_MIDDLE_FIRST] = STARTER_POOL(sSecretPool_MiddleFirst),
+    [BALL_TOP_THIRD] = STARTER_POOL(sSecretPool_TopThird),
+    [BALL_TOP_FOURTH] = STARTER_POOL(sSecretPool_TopFourth),
+    [BALL_MIDDLE_THIRD] = STARTER_POOL(sSecretPool_MiddleThird),
+    [BALL_MIDDLE_SECOND] = STARTER_POOL(sSecretPool_MiddleSecond),
+    [BALL_BOTTOM_FIRST] = STARTER_POOL(sSecretPool_BottomFirst),
+    [BALL_BOTTOM_SECOND] = STARTER_POOL(sSecretPool_BottomSecond),
+};
+
+// Which case is being opened (set by the script command that opens it).
+EWRAM_DATA u8 gBirchCaseMode = BIRCH_CASE_MODE_NORMAL;
+
 // Filled in by BirchCase_RollStarters() when the case opens.
 EWRAM_DATA static struct MonChoiceData sStarterChoices[9] = {0};
 
@@ -226,17 +294,19 @@ static void BirchCase_RollStarters(void)
              | (gSaveBlock2Ptr->playerTrainerId[1] << 8)
              | (gSaveBlock2Ptr->playerTrainerId[2] << 16)
              | (gSaveBlock2Ptr->playerTrainerId[3] << 24);
+    const struct StarterPool *pools = (gBirchCaseMode == BIRCH_CASE_MODE_SECRET) ? sSecretStarterPools : sStarterPools;
+    u32 salt = (gBirchCaseMode == BIRCH_CASE_MODE_SECRET) ? 0x5EC7E7 : 0;
     u32 i;
 
-    for (i = 0; i < ARRAY_COUNT(sStarterPools); i++)
+    for (i = 0; i < 9; i++)
     {
-        u32 x = otId ^ ((i + 1) * 0x9E3779B9);
+        u32 x = (otId ^ salt) ^ ((i + 1) * 0x9E3779B9);
         x ^= x >> 16;
         x *= 0x7FEB352D;
         x ^= x >> 15;
         x *= 0x846CA68B;
         x ^= x >> 16;
-        sStarterChoices[i] = sStarterPools[i].options[x % sStarterPools[i].count];
+        sStarterChoices[i] = pools[i].options[x % pools[i].count];
     }
 }
 

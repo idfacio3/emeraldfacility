@@ -88,6 +88,8 @@ bool32 CanDynamax(enum BattlerId battler)
         if (B_FLAG_DYNAMAX_BATTLE == 0 || (B_FLAG_DYNAMAX_BATTLE != 0 && !FlagGet(B_FLAG_DYNAMAX_BATTLE)))
             return FALSE;
     }
+    if (!FacilityGimmickUnlockedForBots(battler, ITEM_DYNAMAX_BAND))
+        return FALSE;
 
     // Check if species isn't allowed to Dynamax.
     if (GET_BASE_SPECIES_ID(species) == SPECIES_ZACIAN

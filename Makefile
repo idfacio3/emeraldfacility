@@ -428,6 +428,7 @@ generated: $(AUTO_GEN_TARGETS)
 
 %.s:   ;
 %.png: ;
+%.pory: ;
 %.pal: ;
 %.wav: ;
 
@@ -441,6 +442,11 @@ generated: $(AUTO_GEN_TARGETS)
 %.fastSmol: %      ; $(SMOL) -w $< $@ false false false
 %.smol:     %      ; $(SMOL) -w $< $@
 %.rl:       %      ; $(GFX) $< $@
+
+# The Facility: compile Poryscript (.pory) map scripts into .inc
+# Newer Poryscript versions also need a command config; older ones (e.g. 3.3.0) don't accept the flag.
+PORYSCRIPT_CC := $(if $(shell $(SCRIPT) -h 2>&1 | grep -e '-cc'),-cc tools/poryscript/command_config.json,)
+data/%.inc: data/%.pory; $(SCRIPT) -i $< -o $@ -fc tools/poryscript/font_config.json $(PORYSCRIPT_CC)
 
 clean-teachables_intermediates:
 	rm -f $(DATA_SRC_SUBDIR)/tutor_moves.h

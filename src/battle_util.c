@@ -8468,6 +8468,20 @@ bool32 DoesSpeciesUseHoldItemToChangeForm(enum Species species, u16 heldItemId)
     return FALSE;
 }
 
+// The Facility: a battler the player doesn't control (opponents, AI partners) can only use a
+// battle gimmick if the player has unlocked it, i.e. has its key item in the bag.
+// The player's own battlers are already gated by the existing checks in each Can* function.
+bool32 FacilityGimmickUnlockedForBots(enum BattlerId battler, enum Item keyItem)
+{
+    enum BattlerPosition position = GetBattlerPosition(battler);
+
+    if (TESTING)
+        return TRUE;
+    if (position == B_POSITION_PLAYER_LEFT || (!(gBattleTypeFlags & BATTLE_TYPE_MULTI) && position == B_POSITION_PLAYER_RIGHT))
+        return TRUE;
+    return CheckBagHasItem(keyItem, 1);
+}
+
 bool32 CanMegaEvolve(enum BattlerId battler)
 {
     enum HoldEffect holdEffect = GetBattlerHoldEffectIgnoreNegation(battler);
@@ -8477,6 +8491,8 @@ bool32 CanMegaEvolve(enum BattlerId battler)
     if (!TESTING
         && (position == B_POSITION_PLAYER_LEFT || (!(gBattleTypeFlags & BATTLE_TYPE_MULTI) && position == B_POSITION_PLAYER_RIGHT))
         && !CheckBagHasItem(ITEM_MEGA_RING, 1))
+        return FALSE;
+    if (!FacilityGimmickUnlockedForBots(battler, ITEM_MEGA_RING))
         return FALSE;
 
     // Check if Trainer has already Mega Evolved.
@@ -8518,6 +8534,8 @@ bool32 CanUltraBurst(enum BattlerId battler)
     if (!TESTING && (position == B_POSITION_PLAYER_LEFT
         || (!(gBattleTypeFlags & BATTLE_TYPE_MULTI) && position == B_POSITION_PLAYER_RIGHT))
         && !CheckBagHasItem(ITEM_Z_POWER_RING, 1))
+        return FALSE;
+    if (!FacilityGimmickUnlockedForBots(battler, ITEM_Z_POWER_RING))
         return FALSE;
 
     // Check if Trainer has already Ultra Bursted.

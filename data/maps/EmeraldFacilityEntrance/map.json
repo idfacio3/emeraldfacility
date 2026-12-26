@@ -25,7 +25,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "EmeraldFacilityEntrance_EventScript_StarterCase",
-      "flag": "FLAG_UNUSED_0x020"
+      "flag": "FLAG_FACILITY_STARTER_CHOSEN"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_MOVING_BOX",
@@ -37,8 +37,8 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "NULL",
-      "flag": "0"
+      "script": "EmeraldFacilityEntrance_EventScript_SecretCase",
+      "flag": "FLAG_FACILITY_SECRET_STARTER_CHOSEN"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_UNUSED_WOMAN",
@@ -89,7 +89,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "NULL",
+      "script": "EmeraldFacilityEntrance_EventScript_WelcomeBot",
       "flag": "0"
     },
     {
@@ -142,7 +142,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "EmeraldFacilityEntrance_EventScript_Pokedex",
-      "flag": "0"
+      "flag": "FLAG_FACILITY_GOT_POKEDEX"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
@@ -194,7 +194,7 @@
       "x": 7,
       "y": 30,
       "elevation": 0,
-      "var": "VAR_TEMP_0",
+      "var": "VAR_FACILITY_ENTRANCE_STATE",
       "var_value": "0",
       "script": "EmeraldFacilityEntrance_EventScript_Checkpoint"
     },
@@ -203,7 +203,7 @@
       "x": 8,
       "y": 30,
       "elevation": 0,
-      "var": "VAR_TEMP_0",
+      "var": "VAR_FACILITY_ENTRANCE_STATE",
       "var_value": "0",
       "script": "EmeraldFacilityEntrance_EventScript_Checkpoint"
     },
@@ -212,7 +212,7 @@
       "x": 9,
       "y": 30,
       "elevation": 0,
-      "var": "VAR_TEMP_0",
+      "var": "VAR_FACILITY_ENTRANCE_STATE",
       "var_value": "0",
       "script": "EmeraldFacilityEntrance_EventScript_Checkpoint"
     }
@@ -224,7 +224,7 @@
       "y": 25,
       "elevation": 0,
       "item": "ITEM_SECRET_KEY",
-      "flag": "FLAG_TEMP_1"
+      "flag": "FLAG_HIDDEN_ITEM_FACILITY_ENTRANCE_SECRET_KEY"
     }
   ]
 }
