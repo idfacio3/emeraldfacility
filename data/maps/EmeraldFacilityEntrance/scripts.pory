@@ -17,3 +17,28 @@ script EmeraldFacilityEntrance_EventScript_StarterCase{
     end
     
 }
+// ---------------------------------------------------------------------------
+// Placeholders: real versions coming once the objects are placed in Porymap.
+// ---------------------------------------------------------------------------
+script EmeraldFacilityEntrance_EventScript_Checkpoint {
+    lockall
+    msgbox("Checkpoint (placeholder).")
+    setvar(VAR_TEMP_0, 1)
+    releaseall
+}
+
+script EmeraldFacilityEntrance_EventScript_MegaRing {
+    msgbox("Mega Ring (placeholder).", MSGBOX_NPC)
+}
+
+script EmeraldFacilityEntrance_EventScript_ZRing {
+    msgbox("Z-Power Ring (placeholder).", MSGBOX_NPC)
+}
+
+script EmeraldFacilityEntrance_EventScript_DynamaxBand {
+    msgbox("Dynamax Band (placeholder).", MSGBOX_NPC)
+}
+
+script EmeraldFacilityEntrance_EventScript_TeraOrb {
+    msgbox("Tera Orb (placeholder).", MSGBOX_NPC)
+}
