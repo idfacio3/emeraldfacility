@@ -9325,14 +9325,14 @@
       "layout_version": "frlg"
     },
     {
-      "id": "LAYOUT_BIRCHS_NEW_LAB",
-      "name": "BirchsNewLab_Layout",
+      "id": "LAYOUT_EMERALD_FACILITY_ENTRANCE",
+      "name": "EmeraldFacilityEntrance_Layout",
       "width": 27,
       "height": 30,
       "primary_tileset": "gTileset_Building",
       "secondary_tileset": "gTileset_BattleDome",
-      "border_filepath": "data/layouts/BirchsNewLab/border.bin",
-      "blockdata_filepath": "data/layouts/BirchsNewLab/map.bin",
+      "border_filepath": "data/layouts/EmeraldFacilityEntrance/border.bin",
+      "blockdata_filepath": "data/layouts/EmeraldFacilityEntrance/map.bin",
       "layout_version": "emerald"
     },
     {
