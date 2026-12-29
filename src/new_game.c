@@ -158,6 +158,16 @@ void ResetMenuAndMonGlobals(void)
     ResetPokeblockScrollPositions();
 }
 
+// The Facility: set by FacilityRestartRun so a restart keeps the trainer ID
+// (and with it the same starter case options).
+static bool8 sFacilityKeepTrainerId = FALSE;
+
+void FacilityRestartRun(void)
+{
+    sFacilityKeepTrainerId = TRUE;
+    SetMainCallback2(CB2_NewGame);
+}
+
 void NewGameInitData(void)
 {
 #if IS_FRLG
@@ -180,7 +190,10 @@ void NewGameInitData(void)
     ClearAllMail();
     gSaveBlock2Ptr->specialSaveWarpFlags = 0;
     gSaveBlock2Ptr->gcnLinkFlags = 0;
-    InitPlayerTrainerId();
+    if (sFacilityKeepTrainerId)
+        sFacilityKeepTrainerId = FALSE;
+    else
+        InitPlayerTrainerId();
     PlayTimeCounter_Reset();
     ClearPokedexFlags();
     InitEventData();

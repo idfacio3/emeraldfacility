@@ -1,11 +1,12 @@
 mapscripts EmeraldFacilityEntrance_MapScripts {}
 
 // Object local IDs in this map (order in Porymap's object list):
-//   1 = starter case box, 2 = secret case box, 6 = welcome bot, 10 = Pokedex
+//   1 = starter case box, 2 = secret case box, 4 = warmup bot, 6 = welcome bot, 10 = Pokedex
 const LOCALID_STARTER_CASE = 1
 const LOCALID_SECRET_CASE = 2
 const LOCALID_WELCOME_BOT = 6
 const LOCALID_POKEDEX = 10
+const LOCALID_WARMUP_BOT = 4
 
 // ---------------------------------------------------------------------------
 // Starter case
@@ -190,4 +191,100 @@ script EmeraldFacilityEntrance_EventScript_TeraOrb {
         }
     }
     release
+}
+
+// ---------------------------------------------------------------------------
+// Warmup battle: triggers at the stairs (VAR_FACILITY_FIRST_BATTLE_STATE == 0).
+// No party -> sent back to the cases. Win -> may take the bot's Lillipup.
+// Loss -> the run restarts from scratch (same trainer ID, so same case options).
+// ---------------------------------------------------------------------------
+script EmeraldFacilityEntrance_EventScript_FirstBattle {
+    lockall
+    playse(SE_PIN)
+    applymovement(LOCALID_WARMUP_BOT, Common_Movement_ExclamationMark)
+    waitmovement(0)
+    applymovement(OBJ_EVENT_ID_PLAYER, EmeraldFacilityEntrance_Movement_FaceRight)
+    waitmovement(0)
+    getpartysize
+    if (var(VAR_RESULT) == 0) {
+        msgbox(format("Hello, trainer! Please select your starter Pokémon from the case before continuing into the facility."))
+        closemessage
+        applymovement(OBJ_EVENT_ID_PLAYER, EmeraldFacilityEntrance_Movement_BackToCases)
+        waitmovement(0)
+        releaseall
+        end
+    }
+    call(EmeraldFacilityEntrance_EventScript_DoWarmupBattle)
+    releaseall
+}
+
+script EmeraldFacilityEntrance_EventScript_DoWarmupBattle {
+    msgbox(format("Hello, trainer! It is time for your first battle. Let's see how you and your new Pokémon work together!"))
+    closemessage
+    setflag(FLAG_FACILITY_NO_WHITEOUT)
+    trainerbattle_no_intro(TRAINER_FACILITY_WARMUP_BOT, format("Warmup complete. Your teamwork is acceptable."))
+    clearflag(FLAG_FACILITY_NO_WHITEOUT)
+    specialvar(VAR_RESULT, GetBattleOutcome)
+    if (var(VAR_RESULT) != B_OUTCOME_WON) {
+        goto(EmeraldFacilityEntrance_EventScript_RestartRun)
+    }
+    setvar(VAR_FACILITY_FIRST_BATTLE_STATE, 1)
+    special(HealPlayerParty)
+    msgbox(format("Your Pokémon have been restored. If you'd like, come talk to me. I have something for you."))
+}
+
+script EmeraldFacilityEntrance_EventScript_RestartRun {
+    msgbox(format("{PLAYER} is out of usable Pokémon!\p{PLAYER} blacked out!"))
+    closemessage
+    fadescreen(FADE_TO_BLACK)
+    special(FacilityRestartRun)
+    waitstate
+}
+
+// Talking to the warmup bot
+script EmeraldFacilityEntrance_EventScript_WarmupBot {
+    lock
+    faceplayer
+    if (var(VAR_FACILITY_FIRST_BATTLE_STATE) == 0) {
+        getpartysize
+        if (var(VAR_RESULT) == 0) {
+            msgbox(format("Hello, trainer! Please select your starter Pokémon from the case before continuing into the facility."))
+            release
+            end
+        }
+        call(EmeraldFacilityEntrance_EventScript_DoWarmupBattle)
+        release
+        end
+    }
+    if (flag(FLAG_FACILITY_GOT_LILLIPUP)) {
+        msgbox(format("Take good care of Lillipup. It was my favorite sparring partner."))
+        release
+        end
+    }
+    msgbox(format("My Lillipup took a liking to you during our battle. Would you like to take it with you?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Understood. The offer stands if you change your mind."))
+        release
+        end
+    }
+    givemon(SPECIES_LILLIPUP, 5)
+    if (var(VAR_RESULT) == MON_CANT_GIVE) {
+        msgbox(format("Your party and boxes are full. Come back when you have room."))
+        release
+        end
+    }
+    setflag(FLAG_FACILITY_GOT_LILLIPUP)
+    playfanfare(MUS_OBTAIN_ITEM)
+    msgbox("{PLAYER} received Lillipup!")
+    waitfanfare
+    msgbox(format("Take good care of Lillipup. It was my favorite sparring partner."))
+    release
+}
+
+movement EmeraldFacilityEntrance_Movement_FaceRight {
+    face_right
+}
+
+movement EmeraldFacilityEntrance_Movement_BackToCases {
+    walk_down * 9
 }

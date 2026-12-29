@@ -451,7 +451,8 @@ void Overworld_ResetBattleFlagsAndVars(void)
     FlagClear(WE_SMART_WILD_AI_FLAG);
     FlagClear(WE_FLAG_NO_CATCHING);
     FlagClear(WE_FLAG_NO_RUNNING);
-    FlagClear(B_FLAG_DYNAMAX_BATTLE);
+    // The Facility: B_FLAG_DYNAMAX_BATTLE is the Dynamax Band toggle, keep it
+    // FlagClear(B_FLAG_DYNAMAX_BATTLE);
     FlagClear(B_FLAG_SKY_BATTLE);
     FlagClear(B_FLAG_NO_WHITEOUT);
 }

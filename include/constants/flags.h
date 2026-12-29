@@ -56,8 +56,8 @@
 #define FLAG_FACILITY_GOT_POKEDEX                        0x22 // The Facility: took the Pokedex in the entrance
 #define FLAG_FACILITY_TERA_ORB_CHARGED                   0x23 // The Facility: Tera Orb charge (B_FLAG_TERA_ORB_CHARGED)
 #define FLAG_FACILITY_DYNAMAX_ENABLED                    0x24 // The Facility: Dynamax allowed (B_FLAG_DYNAMAX_BATTLE)
-#define FLAG_UNUSED_0x025    0x25 // Unused Flag
-#define FLAG_UNUSED_0x026    0x26 // Unused Flag
+#define FLAG_FACILITY_NO_WHITEOUT    0x25 // B_FLAG_NO_WHITEOUT: set only during the warmup battle
+#define FLAG_FACILITY_GOT_LILLIPUP   0x26
 #define FLAG_UNUSED_0x027    0x27 // Unused Flag
 #define FLAG_UNUSED_0x028    0x28 // Unused Flag
 #define FLAG_UNUSED_0x029    0x29 // Unused Flag
