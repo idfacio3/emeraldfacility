@@ -9433,6 +9433,39 @@
       "border_filepath": "data/layouts/Floor_2/border.bin",
       "blockdata_filepath": "data/layouts/Floor_2/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_EMERALD_FACILITY_MAIN_HUB",
+      "name": "Emerald_Facility_Main_Hub_Layout",
+      "width": 23,
+      "height": 10,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_TrainerHill",
+      "border_filepath": "data/layouts/Emerald_Facility_Main_Hub/border.bin",
+      "blockdata_filepath": "data/layouts/Emerald_Facility_Main_Hub/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_EMERALD_FACILITY_TRAINER_HUB",
+      "name": "Emerald_Facility_Trainer_Hub_Layout",
+      "width": 31,
+      "height": 22,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Contest",
+      "border_filepath": "data/layouts/Emerald_Facility_Trainer_Hub/border.bin",
+      "blockdata_filepath": "data/layouts/Emerald_Facility_Trainer_Hub/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_EMERALD_FACILITY_CLASSROOM",
+      "name": "Emerald_Facility_Classroom_Layout",
+      "width": 22,
+      "height": 15,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_PokemonSchool",
+      "border_filepath": "data/layouts/Emerald_Facility_Classroom/border.bin",
+      "blockdata_filepath": "data/layouts/Emerald_Facility_Classroom/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

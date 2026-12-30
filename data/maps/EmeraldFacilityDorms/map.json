@@ -12,30 +12,30 @@
   "allow_running": true,
   "show_map_name": true,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
-  "connections": 0,
-  "object_events": [
-
+  "connections": [
+    {
+      "map": "MAP_EMERALD_FACILITY_CANTEEN",
+      "offset": 0,
+      "direction": "up"
+    }
   ],
+  "object_events": [],
   "warp_events": [
     {
       "x": 7,
       "y": 22,
       "elevation": 0,
-      "dest_map": "MAP_EMERALD_FACILITY_HUB",
-      "dest_warp_id": "0"
+      "dest_map": "MAP_EMERALD_FACILITY_TRAINER_HUB",
+      "dest_warp_id": "2"
     },
     {
       "x": 8,
       "y": 22,
       "elevation": 0,
-      "dest_map": "MAP_EMERALD_FACILITY_HUB",
-      "dest_warp_id": "0"
+      "dest_map": "MAP_EMERALD_FACILITY_TRAINER_HUB",
+      "dest_warp_id": "2"
     }
   ],
-  "coord_events": [
-
-  ],
-  "bg_events": [
-
-  ]
+  "coord_events": [],
+  "bg_events": []
 }

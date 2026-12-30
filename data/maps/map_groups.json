@@ -133,9 +133,7 @@
     "Underwater_Route128",
     "Underwater_Route129",
     "Underwater_Route105",
-    "Underwater_Route125",
-    "EmeraldFacilityHub",
-    "EmeraldFacilityCanteen"
+    "Underwater_Route125"
   ],
   "gMapGroup_IndoorLittleroot": [
     "LittlerootTown_BrendansHouse_1F",
@@ -148,9 +146,14 @@
     "EmeraldFacilityShopping",
     "EmeraldFacilityDorms",
     "EmeraldFacilityElevator",
+    "EmeraldFacilityHub",
+    "EmeraldFacilityCanteen",
     "DarkRoom",
     "Floor_1",
-    "Floor_2"
+    "Floor_2",
+    "Emerald_Facility_Main_Hub",
+    "Emerald_Facility_Trainer_Hub",
+    "Emerald_Facility_Classroom"
   ],
   "gMapGroup_IndoorOldale": [
     "OldaleTown_House1",
