@@ -124,29 +124,29 @@
       "x": 8,
       "y": 19,
       "elevation": 0,
-      "dest_map": "MAP_EMERALD_FACILITY_HUB",
-      "dest_warp_id": "2"
+      "dest_map": "MAP_EMERALD_FACILITY_MAIN_HUB",
+      "dest_warp_id": "5"
     },
     {
       "x": 9,
       "y": 19,
       "elevation": 0,
-      "dest_map": "MAP_EMERALD_FACILITY_HUB",
-      "dest_warp_id": "2"
+      "dest_map": "MAP_EMERALD_FACILITY_MAIN_HUB",
+      "dest_warp_id": "5"
     },
     {
       "x": 10,
       "y": 19,
       "elevation": 0,
-      "dest_map": "MAP_EMERALD_FACILITY_HUB",
-      "dest_warp_id": "2"
+      "dest_map": "MAP_EMERALD_FACILITY_MAIN_HUB",
+      "dest_warp_id": "5"
     },
     {
       "x": 11,
       "y": 19,
       "elevation": 0,
-      "dest_map": "MAP_EMERALD_FACILITY_HUB",
-      "dest_warp_id": "2"
+      "dest_map": "MAP_EMERALD_FACILITY_MAIN_HUB",
+      "dest_warp_id": "5"
     }
   ],
   "coord_events": [],

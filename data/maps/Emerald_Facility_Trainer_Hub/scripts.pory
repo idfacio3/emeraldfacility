@@ -1,0 +1,442 @@
+// Emerald Facility Trainer Hub.
+// Objects: 1 = directions bot, 2 = class battle bot (LOCALID_TRAINER_HUB_CLASS_BOT)
+// Signs: 0 = dorms, 1 = classroom, 2 = trophy room
+
+mapscripts Emerald_Facility_Trainer_Hub_MapScripts {}
+
+
+script Emerald_Facility_Trainer_Hub_Directions {
+    lock
+    faceplayer
+    msgbox(format("Welcome to the Trainer Hub!\pThe dorms are ahead and to the left. The classroom is straight ahead in the middle. The trophy room is ahead and to the right.\pEducational battles are held right here in the hub, once you've registered for classes."))
+    release
+}
+
+script Emerald_Facility_Sign_Dorm {
+    msgbox("Trainer Dorms", MSGBOX_SIGN)
+}
+
+script Emerald_Facility_Sign_Classroom {
+    msgbox("Trainer Classroom", MSGBOX_SIGN)
+}
+
+script Emerald_Facility_Sign_TrophyRoom {
+    msgbox("Trophy Room", MSGBOX_SIGN)
+}
+
+// ---------------------------------------------------------------------------
+// Class battles: pick a type, fight 3 Pokemon of that type scaled to your level.
+// First clear of each type earns a Class Token. Rematches allowed, no token.
+// ---------------------------------------------------------------------------
+script Emerald_Facility_Class_Battle_Bot {
+    lock
+    faceplayer
+    if (!flag(FLAG_FACILITY_CLASS_REGISTERED)) {
+        msgbox(format("Class battles are for registered students only.\pPlease see the Professor in the classroom to register for classes."))
+        release
+        end
+    }
+    msgbox(format("Welcome to class! Which type would you like to study today?"))
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_NORMAL)) {
+        dynmultipush("Normal - Done", 0)
+    } else {
+        dynmultipush("Normal", 0)
+    }
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_FIRE)) {
+        dynmultipush("Fire - Done", 1)
+    } else {
+        dynmultipush("Fire", 1)
+    }
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_WATER)) {
+        dynmultipush("Water - Done", 2)
+    } else {
+        dynmultipush("Water", 2)
+    }
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_GRASS)) {
+        dynmultipush("Grass - Done", 3)
+    } else {
+        dynmultipush("Grass", 3)
+    }
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_ELECTRIC)) {
+        dynmultipush("Electric - Done", 4)
+    } else {
+        dynmultipush("Electric", 4)
+    }
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_ICE)) {
+        dynmultipush("Ice - Done", 5)
+    } else {
+        dynmultipush("Ice", 5)
+    }
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_FIGHTING)) {
+        dynmultipush("Fighting - Done", 6)
+    } else {
+        dynmultipush("Fighting", 6)
+    }
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_POISON)) {
+        dynmultipush("Poison - Done", 7)
+    } else {
+        dynmultipush("Poison", 7)
+    }
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_GROUND)) {
+        dynmultipush("Ground - Done", 8)
+    } else {
+        dynmultipush("Ground", 8)
+    }
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_FLYING)) {
+        dynmultipush("Flying - Done", 9)
+    } else {
+        dynmultipush("Flying", 9)
+    }
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_PSYCHIC)) {
+        dynmultipush("Psychic - Done", 10)
+    } else {
+        dynmultipush("Psychic", 10)
+    }
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_BUG)) {
+        dynmultipush("Bug - Done", 11)
+    } else {
+        dynmultipush("Bug", 11)
+    }
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_ROCK)) {
+        dynmultipush("Rock - Done", 12)
+    } else {
+        dynmultipush("Rock", 12)
+    }
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_GHOST)) {
+        dynmultipush("Ghost - Done", 13)
+    } else {
+        dynmultipush("Ghost", 13)
+    }
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_DRAGON)) {
+        dynmultipush("Dragon - Done", 14)
+    } else {
+        dynmultipush("Dragon", 14)
+    }
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_DARK)) {
+        dynmultipush("Dark - Done", 15)
+    } else {
+        dynmultipush("Dark", 15)
+    }
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_STEEL)) {
+        dynmultipush("Steel - Done", 16)
+    } else {
+        dynmultipush("Steel", 16)
+    }
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_FAIRY)) {
+        dynmultipush("Fairy - Done", 17)
+    } else {
+        dynmultipush("Fairy", 17)
+    }
+    dynmultipush("Cancel", 18)
+    dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: goto(Emerald_Facility_ClassBattle_Normal)
+        case 1: goto(Emerald_Facility_ClassBattle_Fire)
+        case 2: goto(Emerald_Facility_ClassBattle_Water)
+        case 3: goto(Emerald_Facility_ClassBattle_Grass)
+        case 4: goto(Emerald_Facility_ClassBattle_Electric)
+        case 5: goto(Emerald_Facility_ClassBattle_Ice)
+        case 6: goto(Emerald_Facility_ClassBattle_Fighting)
+        case 7: goto(Emerald_Facility_ClassBattle_Poison)
+        case 8: goto(Emerald_Facility_ClassBattle_Ground)
+        case 9: goto(Emerald_Facility_ClassBattle_Flying)
+        case 10: goto(Emerald_Facility_ClassBattle_Psychic)
+        case 11: goto(Emerald_Facility_ClassBattle_Bug)
+        case 12: goto(Emerald_Facility_ClassBattle_Rock)
+        case 13: goto(Emerald_Facility_ClassBattle_Ghost)
+        case 14: goto(Emerald_Facility_ClassBattle_Dragon)
+        case 15: goto(Emerald_Facility_ClassBattle_Dark)
+        case 16: goto(Emerald_Facility_ClassBattle_Steel)
+        case 17: goto(Emerald_Facility_ClassBattle_Fairy)
+    }
+    msgbox(format("Come back whenever you're ready to learn."))
+    release
+}
+
+script Emerald_Facility_ClassBattle_Normal {
+    msgbox(format("Today's lesson: Normal-type Pokémon. Show me what you've learned!"))
+    closemessage
+    trainerbattle_no_intro(TRAINER_ANABEL, format("Lesson complete. Well done!"))
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_NORMAL)) {
+        msgbox(format("A fine review of Normal-type tactics."))
+        release
+        end
+    }
+    setflag(FLAG_FACILITY_CLASS_CLEARED_NORMAL)
+    msgbox(format("That's your first passing grade in the Normal lesson. Here's a Class Token!"))
+    giveitem(ITEM_CLASS_TOKEN)
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    release
+}
+
+script Emerald_Facility_ClassBattle_Fire {
+    msgbox(format("Today's lesson: Fire-type Pokémon. Show me what you've learned!"))
+    closemessage
+    trainerbattle_no_intro(TRAINER_TUCKER, format("Lesson complete. Well done!"))
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_FIRE)) {
+        msgbox(format("A fine review of Fire-type tactics."))
+        release
+        end
+    }
+    setflag(FLAG_FACILITY_CLASS_CLEARED_FIRE)
+    msgbox(format("That's your first passing grade in the Fire lesson. Here's a Class Token!"))
+    giveitem(ITEM_CLASS_TOKEN)
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    release
+}
+
+script Emerald_Facility_ClassBattle_Water {
+    msgbox(format("Today's lesson: Water-type Pokémon. Show me what you've learned!"))
+    closemessage
+    trainerbattle_no_intro(TRAINER_SPENSER, format("Lesson complete. Well done!"))
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_WATER)) {
+        msgbox(format("A fine review of Water-type tactics."))
+        release
+        end
+    }
+    setflag(FLAG_FACILITY_CLASS_CLEARED_WATER)
+    msgbox(format("That's your first passing grade in the Water lesson. Here's a Class Token!"))
+    giveitem(ITEM_CLASS_TOKEN)
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    release
+}
+
+script Emerald_Facility_ClassBattle_Grass {
+    msgbox(format("Today's lesson: Grass-type Pokémon. Show me what you've learned!"))
+    closemessage
+    trainerbattle_no_intro(TRAINER_GRETA, format("Lesson complete. Well done!"))
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_GRASS)) {
+        msgbox(format("A fine review of Grass-type tactics."))
+        release
+        end
+    }
+    setflag(FLAG_FACILITY_CLASS_CLEARED_GRASS)
+    msgbox(format("That's your first passing grade in the Grass lesson. Here's a Class Token!"))
+    giveitem(ITEM_CLASS_TOKEN)
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    release
+}
+
+script Emerald_Facility_ClassBattle_Electric {
+    msgbox(format("Today's lesson: Electric-type Pokémon. Show me what you've learned!"))
+    closemessage
+    trainerbattle_no_intro(TRAINER_NOLAND, format("Lesson complete. Well done!"))
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_ELECTRIC)) {
+        msgbox(format("A fine review of Electric-type tactics."))
+        release
+        end
+    }
+    setflag(FLAG_FACILITY_CLASS_CLEARED_ELECTRIC)
+    msgbox(format("That's your first passing grade in the Electric lesson. Here's a Class Token!"))
+    giveitem(ITEM_CLASS_TOKEN)
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    release
+}
+
+script Emerald_Facility_ClassBattle_Ice {
+    msgbox(format("Today's lesson: Ice-type Pokémon. Show me what you've learned!"))
+    closemessage
+    trainerbattle_no_intro(TRAINER_LUCY, format("Lesson complete. Well done!"))
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_ICE)) {
+        msgbox(format("A fine review of Ice-type tactics."))
+        release
+        end
+    }
+    setflag(FLAG_FACILITY_CLASS_CLEARED_ICE)
+    msgbox(format("That's your first passing grade in the Ice lesson. Here's a Class Token!"))
+    giveitem(ITEM_CLASS_TOKEN)
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    release
+}
+
+script Emerald_Facility_ClassBattle_Fighting {
+    msgbox(format("Today's lesson: Fighting-type Pokémon. Show me what you've learned!"))
+    closemessage
+    trainerbattle_no_intro(TRAINER_BRANDON, format("Lesson complete. Well done!"))
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_FIGHTING)) {
+        msgbox(format("A fine review of Fighting-type tactics."))
+        release
+        end
+    }
+    setflag(FLAG_FACILITY_CLASS_CLEARED_FIGHTING)
+    msgbox(format("That's your first passing grade in the Fighting lesson. Here's a Class Token!"))
+    giveitem(ITEM_CLASS_TOKEN)
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    release
+}
+
+script Emerald_Facility_ClassBattle_Poison {
+    msgbox(format("Today's lesson: Poison-type Pokémon. Show me what you've learned!"))
+    closemessage
+    trainerbattle_no_intro(TRAINER_STEVEN, format("Lesson complete. Well done!"))
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_POISON)) {
+        msgbox(format("A fine review of Poison-type tactics."))
+        release
+        end
+    }
+    setflag(FLAG_FACILITY_CLASS_CLEARED_POISON)
+    msgbox(format("That's your first passing grade in the Poison lesson. Here's a Class Token!"))
+    giveitem(ITEM_CLASS_TOKEN)
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    release
+}
+
+script Emerald_Facility_ClassBattle_Ground {
+    msgbox(format("Today's lesson: Ground-type Pokémon. Show me what you've learned!"))
+    closemessage
+    trainerbattle_no_intro(TRAINER_RED, format("Lesson complete. Well done!"))
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_GROUND)) {
+        msgbox(format("A fine review of Ground-type tactics."))
+        release
+        end
+    }
+    setflag(FLAG_FACILITY_CLASS_CLEARED_GROUND)
+    msgbox(format("That's your first passing grade in the Ground lesson. Here's a Class Token!"))
+    giveitem(ITEM_CLASS_TOKEN)
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    release
+}
+
+script Emerald_Facility_ClassBattle_Flying {
+    msgbox(format("Today's lesson: Flying-type Pokémon. Show me what you've learned!"))
+    closemessage
+    trainerbattle_no_intro(TRAINER_LEAF, format("Lesson complete. Well done!"))
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_FLYING)) {
+        msgbox(format("A fine review of Flying-type tactics."))
+        release
+        end
+    }
+    setflag(FLAG_FACILITY_CLASS_CLEARED_FLYING)
+    msgbox(format("That's your first passing grade in the Flying lesson. Here's a Class Token!"))
+    giveitem(ITEM_CLASS_TOKEN)
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    release
+}
+
+script Emerald_Facility_ClassBattle_Psychic {
+    msgbox(format("Today's lesson: Psychic-type Pokémon. Show me what you've learned!"))
+    closemessage
+    trainerbattle_no_intro(TRAINER_BRENDAN_PLACEHOLDER, format("Lesson complete. Well done!"))
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_PSYCHIC)) {
+        msgbox(format("A fine review of Psychic-type tactics."))
+        release
+        end
+    }
+    setflag(FLAG_FACILITY_CLASS_CLEARED_PSYCHIC)
+    msgbox(format("That's your first passing grade in the Psychic lesson. Here's a Class Token!"))
+    giveitem(ITEM_CLASS_TOKEN)
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    release
+}
+
+script Emerald_Facility_ClassBattle_Bug {
+    msgbox(format("Today's lesson: Bug-type Pokémon. Show me what you've learned!"))
+    closemessage
+    trainerbattle_no_intro(TRAINER_MAY_PLACEHOLDER, format("Lesson complete. Well done!"))
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_BUG)) {
+        msgbox(format("A fine review of Bug-type tactics."))
+        release
+        end
+    }
+    setflag(FLAG_FACILITY_CLASS_CLEARED_BUG)
+    msgbox(format("That's your first passing grade in the Bug lesson. Here's a Class Token!"))
+    giveitem(ITEM_CLASS_TOKEN)
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    release
+}
+
+script Emerald_Facility_ClassBattle_Rock {
+    msgbox(format("Today's lesson: Rock-type Pokémon. Show me what you've learned!"))
+    closemessage
+    trainerbattle_no_intro(TRAINER_FACILITY_CLASS_ROCK, format("Lesson complete. Well done!"))
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_ROCK)) {
+        msgbox(format("A fine review of Rock-type tactics."))
+        release
+        end
+    }
+    setflag(FLAG_FACILITY_CLASS_CLEARED_ROCK)
+    msgbox(format("That's your first passing grade in the Rock lesson. Here's a Class Token!"))
+    giveitem(ITEM_CLASS_TOKEN)
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    release
+}
+
+script Emerald_Facility_ClassBattle_Ghost {
+    msgbox(format("Today's lesson: Ghost-type Pokémon. Show me what you've learned!"))
+    closemessage
+    trainerbattle_no_intro(TRAINER_FACILITY_CLASS_GHOST, format("Lesson complete. Well done!"))
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_GHOST)) {
+        msgbox(format("A fine review of Ghost-type tactics."))
+        release
+        end
+    }
+    setflag(FLAG_FACILITY_CLASS_CLEARED_GHOST)
+    msgbox(format("That's your first passing grade in the Ghost lesson. Here's a Class Token!"))
+    giveitem(ITEM_CLASS_TOKEN)
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    release
+}
+
+script Emerald_Facility_ClassBattle_Dragon {
+    msgbox(format("Today's lesson: Dragon-type Pokémon. Show me what you've learned!"))
+    closemessage
+    trainerbattle_no_intro(TRAINER_FACILITY_CLASS_DRAGON, format("Lesson complete. Well done!"))
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_DRAGON)) {
+        msgbox(format("A fine review of Dragon-type tactics."))
+        release
+        end
+    }
+    setflag(FLAG_FACILITY_CLASS_CLEARED_DRAGON)
+    msgbox(format("That's your first passing grade in the Dragon lesson. Here's a Class Token!"))
+    giveitem(ITEM_CLASS_TOKEN)
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    release
+}
+
+script Emerald_Facility_ClassBattle_Dark {
+    msgbox(format("Today's lesson: Dark-type Pokémon. Show me what you've learned!"))
+    closemessage
+    trainerbattle_no_intro(TRAINER_FACILITY_CLASS_DARK, format("Lesson complete. Well done!"))
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_DARK)) {
+        msgbox(format("A fine review of Dark-type tactics."))
+        release
+        end
+    }
+    setflag(FLAG_FACILITY_CLASS_CLEARED_DARK)
+    msgbox(format("That's your first passing grade in the Dark lesson. Here's a Class Token!"))
+    giveitem(ITEM_CLASS_TOKEN)
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    release
+}
+
+script Emerald_Facility_ClassBattle_Steel {
+    msgbox(format("Today's lesson: Steel-type Pokémon. Show me what you've learned!"))
+    closemessage
+    trainerbattle_no_intro(TRAINER_FACILITY_CLASS_STEEL, format("Lesson complete. Well done!"))
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_STEEL)) {
+        msgbox(format("A fine review of Steel-type tactics."))
+        release
+        end
+    }
+    setflag(FLAG_FACILITY_CLASS_CLEARED_STEEL)
+    msgbox(format("That's your first passing grade in the Steel lesson. Here's a Class Token!"))
+    giveitem(ITEM_CLASS_TOKEN)
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    release
+}
+
+script Emerald_Facility_ClassBattle_Fairy {
+    msgbox(format("Today's lesson: Fairy-type Pokémon. Show me what you've learned!"))
+    closemessage
+    trainerbattle_no_intro(TRAINER_FACILITY_CLASS_FAIRY, format("Lesson complete. Well done!"))
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_FAIRY)) {
+        msgbox(format("A fine review of Fairy-type tactics."))
+        release
+        end
+    }
+    setflag(FLAG_FACILITY_CLASS_CLEARED_FAIRY)
+    msgbox(format("That's your first passing grade in the Fairy lesson. Here's a Class Token!"))
+    giveitem(ITEM_CLASS_TOKEN)
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    release
+}

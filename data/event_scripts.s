@@ -1737,7 +1737,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 
 	.include "data/maps/EmeraldFacilityEntrance/scripts.inc"
 
-	.include "data/maps/EmeraldFacilityHub/scripts.inc"
+	.include "data/maps/DoNotUse_OldEmeraldFacilityHub/scripts.inc"
 
 	.include "data/maps/EmeraldFacilitySafariZoneEntrance/scripts.inc"
 

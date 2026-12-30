@@ -1066,6 +1066,7 @@ enum __attribute__((packed)) Item
     ITEM_PAST_STONE,
     ITEM_SINNOH_STONE,
     ITEM_UNOVA_STONE,
+    ITEM_CLASS_TOKEN,
 
     ITEMS_COUNT,
     ITEM_FIELD_ARROW = ITEMS_COUNT,

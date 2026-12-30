@@ -4906,6 +4906,24 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_UnovaStone,
     },
 
+// The Facility
+
+    [ITEM_CLASS_TOKEN] =
+    {
+        .name = ITEM_NAME("Class Token"),
+        .price = 0,
+        .importance = 1,
+        .description = COMPOUND_STRING(
+            "Earned in class.\n"
+            "Exchange it for a\n"
+            "Pokémon at a terminal."),
+        .pocket = POCKET_ITEMS,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .iconPic = gItemIcon_RelicCoin,
+        .iconPalette = gItemIconPalette_RelicGold,
+    },
+
 // Nectars
 
     [ITEM_RED_NECTAR] =

@@ -163,8 +163,8 @@
       "x": 14,
       "y": 3,
       "elevation": 0,
-      "dest_map": "MAP_EMERALD_FACILITY_HUB",
-      "dest_warp_id": "5"
+      "dest_map": "MAP_EMERALD_FACILITY_MAIN_HUB",
+      "dest_warp_id": "3"
     },
     {
       "x": 13,
@@ -184,8 +184,8 @@
       "x": 13,
       "y": 3,
       "elevation": 0,
-      "dest_map": "MAP_EMERALD_FACILITY_HUB",
-      "dest_warp_id": "5"
+      "dest_map": "MAP_EMERALD_FACILITY_MAIN_HUB",
+      "dest_warp_id": "2"
     }
   ],
   "coord_events": [

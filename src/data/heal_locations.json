@@ -349,6 +349,16 @@
       "y": 12,
       "respawn_map": "MAP_SIX_ISLAND_POKEMON_CENTER_1F",
       "respawn_npc": "LOCALID_SIX_ISLAND_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_EMERALD_FACILITY_MAIN_HUB",
+      "map": "MAP_EMERALD_FACILITY_MAIN_HUB",
+      "x": 4,
+      "y": 4,
+      "respawn_map": "MAP_EMERALD_FACILITY_MAIN_HUB",
+      "respawn_npc": "LOCALID_Emerald_Facility_Nurse",
+      "respawn_x": 4,
+      "respawn_y": 4
     }
   ]
 }

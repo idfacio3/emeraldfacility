@@ -3,7 +3,7 @@
   "name": "Emerald_Facility_Classroom",
   "layout": "LAYOUT_EMERALD_FACILITY_CLASSROOM",
   "music": "MUS_SCHOOL",
-  "region_map_section": "MAPSEC_RUSTBORO_CITY",
+  "region_map_section": "MAPSEC_DESERT_UNDERPASS",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
   "map_type": "MAP_TYPE_INDOOR",

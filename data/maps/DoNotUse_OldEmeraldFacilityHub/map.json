@@ -1,7 +1,7 @@
 {
-  "id": "MAP_EMERALD_FACILITY_HUB",
-  "name": "EmeraldFacilityHub",
-  "layout": "LAYOUT_EMERALD_FACILITY_HUB",
+  "id": "MAP_DO_NOT_USE_OLD_EMERALD_FACILITY_HUB",
+  "name": "DoNotUse_OldEmeraldFacilityHub",
+  "layout": "LAYOUT_DO_NOT_USE_OLD_EMERALD_FACILITY_HUB",
   "music": "MUS_RG_PEWTER",
   "region_map_section": "MAPSEC_LITTLEROOT_TOWN",
   "requires_flash": false,

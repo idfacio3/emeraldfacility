@@ -9336,8 +9336,8 @@
       "layout_version": "emerald"
     },
     {
-      "id": "LAYOUT_EMERALD_FACILITY_HUB",
-      "name": "EmeraldFacilityHub_Layout",
+      "id": "LAYOUT_DO_NOT_USE_OLD_EMERALD_FACILITY_HUB",
+      "name": "DoNotUse_OldEmeraldFacilityHub_Layout",
       "width": 21,
       "height": 11,
       "primary_tileset": "gTileset_Building",

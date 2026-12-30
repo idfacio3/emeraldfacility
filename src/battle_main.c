@@ -2001,6 +2001,104 @@ static enum BattleTrainer GetBattlerTrainerFromParty(struct Pokemon *party)
     return ((party - gParties[B_TRAINER_PLAYER]) / PARTY_SIZE);
 }
 
+// The Facility: class battles. These trainers' teams are rescaled at battle
+// time to the player's level (highest party level - 1, min 5) and evolved
+// through plain level-up evolutions for that level.
+static const u16 sFacilityClassTrainers[] =
+{
+    TRAINER_ANABEL,
+    TRAINER_TUCKER,
+    TRAINER_SPENSER,
+    TRAINER_GRETA,
+    TRAINER_NOLAND,
+    TRAINER_LUCY,
+    TRAINER_BRANDON,
+    TRAINER_STEVEN,
+    TRAINER_RED,
+    TRAINER_LEAF,
+    TRAINER_BRENDAN_PLACEHOLDER,
+    TRAINER_MAY_PLACEHOLDER,
+    TRAINER_FACILITY_CLASS_ROCK,
+    TRAINER_FACILITY_CLASS_GHOST,
+    TRAINER_FACILITY_CLASS_DRAGON,
+    TRAINER_FACILITY_CLASS_DARK,
+    TRAINER_FACILITY_CLASS_STEEL,
+    TRAINER_FACILITY_CLASS_FAIRY,
+};
+
+static bool32 IsFacilityClassTrainer(u16 trainerNum)
+{
+    u32 i;
+    for (i = 0; i < ARRAY_COUNT(sFacilityClassTrainers); i++)
+    {
+        if (sFacilityClassTrainers[i] == trainerNum)
+            return TRUE;
+    }
+    return FALSE;
+}
+
+static u32 GetFacilityClassLevel(void)
+{
+    u32 i, maxLevel = 0;
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        if (GetMonData(&gPlayerParty[i], MON_DATA_SPECIES) == SPECIES_NONE
+         || GetMonData(&gPlayerParty[i], MON_DATA_IS_EGG))
+            continue;
+        if (GetMonData(&gPlayerParty[i], MON_DATA_LEVEL) > maxLevel)
+            maxLevel = GetMonData(&gPlayerParty[i], MON_DATA_LEVEL);
+    }
+    if (maxLevel > 6)
+        maxLevel--;
+    if (maxLevel < 5)
+        maxLevel = 5;
+    return maxLevel;
+}
+
+static u16 FacilityEvolveForLevel(u16 species, u32 level)
+{
+    u32 step, i;
+    for (step = 0; step < 3; step++)
+    {
+        const struct Evolution *evos = GetSpeciesEvolutions(species);
+        u16 next = SPECIES_NONE;
+        if (evos == NULL)
+            break;
+        for (i = 0; evos[i].method != EVOLUTIONS_END; i++)
+        {
+            if (evos[i].method == EVO_LEVEL && evos[i].params == NULL
+             && evos[i].param <= level && IsSpeciesEnabled(evos[i].targetSpecies))
+            {
+                next = evos[i].targetSpecies;
+                break;
+            }
+        }
+        if (next == SPECIES_NONE)
+            break;
+        species = next;
+    }
+    return species;
+}
+
+static void FacilityScaleClassParty(struct Pokemon *party, u32 count)
+{
+    u32 i, j, level = GetFacilityClassLevel();
+    for (i = 0; i < count; i++)
+    {
+        u16 species = GetMonData(&party[i], MON_DATA_SPECIES);
+        u32 personality = GetMonData(&party[i], MON_DATA_PERSONALITY);
+        u32 otId = GetMonData(&party[i], MON_DATA_OT_ID);
+        u8 iv = 15;
+        if (species == SPECIES_NONE)
+            continue;
+        CreateMon(&party[i], FacilityEvolveForLevel(species, level), level, personality, OTID_STRUCT_PRESET(otId));
+        GiveMonInitialMoveset(&party[i]);
+        for (j = 0; j < NUM_STATS; j++)
+            SetMonData(&party[i], MON_DATA_HP_IV + j, &iv);
+        CalculateMonStats(&party[i]);
+    }
+}
+
 static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
 {
     u8 retVal;
@@ -2026,6 +2124,8 @@ static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
     {
         retVal = CreateNPCTrainerPartyFromTrainer(party, GetTrainerStructFromId(trainerNum), halfTeam, gBattleTypeFlags);
     }
+    if (IsFacilityClassTrainer(trainerNum))
+        FacilityScaleClassParty(party, retVal);
     return retVal;
 }
 

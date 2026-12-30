@@ -1,0 +1,83 @@
+// Emerald Facility Classroom.
+// Objects: 1 = Professor bot, 2 = Foongus enthusiast bot
+// BG: screens (stone diagrams), blackboards (mechanics), books (hints)
+
+mapscripts Emerald_Facility_Classroom_MapScripts {}
+
+script Emerald_Facility_Teacher {
+    lock
+    faceplayer
+    if (flag(FLAG_FACILITY_CLASS_REGISTERED)) {
+        msgbox(format("Class battles are held by the Battle Bot out in the Trainer Hub.\pEach type lesson you pass for the first time earns a Class Token. Exchange tokens for Pokémon of any type at the terminal."))
+        release
+        end
+    }
+    msgbox(format("Ah, a new face! Welcome to the Facility Trainer School.\pThis school was built to teach trainers and bots alike. The staff may be gone, but classes never stopped.\pLet me sign you up. There we are: you're now a registered student!"))
+    setflag(FLAG_FACILITY_CLASS_REGISTERED)
+    msgbox(format("Classes take the form of battles. Talk to the Battle Bot out in the Trainer Hub and pick a type to study.\pPass a lesson for the first time and you'll earn a Class Token. Tokens can be exchanged for Pokémon of any type you like at the terminal.\pEvery student starts with one token. Here's yours!"))
+    giveitem(ITEM_CLASS_TOKEN)
+    msgbox(format("Earn more by passing lessons with the Battle Bot. Study hard!"))
+    release
+}
+
+script Emerald_Facility_Foongus1 {
+    lock
+    faceplayer
+    checkspecies(SPECIES_AMOONGUSS)
+    if (var(VAR_RESULT) == TRUE) {
+        msgbox(format("Is that... an AMOONGUSS?! In YOUR party?!\pYou understand. You truly understand. Perfection itself, right there on your team!"))
+        release
+        end
+    }
+    checkspecies(SPECIES_FOONGUS)
+    if (var(VAR_RESULT) == TRUE) {
+        msgbox(format("A FOONGUS! You have a FOONGUS!\pRaise it well. One day it will become AMOONGUSS, the most perfect Pokémon ever made!"))
+        release
+        end
+    }
+    msgbox(format("Wait. WAIT. You don't have a FOONGUS in your party?!\pDo you have ANY idea what you're missing? Spore! Rage Powder! Regenerator!\pAMOONGUSS is the most perfect Pokémon ever made, and it all starts with FOONGUS!\pIt is NEVER too early. Get a FOONGUS. Get one as soon as possible!"))
+    release
+}
+
+// --- Screens: diagrams of the Facility's evolution stones ---
+script Emerald_Facility_Classroom_Screen1 {
+    msgbox(format("The screen shows a diagram titled 'Regional Stones.'\pALOLA STONE: Pikachu {RIGHT_ARROW} Alolan Raichu\pGALAR STONE: Yamask {RIGHT_ARROW} Galarian Yamask\pHISUI STONE: Petilil {RIGHT_ARROW} Hisuian Lilligant"), MSGBOX_SIGN)
+}
+
+script Emerald_Facility_Classroom_Screen2 {
+    msgbox(format("The screen shows a diagram titled 'Temporal Stones.'\pPAST STONE: Amoonguss {RIGHT_ARROW} Brute Bonnet\pFUTURE STONE: Gardevoir {RIGHT_ARROW} Iron Valiant\pODDITY STONE: Gumshoos {RIGHT_ARROW} Totem Gumshoos"), MSGBOX_SIGN)
+}
+
+// --- Blackboards: Facility battle mechanics ---
+script Emerald_Facility_Classroom_Blackboard1 {
+    msgbox(format("BATTLE GIMMICKS\pThe items in the entrance hall control battle gimmicks: Mega Evolution, Z-Moves, Dynamax and Terastallization.\pCarry an item and both you and the bots can use that gimmick. Put it back and the gimmick is off for everyone."), MSGBOX_SIGN)
+}
+
+script Emerald_Facility_Classroom_Blackboard2 {
+    msgbox(format("RENTAL POKéMON\pStudents may borrow rental Pokémon to try new strategies before building a team of their own."), MSGBOX_SIGN)
+}
+
+script Emerald_Facility_Classroom_Blackboard3 {
+    msgbox(format("THE SAFARI ZONE\pAny Pokémon can appear in the Safari Zone, in a random order, and every Safari Ball catches with 100% success!"), MSGBOX_SIGN)
+}
+
+script Emerald_Facility_Classroom_Blackboard4 {
+    msgbox(format("THE VS SEEKER\pCarry a VS Seeker to find trainers who want a rematch. It recharges every 75 steps.\pRematch teams grow stronger as you earn badges."), MSGBOX_SIGN)
+}
+
+// --- Books: hints at less obvious mechanics ---
+script Emerald_Facility_Classroom_Book1 {
+    msgbox(format("A field manual. A sentence is underlined:\p'Some moves are just as useful outside of battle. Keep an eye out for places that could use a little help.'"), MSGBOX_SIGN)
+}
+
+script Emerald_Facility_Classroom_Book2 {
+    msgbox(format("A well-thumbed textbook on Pokémon care. One chapter is dog-eared:\p'When two Pokémon get along especially well, they may be found with something special...'"), MSGBOX_SIGN)
+}
+
+script Emerald_Facility_Classroom_Book3 {
+    msgbox(format("A student handbook. One rule is highlighted:\p'Each badge earned grants new privileges throughout the Facility.'"), MSGBOX_SIGN)
+}
+
+script Emerald_Facility_Classroom_Book4 {
+    msgbox(format("Someone has been writing in this notebook. The ink is still fresh...\p'Another new student. If they're any good, they'll come looking for me.\pI won't wait around forever.'"), MSGBOX_SIGN)
+}

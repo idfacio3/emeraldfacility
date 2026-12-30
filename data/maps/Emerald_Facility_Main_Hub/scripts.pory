@@ -1,0 +1,39 @@
+// Emerald Facility main hub: Pokemon Center nurse + directions bot.
+// Objects: 1 = nurse (LOCALID_Emerald_Facility_Nurse), 2 = guide bot (LOCALID_FACILITY_HUB_GUIDE)
+
+mapscripts Emerald_Facility_Main_Hub_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION {
+        setrespawn(HEAL_LOCATION_EMERALD_FACILITY_MAIN_HUB)
+    }
+    MAP_SCRIPT_ON_RESUME: CableClub_OnResume
+    MAP_SCRIPT_ON_FRAME_TABLE [
+        VAR_FACILITY_HUB_WELCOME_STATE, 0: Emerald_Facility_EventScript_HubWelcome
+    ]
+}
+
+script Emerald_Facility_EventScript_Nurse {
+    setvar(VAR_0x800B, LOCALID_Emerald_Facility_Nurse)
+    call(Common_EventScript_PkmnCenterNurse)
+    waitmessage
+    waitbuttonpress
+    release
+}
+
+// First arrival: the guide bot calls the player over.
+script Emerald_Facility_EventScript_HubWelcome {
+    lockall
+    playse(SE_PIN)
+    applymovement(LOCALID_FACILITY_HUB_GUIDE, Common_Movement_ExclamationMark)
+    waitmovement(0)
+    msgbox(format("Welcome to the Facility hub! Talk to me any time you need directions."))
+    closemessage
+    setvar(VAR_FACILITY_HUB_WELCOME_STATE, 1)
+    releaseall
+}
+
+script Emerald_Facility_EventScript_Directions {
+    lock
+    faceplayer
+    msgbox(format("Lost? Just follow the colored tiles!\pGreen tiles lead to the Safari Zone, where you can catch Pokémon.\pYellow tiles lead to the stores.\pBlue tiles lead to the Trainer Hub.\pOrange tiles lead to the battle area and the Gyms."))
+    release
+}
