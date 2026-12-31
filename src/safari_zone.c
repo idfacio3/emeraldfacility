@@ -9,8 +9,13 @@
 #include "script.h"
 #include "string_util.h"
 #include "tv.h"
+#include "item.h"
+#include "constants/items.h"
 #include "constants/game_stat.h"
 #include "field_screen_effect.h"
+
+#define FACILITY_SAFARI_MAX_FREE_BALLS 99  // ball counter shows 2 digits
+#define FACILITY_SAFARI_FREE_STEPS     999 // step counter is a u16; 999 fits the 3-digit display
 
 struct PokeblockFeeder
 {
@@ -62,6 +67,18 @@ void EnterSafariMode(void)
         gSafariZoneStepCounter = 600;
     else
         gSafariZoneStepCounter = 500;
+
+    // The Facility: before badge 7, visits are free and the player brings in
+    // the Safari Balls from their bag (up to 99), with a longer step limit.
+    if (FlagGet(FLAG_FACILITY_SAFARI_FREE_VISIT))
+    {
+        u32 balls = CountTotalItemQuantityInBag(ITEM_SAFARI_BALL);
+        if (balls > FACILITY_SAFARI_MAX_FREE_BALLS)
+            balls = FACILITY_SAFARI_MAX_FREE_BALLS;
+        RemoveBagItem(ITEM_SAFARI_BALL, balls);
+        gNumSafariBalls = balls;
+        gSafariZoneStepCounter = FACILITY_SAFARI_FREE_STEPS;
+    }
     sSafariZoneCaughtMons = 0;
     sSafariZonePkblkUses = 0;
 }
@@ -71,6 +88,15 @@ void ExitSafariMode(void)
     TryPutSafariFanClubOnAir(sSafariZoneCaughtMons, sSafariZonePkblkUses);
     ResetSafariZoneFlag();
     ClearAllPokeblockFeeders();
+    // The Facility: unthrown balls from a free visit go back in the bag.
+    VarSet(VAR_FACILITY_SAFARI_RETURNED, 0);
+    if (FlagGet(FLAG_FACILITY_SAFARI_FREE_VISIT))
+    {
+        if (gNumSafariBalls != 0)
+            AddBagItem(ITEM_SAFARI_BALL, gNumSafariBalls);
+        VarSet(VAR_FACILITY_SAFARI_RETURNED, gNumSafariBalls);
+        FlagClear(FLAG_FACILITY_SAFARI_FREE_VISIT);
+    }
     gNumSafariBalls = 0;
     gSafariZoneStepCounter = 0;
 }
