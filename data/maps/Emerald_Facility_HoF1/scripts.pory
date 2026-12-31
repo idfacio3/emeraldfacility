@@ -1,0 +1,7 @@
+// Hall of Fame room 1. Signs are placeholders until the champion lore is written.
+
+mapscripts Emerald_Facility_HoF1_MapScripts {}
+
+script Emerald_Facility_HoF1_EventScript_Sign {
+    msgbox(format("The plaque is blank. A name has yet to be engraved here."), MSGBOX_SIGN)
+}

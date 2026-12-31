@@ -1,9 +1,8 @@
 // Emerald Facility Trainer Hub.
-// Objects: 1 = directions bot, 2 = class battle bot (LOCALID_TRAINER_HUB_CLASS_BOT)
-// Signs: 0 = dorms, 1 = classroom, 2 = trophy room
+// Objects: 1 = directions bot, 2 = class battle bot
+// Signs: 0 = dorms, 1 = classroom, 2 = trophy room, 3 = token terminal (TV left of the classroom door)
 
 mapscripts Emerald_Facility_Trainer_Hub_MapScripts {}
-
 
 script Emerald_Facility_Trainer_Hub_Directions {
     lock
@@ -26,13 +25,27 @@ script Emerald_Facility_Sign_TrophyRoom {
 
 // ---------------------------------------------------------------------------
 // Class battles: pick a type, fight 3 Pokemon of that type scaled to your level.
-// First clear of each type earns a Class Token. Rematches allowed, no token.
+// Passing a NEW type earns a Class Token, but tokens are capped by badges
+// (FacilityClassTokenStatus). When no token is available, the bot turns you away.
 // ---------------------------------------------------------------------------
 script Emerald_Facility_Class_Battle_Bot {
     lock
     faceplayer
     if (!flag(FLAG_FACILITY_CLASS_REGISTERED)) {
         msgbox(format("Class battles are for registered students only.\pPlease see the Professor in the classroom to register for classes."))
+        release
+        end
+    }
+    special(FacilityClassTokenStatus)
+    if (var(VAR_RESULT) == FALSE) {
+        if (var(VAR_0x8004) == 0) {
+            msgbox(format("You've earned every Class Token this school has to offer. Congratulations, graduate!"))
+        } elif (var(VAR_0x8004) == 1) {
+            msgbox(format("There are no lessons scheduled for you yet. Come back after you've earned your first badge!"))
+        } else {
+            buffernumberstring(STR_VAR_1, VAR_0x8004)
+            msgbox(format("You've finished this term's lessons. Come back after you have {STR_VAR_1} badges!"))
+        }
         release
         end
     }
@@ -154,6 +167,13 @@ script Emerald_Facility_Class_Battle_Bot {
 }
 
 script Emerald_Facility_ClassBattle_Normal {
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_NORMAL)) {
+        msgbox(format("You've already passed the Normal lesson. A review won't earn a Class Token. Review anyway?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == NO) {
+            release
+            end
+        }
+    }
     msgbox(format("Today's lesson: Normal-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_ANABEL, format("Lesson complete. Well done!"))
@@ -163,13 +183,21 @@ script Emerald_Facility_ClassBattle_Normal {
         end
     }
     setflag(FLAG_FACILITY_CLASS_CLEARED_NORMAL)
-    msgbox(format("That's your first passing grade in the Normal lesson. Here's a Class Token!"))
+    addvar(VAR_FACILITY_CLASS_TOKENS_EARNED, 1)
+    msgbox(format("That's a passing grade in the Normal lesson. Here's a Class Token!"))
     giveitem(ITEM_CLASS_TOKEN)
-    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal by the classroom door."))
     release
 }
 
 script Emerald_Facility_ClassBattle_Fire {
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_FIRE)) {
+        msgbox(format("You've already passed the Fire lesson. A review won't earn a Class Token. Review anyway?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == NO) {
+            release
+            end
+        }
+    }
     msgbox(format("Today's lesson: Fire-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_TUCKER, format("Lesson complete. Well done!"))
@@ -179,13 +207,21 @@ script Emerald_Facility_ClassBattle_Fire {
         end
     }
     setflag(FLAG_FACILITY_CLASS_CLEARED_FIRE)
-    msgbox(format("That's your first passing grade in the Fire lesson. Here's a Class Token!"))
+    addvar(VAR_FACILITY_CLASS_TOKENS_EARNED, 1)
+    msgbox(format("That's a passing grade in the Fire lesson. Here's a Class Token!"))
     giveitem(ITEM_CLASS_TOKEN)
-    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal by the classroom door."))
     release
 }
 
 script Emerald_Facility_ClassBattle_Water {
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_WATER)) {
+        msgbox(format("You've already passed the Water lesson. A review won't earn a Class Token. Review anyway?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == NO) {
+            release
+            end
+        }
+    }
     msgbox(format("Today's lesson: Water-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_SPENSER, format("Lesson complete. Well done!"))
@@ -195,13 +231,21 @@ script Emerald_Facility_ClassBattle_Water {
         end
     }
     setflag(FLAG_FACILITY_CLASS_CLEARED_WATER)
-    msgbox(format("That's your first passing grade in the Water lesson. Here's a Class Token!"))
+    addvar(VAR_FACILITY_CLASS_TOKENS_EARNED, 1)
+    msgbox(format("That's a passing grade in the Water lesson. Here's a Class Token!"))
     giveitem(ITEM_CLASS_TOKEN)
-    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal by the classroom door."))
     release
 }
 
 script Emerald_Facility_ClassBattle_Grass {
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_GRASS)) {
+        msgbox(format("You've already passed the Grass lesson. A review won't earn a Class Token. Review anyway?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == NO) {
+            release
+            end
+        }
+    }
     msgbox(format("Today's lesson: Grass-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_GRETA, format("Lesson complete. Well done!"))
@@ -211,13 +255,21 @@ script Emerald_Facility_ClassBattle_Grass {
         end
     }
     setflag(FLAG_FACILITY_CLASS_CLEARED_GRASS)
-    msgbox(format("That's your first passing grade in the Grass lesson. Here's a Class Token!"))
+    addvar(VAR_FACILITY_CLASS_TOKENS_EARNED, 1)
+    msgbox(format("That's a passing grade in the Grass lesson. Here's a Class Token!"))
     giveitem(ITEM_CLASS_TOKEN)
-    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal by the classroom door."))
     release
 }
 
 script Emerald_Facility_ClassBattle_Electric {
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_ELECTRIC)) {
+        msgbox(format("You've already passed the Electric lesson. A review won't earn a Class Token. Review anyway?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == NO) {
+            release
+            end
+        }
+    }
     msgbox(format("Today's lesson: Electric-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_NOLAND, format("Lesson complete. Well done!"))
@@ -227,13 +279,21 @@ script Emerald_Facility_ClassBattle_Electric {
         end
     }
     setflag(FLAG_FACILITY_CLASS_CLEARED_ELECTRIC)
-    msgbox(format("That's your first passing grade in the Electric lesson. Here's a Class Token!"))
+    addvar(VAR_FACILITY_CLASS_TOKENS_EARNED, 1)
+    msgbox(format("That's a passing grade in the Electric lesson. Here's a Class Token!"))
     giveitem(ITEM_CLASS_TOKEN)
-    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal by the classroom door."))
     release
 }
 
 script Emerald_Facility_ClassBattle_Ice {
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_ICE)) {
+        msgbox(format("You've already passed the Ice lesson. A review won't earn a Class Token. Review anyway?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == NO) {
+            release
+            end
+        }
+    }
     msgbox(format("Today's lesson: Ice-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_LUCY, format("Lesson complete. Well done!"))
@@ -243,13 +303,21 @@ script Emerald_Facility_ClassBattle_Ice {
         end
     }
     setflag(FLAG_FACILITY_CLASS_CLEARED_ICE)
-    msgbox(format("That's your first passing grade in the Ice lesson. Here's a Class Token!"))
+    addvar(VAR_FACILITY_CLASS_TOKENS_EARNED, 1)
+    msgbox(format("That's a passing grade in the Ice lesson. Here's a Class Token!"))
     giveitem(ITEM_CLASS_TOKEN)
-    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal by the classroom door."))
     release
 }
 
 script Emerald_Facility_ClassBattle_Fighting {
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_FIGHTING)) {
+        msgbox(format("You've already passed the Fighting lesson. A review won't earn a Class Token. Review anyway?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == NO) {
+            release
+            end
+        }
+    }
     msgbox(format("Today's lesson: Fighting-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_BRANDON, format("Lesson complete. Well done!"))
@@ -259,13 +327,21 @@ script Emerald_Facility_ClassBattle_Fighting {
         end
     }
     setflag(FLAG_FACILITY_CLASS_CLEARED_FIGHTING)
-    msgbox(format("That's your first passing grade in the Fighting lesson. Here's a Class Token!"))
+    addvar(VAR_FACILITY_CLASS_TOKENS_EARNED, 1)
+    msgbox(format("That's a passing grade in the Fighting lesson. Here's a Class Token!"))
     giveitem(ITEM_CLASS_TOKEN)
-    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal by the classroom door."))
     release
 }
 
 script Emerald_Facility_ClassBattle_Poison {
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_POISON)) {
+        msgbox(format("You've already passed the Poison lesson. A review won't earn a Class Token. Review anyway?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == NO) {
+            release
+            end
+        }
+    }
     msgbox(format("Today's lesson: Poison-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_STEVEN, format("Lesson complete. Well done!"))
@@ -275,13 +351,21 @@ script Emerald_Facility_ClassBattle_Poison {
         end
     }
     setflag(FLAG_FACILITY_CLASS_CLEARED_POISON)
-    msgbox(format("That's your first passing grade in the Poison lesson. Here's a Class Token!"))
+    addvar(VAR_FACILITY_CLASS_TOKENS_EARNED, 1)
+    msgbox(format("That's a passing grade in the Poison lesson. Here's a Class Token!"))
     giveitem(ITEM_CLASS_TOKEN)
-    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal by the classroom door."))
     release
 }
 
 script Emerald_Facility_ClassBattle_Ground {
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_GROUND)) {
+        msgbox(format("You've already passed the Ground lesson. A review won't earn a Class Token. Review anyway?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == NO) {
+            release
+            end
+        }
+    }
     msgbox(format("Today's lesson: Ground-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_RED, format("Lesson complete. Well done!"))
@@ -291,13 +375,21 @@ script Emerald_Facility_ClassBattle_Ground {
         end
     }
     setflag(FLAG_FACILITY_CLASS_CLEARED_GROUND)
-    msgbox(format("That's your first passing grade in the Ground lesson. Here's a Class Token!"))
+    addvar(VAR_FACILITY_CLASS_TOKENS_EARNED, 1)
+    msgbox(format("That's a passing grade in the Ground lesson. Here's a Class Token!"))
     giveitem(ITEM_CLASS_TOKEN)
-    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal by the classroom door."))
     release
 }
 
 script Emerald_Facility_ClassBattle_Flying {
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_FLYING)) {
+        msgbox(format("You've already passed the Flying lesson. A review won't earn a Class Token. Review anyway?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == NO) {
+            release
+            end
+        }
+    }
     msgbox(format("Today's lesson: Flying-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_LEAF, format("Lesson complete. Well done!"))
@@ -307,13 +399,21 @@ script Emerald_Facility_ClassBattle_Flying {
         end
     }
     setflag(FLAG_FACILITY_CLASS_CLEARED_FLYING)
-    msgbox(format("That's your first passing grade in the Flying lesson. Here's a Class Token!"))
+    addvar(VAR_FACILITY_CLASS_TOKENS_EARNED, 1)
+    msgbox(format("That's a passing grade in the Flying lesson. Here's a Class Token!"))
     giveitem(ITEM_CLASS_TOKEN)
-    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal by the classroom door."))
     release
 }
 
 script Emerald_Facility_ClassBattle_Psychic {
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_PSYCHIC)) {
+        msgbox(format("You've already passed the Psychic lesson. A review won't earn a Class Token. Review anyway?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == NO) {
+            release
+            end
+        }
+    }
     msgbox(format("Today's lesson: Psychic-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_BRENDAN_PLACEHOLDER, format("Lesson complete. Well done!"))
@@ -323,13 +423,21 @@ script Emerald_Facility_ClassBattle_Psychic {
         end
     }
     setflag(FLAG_FACILITY_CLASS_CLEARED_PSYCHIC)
-    msgbox(format("That's your first passing grade in the Psychic lesson. Here's a Class Token!"))
+    addvar(VAR_FACILITY_CLASS_TOKENS_EARNED, 1)
+    msgbox(format("That's a passing grade in the Psychic lesson. Here's a Class Token!"))
     giveitem(ITEM_CLASS_TOKEN)
-    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal by the classroom door."))
     release
 }
 
 script Emerald_Facility_ClassBattle_Bug {
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_BUG)) {
+        msgbox(format("You've already passed the Bug lesson. A review won't earn a Class Token. Review anyway?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == NO) {
+            release
+            end
+        }
+    }
     msgbox(format("Today's lesson: Bug-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_MAY_PLACEHOLDER, format("Lesson complete. Well done!"))
@@ -339,13 +447,21 @@ script Emerald_Facility_ClassBattle_Bug {
         end
     }
     setflag(FLAG_FACILITY_CLASS_CLEARED_BUG)
-    msgbox(format("That's your first passing grade in the Bug lesson. Here's a Class Token!"))
+    addvar(VAR_FACILITY_CLASS_TOKENS_EARNED, 1)
+    msgbox(format("That's a passing grade in the Bug lesson. Here's a Class Token!"))
     giveitem(ITEM_CLASS_TOKEN)
-    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal by the classroom door."))
     release
 }
 
 script Emerald_Facility_ClassBattle_Rock {
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_ROCK)) {
+        msgbox(format("You've already passed the Rock lesson. A review won't earn a Class Token. Review anyway?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == NO) {
+            release
+            end
+        }
+    }
     msgbox(format("Today's lesson: Rock-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_FACILITY_CLASS_ROCK, format("Lesson complete. Well done!"))
@@ -355,13 +471,21 @@ script Emerald_Facility_ClassBattle_Rock {
         end
     }
     setflag(FLAG_FACILITY_CLASS_CLEARED_ROCK)
-    msgbox(format("That's your first passing grade in the Rock lesson. Here's a Class Token!"))
+    addvar(VAR_FACILITY_CLASS_TOKENS_EARNED, 1)
+    msgbox(format("That's a passing grade in the Rock lesson. Here's a Class Token!"))
     giveitem(ITEM_CLASS_TOKEN)
-    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal by the classroom door."))
     release
 }
 
 script Emerald_Facility_ClassBattle_Ghost {
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_GHOST)) {
+        msgbox(format("You've already passed the Ghost lesson. A review won't earn a Class Token. Review anyway?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == NO) {
+            release
+            end
+        }
+    }
     msgbox(format("Today's lesson: Ghost-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_FACILITY_CLASS_GHOST, format("Lesson complete. Well done!"))
@@ -371,13 +495,21 @@ script Emerald_Facility_ClassBattle_Ghost {
         end
     }
     setflag(FLAG_FACILITY_CLASS_CLEARED_GHOST)
-    msgbox(format("That's your first passing grade in the Ghost lesson. Here's a Class Token!"))
+    addvar(VAR_FACILITY_CLASS_TOKENS_EARNED, 1)
+    msgbox(format("That's a passing grade in the Ghost lesson. Here's a Class Token!"))
     giveitem(ITEM_CLASS_TOKEN)
-    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal by the classroom door."))
     release
 }
 
 script Emerald_Facility_ClassBattle_Dragon {
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_DRAGON)) {
+        msgbox(format("You've already passed the Dragon lesson. A review won't earn a Class Token. Review anyway?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == NO) {
+            release
+            end
+        }
+    }
     msgbox(format("Today's lesson: Dragon-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_FACILITY_CLASS_DRAGON, format("Lesson complete. Well done!"))
@@ -387,13 +519,21 @@ script Emerald_Facility_ClassBattle_Dragon {
         end
     }
     setflag(FLAG_FACILITY_CLASS_CLEARED_DRAGON)
-    msgbox(format("That's your first passing grade in the Dragon lesson. Here's a Class Token!"))
+    addvar(VAR_FACILITY_CLASS_TOKENS_EARNED, 1)
+    msgbox(format("That's a passing grade in the Dragon lesson. Here's a Class Token!"))
     giveitem(ITEM_CLASS_TOKEN)
-    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal by the classroom door."))
     release
 }
 
 script Emerald_Facility_ClassBattle_Dark {
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_DARK)) {
+        msgbox(format("You've already passed the Dark lesson. A review won't earn a Class Token. Review anyway?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == NO) {
+            release
+            end
+        }
+    }
     msgbox(format("Today's lesson: Dark-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_FACILITY_CLASS_DARK, format("Lesson complete. Well done!"))
@@ -403,13 +543,21 @@ script Emerald_Facility_ClassBattle_Dark {
         end
     }
     setflag(FLAG_FACILITY_CLASS_CLEARED_DARK)
-    msgbox(format("That's your first passing grade in the Dark lesson. Here's a Class Token!"))
+    addvar(VAR_FACILITY_CLASS_TOKENS_EARNED, 1)
+    msgbox(format("That's a passing grade in the Dark lesson. Here's a Class Token!"))
     giveitem(ITEM_CLASS_TOKEN)
-    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal by the classroom door."))
     release
 }
 
 script Emerald_Facility_ClassBattle_Steel {
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_STEEL)) {
+        msgbox(format("You've already passed the Steel lesson. A review won't earn a Class Token. Review anyway?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == NO) {
+            release
+            end
+        }
+    }
     msgbox(format("Today's lesson: Steel-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_FACILITY_CLASS_STEEL, format("Lesson complete. Well done!"))
@@ -419,13 +567,21 @@ script Emerald_Facility_ClassBattle_Steel {
         end
     }
     setflag(FLAG_FACILITY_CLASS_CLEARED_STEEL)
-    msgbox(format("That's your first passing grade in the Steel lesson. Here's a Class Token!"))
+    addvar(VAR_FACILITY_CLASS_TOKENS_EARNED, 1)
+    msgbox(format("That's a passing grade in the Steel lesson. Here's a Class Token!"))
     giveitem(ITEM_CLASS_TOKEN)
-    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal by the classroom door."))
     release
 }
 
 script Emerald_Facility_ClassBattle_Fairy {
+    if (flag(FLAG_FACILITY_CLASS_CLEARED_FAIRY)) {
+        msgbox(format("You've already passed the Fairy lesson. A review won't earn a Class Token. Review anyway?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == NO) {
+            release
+            end
+        }
+    }
     msgbox(format("Today's lesson: Fairy-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_FACILITY_CLASS_FAIRY, format("Lesson complete. Well done!"))
@@ -435,8 +591,377 @@ script Emerald_Facility_ClassBattle_Fairy {
         end
     }
     setflag(FLAG_FACILITY_CLASS_CLEARED_FAIRY)
-    msgbox(format("That's your first passing grade in the Fairy lesson. Here's a Class Token!"))
+    addvar(VAR_FACILITY_CLASS_TOKENS_EARNED, 1)
+    msgbox(format("That's a passing grade in the Fairy lesson. Here's a Class Token!"))
     giveitem(ITEM_CLASS_TOKEN)
-    msgbox(format("Exchange Class Tokens for Pokémon at the terminal."))
+    msgbox(format("Exchange Class Tokens for Pokémon at the terminal by the classroom door."))
     release
+}
+
+// ---------------------------------------------------------------------------
+// Token exchange terminal: 1 Class Token -> a Pokemon at your level.
+// ---------------------------------------------------------------------------
+script Emerald_Facility_Token_Terminal {
+    lockall
+    checkitem(ITEM_CLASS_TOKEN)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox(format("CLASS TOKEN EXCHANGE\pNo Class Tokens detected. Earn tokens in class, then return to exchange them for Pokémon."))
+        releaseall
+        end
+    }
+    msgbox(format("CLASS TOKEN EXCHANGE\pInsert a Class Token to receive a Pokémon. Select a type."))
+    dynmultipush("Bug", 0)
+    dynmultipush("Dark", 1)
+    dynmultipush("Dragon", 2)
+    dynmultipush("Electric", 3)
+    dynmultipush("Fairy", 4)
+    dynmultipush("Fighting", 5)
+    dynmultipush("Fire", 6)
+    dynmultipush("Flying", 7)
+    dynmultipush("Ghost", 8)
+    dynmultipush("Grass", 9)
+    dynmultipush("Ground", 10)
+    dynmultipush("Ice", 11)
+    dynmultipush("Normal", 12)
+    dynmultipush("Poison", 13)
+    dynmultipush("Psychic", 14)
+    dynmultipush("Rock", 15)
+    dynmultipush("Steel", 16)
+    dynmultipush("Water", 17)
+    dynmultipush("Cancel", 18)
+    dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: goto(Emerald_Facility_Terminal_Bug)
+        case 1: goto(Emerald_Facility_Terminal_Dark)
+        case 2: goto(Emerald_Facility_Terminal_Dragon)
+        case 3: goto(Emerald_Facility_Terminal_Electric)
+        case 4: goto(Emerald_Facility_Terminal_Fairy)
+        case 5: goto(Emerald_Facility_Terminal_Fighting)
+        case 6: goto(Emerald_Facility_Terminal_Fire)
+        case 7: goto(Emerald_Facility_Terminal_Flying)
+        case 8: goto(Emerald_Facility_Terminal_Ghost)
+        case 9: goto(Emerald_Facility_Terminal_Grass)
+        case 10: goto(Emerald_Facility_Terminal_Ground)
+        case 11: goto(Emerald_Facility_Terminal_Ice)
+        case 12: goto(Emerald_Facility_Terminal_Normal)
+        case 13: goto(Emerald_Facility_Terminal_Poison)
+        case 14: goto(Emerald_Facility_Terminal_Psychic)
+        case 15: goto(Emerald_Facility_Terminal_Rock)
+        case 16: goto(Emerald_Facility_Terminal_Steel)
+        case 17: goto(Emerald_Facility_Terminal_Water)
+    }
+    releaseall
+}
+
+script Emerald_Facility_Terminal_Bug {
+    msgbox(format("Available Bug-type Pokémon:"))
+    dynmultipush("Larvesta", 0)
+    dynmultipush("Cutiefly", 1)
+    dynmultipush("Cancel", 2)
+    dynmultistack(0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: setvar(VAR_0x8004, SPECIES_LARVESTA)
+        case 1: setvar(VAR_0x8004, SPECIES_CUTIEFLY)
+        default:
+            releaseall
+            end
+    }
+    goto(Emerald_Facility_Terminal_Confirm)
+}
+
+script Emerald_Facility_Terminal_Dark {
+    msgbox(format("Available Dark-type Pokémon:"))
+    dynmultipush("Houndour", 0)
+    dynmultipush("Vullaby", 1)
+    dynmultipush("Cancel", 2)
+    dynmultistack(0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: setvar(VAR_0x8004, SPECIES_HOUNDOUR)
+        case 1: setvar(VAR_0x8004, SPECIES_VULLABY)
+        default:
+            releaseall
+            end
+    }
+    goto(Emerald_Facility_Terminal_Confirm)
+}
+
+script Emerald_Facility_Terminal_Dragon {
+    msgbox(format("Available Dragon-type Pokémon:"))
+    dynmultipush("Applin", 0)
+    dynmultipush("Dreepy", 1)
+    dynmultipush("Cancel", 2)
+    dynmultistack(0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: setvar(VAR_0x8004, SPECIES_APPLIN)
+        case 1: setvar(VAR_0x8004, SPECIES_DREEPY)
+        default:
+            releaseall
+            end
+    }
+    goto(Emerald_Facility_Terminal_Confirm)
+}
+
+script Emerald_Facility_Terminal_Electric {
+    msgbox(format("Available Electric-type Pokémon:"))
+    dynmultipush("Pawmi", 0)
+    dynmultipush("Wattrel", 1)
+    dynmultipush("Cancel", 2)
+    dynmultistack(0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: setvar(VAR_0x8004, SPECIES_PAWMI)
+        case 1: setvar(VAR_0x8004, SPECIES_WATTREL)
+        default:
+            releaseall
+            end
+    }
+    goto(Emerald_Facility_Terminal_Confirm)
+}
+
+script Emerald_Facility_Terminal_Fairy {
+    msgbox(format("Available Fairy-type Pokémon:"))
+    dynmultipush("Igglybuff", 0)
+    dynmultipush("Togepi", 1)
+    dynmultipush("Cancel", 2)
+    dynmultistack(0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: setvar(VAR_0x8004, SPECIES_IGGLYBUFF)
+        case 1: setvar(VAR_0x8004, SPECIES_TOGEPI)
+        default:
+            releaseall
+            end
+    }
+    goto(Emerald_Facility_Terminal_Confirm)
+}
+
+script Emerald_Facility_Terminal_Fighting {
+    msgbox(format("Available Fighting-type Pokémon:"))
+    dynmultipush("Riolu", 0)
+    dynmultipush("Galarian Farfetch'd", 1)
+    dynmultipush("Cancel", 2)
+    dynmultistack(0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: setvar(VAR_0x8004, SPECIES_RIOLU)
+        case 1: setvar(VAR_0x8004, SPECIES_FARFETCHD_GALAR)
+        default:
+            releaseall
+            end
+    }
+    goto(Emerald_Facility_Terminal_Confirm)
+}
+
+script Emerald_Facility_Terminal_Fire {
+    msgbox(format("Available Fire-type Pokémon:"))
+    dynmultipush("Growlithe", 0)
+    dynmultipush("Vulpix", 1)
+    dynmultipush("Cancel", 2)
+    dynmultistack(0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: setvar(VAR_0x8004, SPECIES_GROWLITHE)
+        case 1: setvar(VAR_0x8004, SPECIES_VULPIX)
+        default:
+            releaseall
+            end
+    }
+    goto(Emerald_Facility_Terminal_Confirm)
+}
+
+script Emerald_Facility_Terminal_Flying {
+    msgbox(format("Available Flying-type Pokémon:"))
+    dynmultipush("Noibat", 0)
+    dynmultipush("Rookidee", 1)
+    dynmultipush("Cancel", 2)
+    dynmultistack(0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: setvar(VAR_0x8004, SPECIES_NOIBAT)
+        case 1: setvar(VAR_0x8004, SPECIES_ROOKIDEE)
+        default:
+            releaseall
+            end
+    }
+    goto(Emerald_Facility_Terminal_Confirm)
+}
+
+script Emerald_Facility_Terminal_Ghost {
+    msgbox(format("Available Ghost-type Pokémon:"))
+    dynmultipush("Sinistea", 0)
+    dynmultipush("Hisuian Zorua", 1)
+    dynmultipush("Cancel", 2)
+    dynmultistack(0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: setvar(VAR_0x8004, SPECIES_SINISTEA)
+        case 1: setvar(VAR_0x8004, SPECIES_ZORUA_HISUI)
+        default:
+            releaseall
+            end
+    }
+    goto(Emerald_Facility_Terminal_Confirm)
+}
+
+script Emerald_Facility_Terminal_Grass {
+    msgbox(format("Available Grass-type Pokémon:"))
+    dynmultipush("Cottonee", 0)
+    dynmultipush("Foongus", 1)
+    dynmultipush("Cancel", 2)
+    dynmultistack(0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: setvar(VAR_0x8004, SPECIES_COTTONEE)
+        case 1: setvar(VAR_0x8004, SPECIES_FOONGUS)
+        default:
+            releaseall
+            end
+    }
+    goto(Emerald_Facility_Terminal_Confirm)
+}
+
+script Emerald_Facility_Terminal_Ground {
+    msgbox(format("Available Ground-type Pokémon:"))
+    dynmultipush("Diglett", 0)
+    dynmultipush("Drilbur", 1)
+    dynmultipush("Cancel", 2)
+    dynmultistack(0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: setvar(VAR_0x8004, SPECIES_DIGLETT)
+        case 1: setvar(VAR_0x8004, SPECIES_DRILBUR)
+        default:
+            releaseall
+            end
+    }
+    goto(Emerald_Facility_Terminal_Confirm)
+}
+
+script Emerald_Facility_Terminal_Ice {
+    msgbox(format("Available Ice-type Pokémon:"))
+    dynmultipush("Alolan Sandshrew", 0)
+    dynmultipush("Swinub", 1)
+    dynmultipush("Cancel", 2)
+    dynmultistack(0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: setvar(VAR_0x8004, SPECIES_SANDSHREW_ALOLA)
+        case 1: setvar(VAR_0x8004, SPECIES_SWINUB)
+        default:
+            releaseall
+            end
+    }
+    goto(Emerald_Facility_Terminal_Confirm)
+}
+
+script Emerald_Facility_Terminal_Normal {
+    msgbox(format("Available Normal-type Pokémon:"))
+    dynmultipush("Tandemaus", 0)
+    dynmultipush("Swablu", 1)
+    dynmultipush("Cancel", 2)
+    dynmultistack(0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: setvar(VAR_0x8004, SPECIES_TANDEMAUS)
+        case 1: setvar(VAR_0x8004, SPECIES_SWABLU)
+        default:
+            releaseall
+            end
+    }
+    goto(Emerald_Facility_Terminal_Confirm)
+}
+
+script Emerald_Facility_Terminal_Poison {
+    msgbox(format("Available Poison-type Pokémon:"))
+    dynmultipush("Toxel", 0)
+    dynmultipush("Paldean Wooper", 1)
+    dynmultipush("Cancel", 2)
+    dynmultistack(0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: setvar(VAR_0x8004, SPECIES_TOXEL)
+        case 1: setvar(VAR_0x8004, SPECIES_WOOPER_PALDEA)
+        default:
+            releaseall
+            end
+    }
+    goto(Emerald_Facility_Terminal_Confirm)
+}
+
+script Emerald_Facility_Terminal_Psychic {
+    msgbox(format("Available Psychic-type Pokémon:"))
+    dynmultipush("Hatenna", 0)
+    dynmultipush("Solosis", 1)
+    dynmultipush("Cancel", 2)
+    dynmultistack(0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: setvar(VAR_0x8004, SPECIES_HATENNA)
+        case 1: setvar(VAR_0x8004, SPECIES_SOLOSIS)
+        default:
+            releaseall
+            end
+    }
+    goto(Emerald_Facility_Terminal_Confirm)
+}
+
+script Emerald_Facility_Terminal_Rock {
+    msgbox(format("Available Rock-type Pokémon:"))
+    dynmultipush("Nacli", 0)
+    dynmultipush("Glimmet", 1)
+    dynmultipush("Cancel", 2)
+    dynmultistack(0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: setvar(VAR_0x8004, SPECIES_NACLI)
+        case 1: setvar(VAR_0x8004, SPECIES_GLIMMET)
+        default:
+            releaseall
+            end
+    }
+    goto(Emerald_Facility_Terminal_Confirm)
+}
+
+script Emerald_Facility_Terminal_Steel {
+    msgbox(format("Available Steel-type Pokémon:"))
+    dynmultipush("Galarian Meowth", 0)
+    dynmultipush("Bronzor", 1)
+    dynmultipush("Cancel", 2)
+    dynmultistack(0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: setvar(VAR_0x8004, SPECIES_MEOWTH_GALAR)
+        case 1: setvar(VAR_0x8004, SPECIES_BRONZOR)
+        default:
+            releaseall
+            end
+    }
+    goto(Emerald_Facility_Terminal_Confirm)
+}
+
+script Emerald_Facility_Terminal_Water {
+    msgbox(format("Available Water-type Pokémon:"))
+    dynmultipush("Slowpoke", 0)
+    dynmultipush("Wingull", 1)
+    dynmultipush("Cancel", 2)
+    dynmultistack(0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0: setvar(VAR_0x8004, SPECIES_SLOWPOKE)
+        case 1: setvar(VAR_0x8004, SPECIES_WINGULL)
+        default:
+            releaseall
+            end
+    }
+    goto(Emerald_Facility_Terminal_Confirm)
+}
+
+script Emerald_Facility_Terminal_Confirm {
+    bufferspeciesname(STR_VAR_1, VAR_0x8004)
+    msgbox(format("Exchange 1 Class Token for {STR_VAR_1}?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        releaseall
+        end
+    }
+    special(FacilityGetTokenMonLevel)
+    givemon(VAR_0x8004, VAR_0x8005)
+    copyvar(VAR_0x8006, VAR_RESULT)
+    if (var(VAR_0x8006) == MON_CANT_GIVE) {
+        msgbox(format("Your party and boxes are full. Make some room and try again."))
+        releaseall
+        end
+    }
+    removeitem(ITEM_CLASS_TOKEN)
+    playfanfare(MUS_OBTAIN_ITEM)
+    msgbox(format("{PLAYER} received {STR_VAR_1}!"))
+    waitfanfare
+    if (var(VAR_0x8006) == MON_GIVEN_TO_PC) {
+        msgbox(format("Your party was full, so it was sent to the PC."))
+    }
+    releaseall
 }

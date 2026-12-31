@@ -418,6 +418,7 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_RUIN_MANIAC_FRLG] =     { _("RUIN MANIAC"), 12 },
     [TRAINER_CLASS_LADY_FRLG] =            { _("LADY"), 50 },
     [TRAINER_CLASS_PAINTER_FRLG] =         { _("PAINTER"), 4 },
+    [TRAINER_CLASS_FACILITY] =             { _("FACILITY"), 5 },
 };
 
 static void (*const sTurnActionsFuncsTable[])(void) =
@@ -2003,7 +2004,7 @@ static enum BattleTrainer GetBattlerTrainerFromParty(struct Pokemon *party)
 
 // The Facility: class battles. These trainers' teams are rescaled at battle
 // time to the player's level (highest party level - 1, min 5) and evolved
-// through plain level-up evolutions for that level.
+// through plain level-up evolutions for that level (any method at 40+).
 static const u16 sFacilityClassTrainers[] =
 {
     TRAINER_ANABEL,
@@ -2055,6 +2056,53 @@ static u32 GetFacilityClassLevel(void)
     return maxLevel;
 }
 
+// Class Token progression: tokens from class battles are capped by badges.
+// 0 badges: 0, 1-2: 1, 3-4: 5, 5-6: 11, 7-8: 17 (plus 1 for registering).
+static u32 FacilityClassTokenCap(u32 badges)
+{
+    if (badges >= 7) return 17;
+    if (badges >= 5) return 11;
+    if (badges >= 3) return 5;
+    if (badges >= 1) return 1;
+    return 0;
+}
+
+static u32 FacilityCountBadges(void)
+{
+    u32 i, count = 0;
+    for (i = FLAG_BADGE01_GET; i <= FLAG_BADGE08_GET; i++)
+    {
+        if (FlagGet(i))
+            count++;
+    }
+    return count;
+}
+
+// VAR_RESULT = TRUE if another token can be earned now.
+// VAR_0x8004 = badge count that unlocks the next token (0 if none left).
+void FacilityClassTokenStatus(void)
+{
+    static const u8 thresholds[] = {1, 3, 5, 7};
+    u32 i, badges = FacilityCountBadges();
+    u32 earned = VarGet(VAR_FACILITY_CLASS_TOKENS_EARNED);
+    gSpecialVar_Result = (earned < FacilityClassTokenCap(badges));
+    gSpecialVar_0x8004 = 0;
+    for (i = 0; i < ARRAY_COUNT(thresholds); i++)
+    {
+        if (thresholds[i] > badges && FacilityClassTokenCap(thresholds[i]) > earned)
+        {
+            gSpecialVar_0x8004 = thresholds[i];
+            break;
+        }
+    }
+}
+
+// VAR_0x8005 = level for Pokemon given by the token terminal.
+void FacilityGetTokenMonLevel(void)
+{
+    gSpecialVar_0x8005 = GetFacilityClassLevel();
+}
+
 static u16 FacilityEvolveForLevel(u16 species, u32 level)
 {
     u32 step, i;
@@ -2069,6 +2117,21 @@ static u16 FacilityEvolveForLevel(u16 species, u32 level)
             if (evos[i].method == EVO_LEVEL && evos[i].params == NULL
              && evos[i].param <= level && IsSpeciesEnabled(evos[i].targetSpecies))
             {
+                next = evos[i].targetSpecies;
+                break;
+            }
+        }
+        // At level 40+, Pokemon that evolve by other means (items, friendship,
+        // trade, conditions) take their first listed evolution.
+        if (next == SPECIES_NONE && level >= 40)
+        {
+            for (i = 0; evos[i].method != EVOLUTIONS_END; i++)
+            {
+                if (!IsSpeciesEnabled(evos[i].targetSpecies)
+                 || evos[i].method == EVO_NONE || evos[i].method == EVO_SPLIT_FROM_EVO)
+                    continue;
+                if (evos[i].method == EVO_LEVEL && evos[i].param > level)
+                    continue;
                 next = evos[i].targetSpecies;
                 break;
             }

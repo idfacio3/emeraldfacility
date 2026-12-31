@@ -640,3 +640,6 @@ gSpecials::
 	def_special StickerManGetBragFlags
 	def_special CheckAddCoins
 	def_special FacilityRestartRun
+	def_special FacilityClassTokenStatus
+	def_special FacilityGetTokenMonLevel
+	def_special FacilityCanteenBerryShop

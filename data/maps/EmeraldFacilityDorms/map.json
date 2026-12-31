@@ -3,7 +3,7 @@
   "name": "EmeraldFacilityDorms",
   "layout": "LAYOUT_EMERALD_FACILITY_DORMS",
   "music": "MUS_RG_PALLET",
-  "region_map_section": "MAPSEC_LITTLEROOT_TOWN",
+  "region_map_section": "MAPSEC_SEALED_CHAMBER",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
   "map_type": "MAP_TYPE_INDOOR",
@@ -57,135 +57,135 @@
       "x": 3,
       "y": 7,
       "elevation": 0,
-      "var": "VAR_TEMP_0",
+      "var": "VAR_FACILITY_DORM_STATE",
       "var_value": "0",
-      "script": "NULL"
+      "script": "EmeraldFacilityDorms_EventScript_BedNotReady"
     },
     {
       "type": "trigger",
       "x": 3,
       "y": 8,
       "elevation": 0,
-      "var": "VAR_TEMP_0",
+      "var": "VAR_FACILITY_DORM_STATE",
       "var_value": "0",
-      "script": "NULL"
+      "script": "EmeraldFacilityDorms_EventScript_BedNotReady"
     },
     {
       "type": "trigger",
       "x": 3,
       "y": 9,
       "elevation": 0,
-      "var": "VAR_TEMP_0",
+      "var": "VAR_FACILITY_DORM_STATE",
       "var_value": "0",
-      "script": "NULL"
+      "script": "EmeraldFacilityDorms_EventScript_BedNotReady"
     },
     {
       "type": "trigger",
       "x": 12,
       "y": 7,
       "elevation": 0,
-      "var": "VAR_TEMP_0",
+      "var": "VAR_FACILITY_DORM_STATE",
       "var_value": "0",
-      "script": "NULL"
+      "script": "EmeraldFacilityDorms_EventScript_BedNotReady"
     },
     {
       "type": "trigger",
       "x": 12,
       "y": 8,
       "elevation": 0,
-      "var": "VAR_TEMP_0",
+      "var": "VAR_FACILITY_DORM_STATE",
       "var_value": "0",
-      "script": "NULL"
+      "script": "EmeraldFacilityDorms_EventScript_BedNotReady"
     },
     {
       "type": "trigger",
       "x": 12,
       "y": 9,
       "elevation": 0,
-      "var": "VAR_TEMP_0",
+      "var": "VAR_FACILITY_DORM_STATE",
       "var_value": "0",
-      "script": "NULL"
+      "script": "EmeraldFacilityDorms_EventScript_BedNotReady"
     },
     {
       "type": "trigger",
       "x": 3,
       "y": 12,
       "elevation": 0,
-      "var": "VAR_TEMP_0",
+      "var": "VAR_FACILITY_DORM_STATE",
       "var_value": "0",
-      "script": "NULL"
+      "script": "EmeraldFacilityDorms_EventScript_BedNotReady"
     },
     {
       "type": "trigger",
       "x": 3,
       "y": 13,
       "elevation": 0,
-      "var": "VAR_TEMP_0",
+      "var": "VAR_FACILITY_DORM_STATE",
       "var_value": "0",
-      "script": "NULL"
+      "script": "EmeraldFacilityDorms_EventScript_BedNotReady"
     },
     {
       "type": "trigger",
       "x": 3,
       "y": 14,
       "elevation": 0,
-      "var": "VAR_TEMP_0",
+      "var": "VAR_FACILITY_DORM_STATE",
       "var_value": "0",
-      "script": "NULL"
+      "script": "EmeraldFacilityDorms_EventScript_BedNotReady"
     },
     {
       "type": "trigger",
       "x": 12,
       "y": 17,
       "elevation": 0,
-      "var": "VAR_TEMP_0",
+      "var": "VAR_FACILITY_DORM_STATE",
       "var_value": "0",
-      "script": "NULL"
+      "script": "EmeraldFacilityDorms_EventScript_BedNotReady"
     },
     {
       "type": "trigger",
       "x": 12,
       "y": 18,
       "elevation": 0,
-      "var": "VAR_TEMP_0",
+      "var": "VAR_FACILITY_DORM_STATE",
       "var_value": "0",
-      "script": "NULL"
+      "script": "EmeraldFacilityDorms_EventScript_BedNotReady"
     },
     {
       "type": "trigger",
       "x": 12,
       "y": 19,
       "elevation": 0,
-      "var": "VAR_TEMP_0",
+      "var": "VAR_FACILITY_DORM_STATE",
       "var_value": "0",
-      "script": "NULL"
+      "script": "EmeraldFacilityDorms_EventScript_BedNotReady"
     },
     {
       "type": "trigger",
       "x": 12,
       "y": 12,
       "elevation": 0,
-      "var": "VAR_TEMP_0",
+      "var": "VAR_FACILITY_DORM_STATE",
       "var_value": "0",
-      "script": "NULL"
+      "script": "EmeraldFacilityDorms_EventScript_OtherTrainers"
     },
     {
       "type": "trigger",
       "x": 12,
       "y": 13,
       "elevation": 0,
-      "var": "VAR_TEMP_0",
+      "var": "VAR_FACILITY_DORM_STATE",
       "var_value": "0",
-      "script": "NULL"
+      "script": "EmeraldFacilityDorms_EventScript_OtherTrainers"
     },
     {
       "type": "trigger",
       "x": 12,
       "y": 14,
       "elevation": 0,
-      "var": "VAR_TEMP_0",
+      "var": "VAR_FACILITY_DORM_STATE",
       "var_value": "0",
-      "script": "NULL"
+      "script": "EmeraldFacilityDorms_EventScript_OtherTrainers"
     }
   ],
   "bg_events": []
