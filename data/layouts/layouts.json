@@ -9349,7 +9349,7 @@
     {
       "id": "LAYOUT_EMERALD_FACILITY_SAFARI_ZONE_ENTRANCE",
       "name": "EmeraldFacilitySafariZoneEntrance_Layout",
-      "width": 19,
+      "width": 22,
       "height": 15,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Shop",
@@ -9466,6 +9466,46 @@
       "border_filepath": "data/layouts/Emerald_Facility_Classroom/border.bin",
       "blockdata_filepath": "data/layouts/Emerald_Facility_Classroom/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_EMERALD_FACILITY_HO_F1",
+      "name": "Emerald_Facility_HoF1_Layout",
+      "width": 13,
+      "height": 14,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_LilycoveMuseum",
+      "border_filepath": "data/layouts/Emerald_Facility_HoF1/border.bin",
+      "blockdata_filepath": "data/layouts/Emerald_Facility_HoF1/map.bin"
+    },
+    {
+      "id": "LAYOUT_EMERALD_FACILITY_HOF2",
+      "name": "Emerald_Facility_HoF2_Layout",
+      "width": 13,
+      "height": 14,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_BattlePike",
+      "border_filepath": "data/layouts/Emerald_Facility_HoF2/border.bin",
+      "blockdata_filepath": "data/layouts/Emerald_Facility_HoF2/map.bin"
+    },
+    {
+      "id": "LAYOUT_EMERALD_FACILITY_HOF3",
+      "name": "Emerald_Facility_HoF3_Layout",
+      "width": 13,
+      "height": 14,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_BattleFrontierRankingHall",
+      "border_filepath": "data/layouts/Emerald_Facility_HoF3/border.bin",
+      "blockdata_filepath": "data/layouts/Emerald_Facility_HoF3/map.bin"
+    },
+    {
+      "id": "LAYOUT_EMERALD_FACILITY_HOF4",
+      "name": "Emerald_Facility_HoF4_Layout",
+      "width": 15,
+      "height": 14,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_CableClub",
+      "border_filepath": "data/layouts/Emerald_Facility_HoF4/border.bin",
+      "blockdata_filepath": "data/layouts/Emerald_Facility_HoF4/map.bin"
     }
   ]
 }

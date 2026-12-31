@@ -23,7 +23,6 @@
     "gMapGroup_IndoorRoute114",
     "gMapGroup_IndoorRoute116",
     "gMapGroup_IndoorRoute117",
-    "gMapGroup_IndoorRoute121",
     "gMapGroup_Dungeons",
     "gMapGroup_IndoorDynamic",
     "gMapGroup_SpecialArea",
@@ -35,6 +34,7 @@
     "gMapGroup_IndoorRoute119",
     "gMapGroup_IndoorRoute124",
     "gMapGroup_Link_Frlg",
+    "gMapGroup_IndoorRoute121",
     "gMapGroup_Dungeons_Frlg",
     "gMapGroup_SpecialArea_Frlg",
     "gMapGroup_TownsAndRoutes_Frlg",
@@ -153,7 +153,11 @@
     "Floor_2",
     "Emerald_Facility_Main_Hub",
     "Emerald_Facility_Trainer_Hub",
-    "Emerald_Facility_Classroom"
+    "Emerald_Facility_Classroom",
+    "Emerald_Facility_HoF1",
+    "Emerald_Facility_HoF2",
+    "Emerald_Facility_HoF3",
+    "Emerald_Facility_HoF4"
   ],
   "gMapGroup_IndoorOldale": [
     "OldaleTown_House1",
@@ -371,9 +375,6 @@
   ],
   "gMapGroup_IndoorRoute117": [
     "Route117_PokemonDayCare"
-  ],
-  "gMapGroup_IndoorRoute121": [
-    "Route121_SafariZoneEntrance"
   ],
   "gMapGroup_Dungeons": [
     "MeteorFalls_1F_1R",
@@ -681,6 +682,9 @@
     "RecordCorner_Frlg",
     "BattleColosseum_4P_Frlg",
     "UnionRoom_Frlg"
+  ],
+  "gMapGroup_IndoorRoute121": [
+    "Route121_SafariZoneEntrance"
   ],
   "gMapGroup_Dungeons_Frlg": [
     "ViridianForest_Frlg",
