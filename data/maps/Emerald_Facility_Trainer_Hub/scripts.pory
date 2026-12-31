@@ -43,8 +43,7 @@ script Emerald_Facility_Class_Battle_Bot {
         } elif (var(VAR_0x8004) == 1) {
             msgbox(format("There are no lessons scheduled for you yet. Come back after you've earned your first badge!"))
         } else {
-            buffernumberstring(STR_VAR_1, VAR_0x8004)
-            msgbox(format("You've finished this term's lessons. Come back after you have {STR_VAR_1} badges!"))
+            msgbox(format("You've finished this term's lessons. Come back after you earn your next badge!"))
         }
         release
         end

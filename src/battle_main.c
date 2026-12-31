@@ -2057,14 +2057,14 @@ static u32 GetFacilityClassLevel(void)
 }
 
 // Class Token progression: tokens from class battles are capped by badges.
-// 0 badges: 0, 1-2: 1, 3-4: 5, 5-6: 11, 7-8: 17 (plus 1 for registering).
+// Battle tokens unlocked per badge: 1, 2, 2, 3, 3, 3, 3 (badges 1-7), for a
+// cumulative cap of 1, 3, 5, 8, 11, 14, 17. Plus 1 free for registering = 18.
 static u32 FacilityClassTokenCap(u32 badges)
 {
-    if (badges >= 7) return 17;
-    if (badges >= 5) return 11;
-    if (badges >= 3) return 5;
-    if (badges >= 1) return 1;
-    return 0;
+    static const u8 caps[] = {0, 1, 3, 5, 8, 11, 14, 17, 17};
+    if (badges >= ARRAY_COUNT(caps))
+        badges = ARRAY_COUNT(caps) - 1;
+    return caps[badges];
 }
 
 static u32 FacilityCountBadges(void)
@@ -2079,22 +2079,15 @@ static u32 FacilityCountBadges(void)
 }
 
 // VAR_RESULT = TRUE if another token can be earned now.
-// VAR_0x8004 = badge count that unlocks the next token (0 if none left).
 void FacilityClassTokenStatus(void)
 {
-    static const u8 thresholds[] = {1, 3, 5, 7};
-    u32 i, badges = FacilityCountBadges();
+    u32 badges = FacilityCountBadges();
     u32 earned = VarGet(VAR_FACILITY_CLASS_TOKENS_EARNED);
     gSpecialVar_Result = (earned < FacilityClassTokenCap(badges));
+    // 0 = every token earned; otherwise the badge count that unlocks more.
     gSpecialVar_0x8004 = 0;
-    for (i = 0; i < ARRAY_COUNT(thresholds); i++)
-    {
-        if (thresholds[i] > badges && FacilityClassTokenCap(thresholds[i]) > earned)
-        {
-            gSpecialVar_0x8004 = thresholds[i];
-            break;
-        }
-    }
+    if (badges < 8 && FacilityClassTokenCap(badges + 1) > earned)
+        gSpecialVar_0x8004 = badges + 1;
 }
 
 // VAR_0x8005 = level for Pokemon given by the token terminal.

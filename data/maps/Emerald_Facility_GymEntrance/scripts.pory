@@ -1,0 +1,164 @@
+// Emerald Facility gym wing entrance.
+// Object 1 = rental bot (Devon Employee). Triggers 0-5 = rental bot intro (once).
+// Triggers 6-12 = gym doors 2-8 (need the previous badge), 13 = Elite Four (badge 8),
+// 14 = Champion only. Signs: 0-1 milestone store, 2-4 PCs, 5-6 marts.
+
+mapscripts Emerald_Facility_GymEntrance_MapScripts {}
+
+const LOCALID_RENTAL_BOT = 1
+
+script Emerald_Facility_GymEntrance_EventScript_RentalIntro {
+    lockall
+    playse(SE_PIN)
+    applymovement(LOCALID_RENTAL_BOT, Common_Movement_ExclamationMark)
+    waitmovement(0)
+    msgbox(format("Welcome to the Gym Wing, trainer! If your team ever needs a boost, come see me about rental Pokémon."))
+    closemessage
+    setvar(VAR_FACILITY_GYM_WING_STATE, 1)
+    releaseall
+}
+
+// Placeholder until the rental system is built.
+script Emerald_Facility_RentalBot1 {
+    lock
+    faceplayer
+    msgbox(format("The rental service is still being set up. Please check back soon!"))
+    release
+}
+
+script Emerald_Facility_GymEntrance_EventScript_Gate2 {
+    if (flag(FLAG_BADGE01_GET)) {
+        end
+    }
+    lockall
+    msgbox(format("This Gym is locked. Come back after you earn badge 1."))
+    goto(Emerald_Facility_GymEntrance_EventScript_PushBack)
+}
+
+script Emerald_Facility_GymEntrance_EventScript_Gate3 {
+    if (flag(FLAG_BADGE02_GET)) {
+        end
+    }
+    lockall
+    msgbox(format("This Gym is locked. Come back after you earn badge 2."))
+    goto(Emerald_Facility_GymEntrance_EventScript_PushBack)
+}
+
+script Emerald_Facility_GymEntrance_EventScript_Gate4 {
+    if (flag(FLAG_BADGE03_GET)) {
+        end
+    }
+    lockall
+    msgbox(format("This Gym is locked. Come back after you earn badge 3."))
+    goto(Emerald_Facility_GymEntrance_EventScript_PushBack)
+}
+
+script Emerald_Facility_GymEntrance_EventScript_Gate5 {
+    if (flag(FLAG_BADGE04_GET)) {
+        end
+    }
+    lockall
+    msgbox(format("This Gym is locked. Come back after you earn badge 4."))
+    goto(Emerald_Facility_GymEntrance_EventScript_PushBack)
+}
+
+script Emerald_Facility_GymEntrance_EventScript_Gate6 {
+    if (flag(FLAG_BADGE05_GET)) {
+        end
+    }
+    lockall
+    msgbox(format("This Gym is locked. Come back after you earn badge 5."))
+    goto(Emerald_Facility_GymEntrance_EventScript_PushBack)
+}
+
+script Emerald_Facility_GymEntrance_EventScript_Gate7 {
+    if (flag(FLAG_BADGE06_GET)) {
+        end
+    }
+    lockall
+    msgbox(format("This Gym is locked. Come back after you earn badge 6."))
+    goto(Emerald_Facility_GymEntrance_EventScript_PushBack)
+}
+
+script Emerald_Facility_GymEntrance_EventScript_Gate8 {
+    if (flag(FLAG_BADGE07_GET)) {
+        end
+    }
+    lockall
+    msgbox(format("This Gym is locked. Come back after you earn badge 7."))
+    goto(Emerald_Facility_GymEntrance_EventScript_PushBack)
+}
+
+script Emerald_Facility_GymEntrance_EventScript_GateEliteFour {
+    if (flag(FLAG_BADGE08_GET)) {
+        end
+    }
+    lockall
+    msgbox(format("Only trainers with all eight badges may challenge the Elite Four."))
+    goto(Emerald_Facility_GymEntrance_EventScript_PushBack)
+}
+
+script Emerald_Facility_GymEntrance_EventScript_GateChampion {
+    if (flag(FLAG_IS_CHAMPION)) {
+        end
+    }
+    lockall
+    msgbox(format("This area is reserved for the Champion only."))
+    goto(Emerald_Facility_GymEntrance_EventScript_PushBack)
+}
+
+// Step the player back one tile, the way they came.
+script Emerald_Facility_GymEntrance_EventScript_PushBack {
+    closemessage
+    specialvar(VAR_RESULT, GetPlayerFacingDirection)
+    switch (var(VAR_RESULT)) {
+        case DIR_NORTH: applymovement(OBJ_EVENT_ID_PLAYER, Emerald_Facility_GymEntrance_Movement_BackDown)
+        case DIR_SOUTH: applymovement(OBJ_EVENT_ID_PLAYER, Emerald_Facility_GymEntrance_Movement_BackUp)
+        case DIR_WEST: applymovement(OBJ_EVENT_ID_PLAYER, Emerald_Facility_GymEntrance_Movement_BackRight)
+        case DIR_EAST: applymovement(OBJ_EVENT_ID_PLAYER, Emerald_Facility_GymEntrance_Movement_BackLeft)
+    }
+    waitmovement(0)
+    releaseall
+}
+
+movement Emerald_Facility_GymEntrance_Movement_BackDown { lock_facing_direction walk_down unlock_facing_direction }
+movement Emerald_Facility_GymEntrance_Movement_BackUp { lock_facing_direction walk_up unlock_facing_direction }
+movement Emerald_Facility_GymEntrance_Movement_BackRight { lock_facing_direction walk_right unlock_facing_direction }
+movement Emerald_Facility_GymEntrance_Movement_BackLeft { lock_facing_direction walk_left unlock_facing_direction }
+
+// Placeholder until the milestone store is built.
+script Emerald_Facility_GymEntrance_EventScript_MilestoneStore {
+    msgbox(format("BATTLE MILESTONE EXCHANGE\pThis storefront isn't open yet."), MSGBOX_SIGN)
+}
+
+script Emerald_Facility_GymEntrance_EventScript_MartMedicine {
+    lockall
+    msgbox(format("MEDICINE TERMINAL"))
+    pokemart(Emerald_Facility_GymEntrance_Mart_Medicine)
+    msgbox(format("Thank you for your purchase."))
+    releaseall
+}
+
+mart Emerald_Facility_GymEntrance_Mart_Medicine {
+    ITEM_POTION
+    ITEM_SUPER_POTION
+    ITEM_HYPER_POTION
+    ITEM_REVIVE
+}
+
+script Emerald_Facility_GymEntrance_EventScript_MartStatus {
+    lockall
+    msgbox(format("STATUS CARE TERMINAL"))
+    pokemart(Emerald_Facility_GymEntrance_Mart_Status)
+    msgbox(format("Thank you for your purchase."))
+    releaseall
+}
+
+mart Emerald_Facility_GymEntrance_Mart_Status {
+    ITEM_ANTIDOTE
+    ITEM_PARALYZE_HEAL
+    ITEM_AWAKENING
+    ITEM_BURN_HEAL
+    ITEM_ICE_HEAL
+    ITEM_FULL_HEAL
+}
