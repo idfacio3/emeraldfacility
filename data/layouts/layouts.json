@@ -9506,6 +9506,16 @@
       "secondary_tileset": "gTileset_CableClub",
       "border_filepath": "data/layouts/Emerald_Facility_HoF4/border.bin",
       "blockdata_filepath": "data/layouts/Emerald_Facility_HoF4/map.bin"
+    },
+    {
+      "id": "LAYOUT_EMERALD_FACILITY_GYM_ENTRANCE",
+      "name": "Emerald_Facility_GymEntrance_Layout",
+      "width": 64,
+      "height": 18,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_BattleDome",
+      "border_filepath": "data/layouts/Emerald_Facility_GymEntrance/border.bin",
+      "blockdata_filepath": "data/layouts/Emerald_Facility_GymEntrance/map.bin"
     }
   ]
 }
