@@ -51,6 +51,7 @@ EventScript_DoNoIntroTrainerBattle::
 	clearflag FLAG_SAFE_FOLLOWER_MOVEMENT
 	special PlayTrainerEncounterMusic
 	dotrainerbattle
+	call EventScript_FacilityRentalReturnCheck
 	gotopostbattlescript
 
 EventScript_TryDoRematchBattle::
@@ -114,6 +115,7 @@ EventScript_ShowTrainerIntroMsg::
 
 EventScript_DoTrainerBattle::
 	dotrainerbattle
+	call EventScript_FacilityRentalReturnCheck
 	@ Below battle mode check only needed in FRLG
 	specialvar VAR_RESULT, GetTrainerBattleMode
 	goto_if_eq VAR_RESULT, TRAINER_BATTLE_SINGLE, EventScript_EndTrainerBattle

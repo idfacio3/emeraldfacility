@@ -176,6 +176,7 @@ script Emerald_Facility_ClassBattle_Normal {
     msgbox(format("Today's lesson: Normal-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_ANABEL, format("Lesson complete. Well done!"))
+    call(EventScript_FacilityRentalReturnCheck)
     if (flag(FLAG_FACILITY_CLASS_CLEARED_NORMAL)) {
         msgbox(format("A fine review of Normal-type tactics."))
         release
@@ -200,6 +201,7 @@ script Emerald_Facility_ClassBattle_Fire {
     msgbox(format("Today's lesson: Fire-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_TUCKER, format("Lesson complete. Well done!"))
+    call(EventScript_FacilityRentalReturnCheck)
     if (flag(FLAG_FACILITY_CLASS_CLEARED_FIRE)) {
         msgbox(format("A fine review of Fire-type tactics."))
         release
@@ -224,6 +226,7 @@ script Emerald_Facility_ClassBattle_Water {
     msgbox(format("Today's lesson: Water-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_SPENSER, format("Lesson complete. Well done!"))
+    call(EventScript_FacilityRentalReturnCheck)
     if (flag(FLAG_FACILITY_CLASS_CLEARED_WATER)) {
         msgbox(format("A fine review of Water-type tactics."))
         release
@@ -248,6 +251,7 @@ script Emerald_Facility_ClassBattle_Grass {
     msgbox(format("Today's lesson: Grass-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_GRETA, format("Lesson complete. Well done!"))
+    call(EventScript_FacilityRentalReturnCheck)
     if (flag(FLAG_FACILITY_CLASS_CLEARED_GRASS)) {
         msgbox(format("A fine review of Grass-type tactics."))
         release
@@ -272,6 +276,7 @@ script Emerald_Facility_ClassBattle_Electric {
     msgbox(format("Today's lesson: Electric-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_NOLAND, format("Lesson complete. Well done!"))
+    call(EventScript_FacilityRentalReturnCheck)
     if (flag(FLAG_FACILITY_CLASS_CLEARED_ELECTRIC)) {
         msgbox(format("A fine review of Electric-type tactics."))
         release
@@ -296,6 +301,7 @@ script Emerald_Facility_ClassBattle_Ice {
     msgbox(format("Today's lesson: Ice-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_LUCY, format("Lesson complete. Well done!"))
+    call(EventScript_FacilityRentalReturnCheck)
     if (flag(FLAG_FACILITY_CLASS_CLEARED_ICE)) {
         msgbox(format("A fine review of Ice-type tactics."))
         release
@@ -320,6 +326,7 @@ script Emerald_Facility_ClassBattle_Fighting {
     msgbox(format("Today's lesson: Fighting-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_BRANDON, format("Lesson complete. Well done!"))
+    call(EventScript_FacilityRentalReturnCheck)
     if (flag(FLAG_FACILITY_CLASS_CLEARED_FIGHTING)) {
         msgbox(format("A fine review of Fighting-type tactics."))
         release
@@ -344,6 +351,7 @@ script Emerald_Facility_ClassBattle_Poison {
     msgbox(format("Today's lesson: Poison-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_STEVEN, format("Lesson complete. Well done!"))
+    call(EventScript_FacilityRentalReturnCheck)
     if (flag(FLAG_FACILITY_CLASS_CLEARED_POISON)) {
         msgbox(format("A fine review of Poison-type tactics."))
         release
@@ -368,6 +376,7 @@ script Emerald_Facility_ClassBattle_Ground {
     msgbox(format("Today's lesson: Ground-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_RED, format("Lesson complete. Well done!"))
+    call(EventScript_FacilityRentalReturnCheck)
     if (flag(FLAG_FACILITY_CLASS_CLEARED_GROUND)) {
         msgbox(format("A fine review of Ground-type tactics."))
         release
@@ -392,6 +401,7 @@ script Emerald_Facility_ClassBattle_Flying {
     msgbox(format("Today's lesson: Flying-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_LEAF, format("Lesson complete. Well done!"))
+    call(EventScript_FacilityRentalReturnCheck)
     if (flag(FLAG_FACILITY_CLASS_CLEARED_FLYING)) {
         msgbox(format("A fine review of Flying-type tactics."))
         release
@@ -416,6 +426,7 @@ script Emerald_Facility_ClassBattle_Psychic {
     msgbox(format("Today's lesson: Psychic-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_BRENDAN_PLACEHOLDER, format("Lesson complete. Well done!"))
+    call(EventScript_FacilityRentalReturnCheck)
     if (flag(FLAG_FACILITY_CLASS_CLEARED_PSYCHIC)) {
         msgbox(format("A fine review of Psychic-type tactics."))
         release
@@ -440,6 +451,7 @@ script Emerald_Facility_ClassBattle_Bug {
     msgbox(format("Today's lesson: Bug-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_MAY_PLACEHOLDER, format("Lesson complete. Well done!"))
+    call(EventScript_FacilityRentalReturnCheck)
     if (flag(FLAG_FACILITY_CLASS_CLEARED_BUG)) {
         msgbox(format("A fine review of Bug-type tactics."))
         release
@@ -464,6 +476,7 @@ script Emerald_Facility_ClassBattle_Rock {
     msgbox(format("Today's lesson: Rock-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_FACILITY_CLASS_ROCK, format("Lesson complete. Well done!"))
+    call(EventScript_FacilityRentalReturnCheck)
     if (flag(FLAG_FACILITY_CLASS_CLEARED_ROCK)) {
         msgbox(format("A fine review of Rock-type tactics."))
         release
@@ -488,6 +501,7 @@ script Emerald_Facility_ClassBattle_Ghost {
     msgbox(format("Today's lesson: Ghost-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_FACILITY_CLASS_GHOST, format("Lesson complete. Well done!"))
+    call(EventScript_FacilityRentalReturnCheck)
     if (flag(FLAG_FACILITY_CLASS_CLEARED_GHOST)) {
         msgbox(format("A fine review of Ghost-type tactics."))
         release
@@ -512,6 +526,7 @@ script Emerald_Facility_ClassBattle_Dragon {
     msgbox(format("Today's lesson: Dragon-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_FACILITY_CLASS_DRAGON, format("Lesson complete. Well done!"))
+    call(EventScript_FacilityRentalReturnCheck)
     if (flag(FLAG_FACILITY_CLASS_CLEARED_DRAGON)) {
         msgbox(format("A fine review of Dragon-type tactics."))
         release
@@ -536,6 +551,7 @@ script Emerald_Facility_ClassBattle_Dark {
     msgbox(format("Today's lesson: Dark-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_FACILITY_CLASS_DARK, format("Lesson complete. Well done!"))
+    call(EventScript_FacilityRentalReturnCheck)
     if (flag(FLAG_FACILITY_CLASS_CLEARED_DARK)) {
         msgbox(format("A fine review of Dark-type tactics."))
         release
@@ -560,6 +576,7 @@ script Emerald_Facility_ClassBattle_Steel {
     msgbox(format("Today's lesson: Steel-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_FACILITY_CLASS_STEEL, format("Lesson complete. Well done!"))
+    call(EventScript_FacilityRentalReturnCheck)
     if (flag(FLAG_FACILITY_CLASS_CLEARED_STEEL)) {
         msgbox(format("A fine review of Steel-type tactics."))
         release
@@ -584,6 +601,7 @@ script Emerald_Facility_ClassBattle_Fairy {
     msgbox(format("Today's lesson: Fairy-type Pokémon. Show me what you've learned!"))
     closemessage
     trainerbattle_no_intro(TRAINER_FACILITY_CLASS_FAIRY, format("Lesson complete. Well done!"))
+    call(EventScript_FacilityRentalReturnCheck)
     if (flag(FLAG_FACILITY_CLASS_CLEARED_FAIRY)) {
         msgbox(format("A fine review of Fairy-type tactics."))
         release

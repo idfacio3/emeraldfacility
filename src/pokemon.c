@@ -1,4 +1,5 @@
 #include "global.h"
+#include "facility.h"
 #include "malloc.h"
 #include "apprentice.h"
 #include "battle.h"
@@ -3462,6 +3463,10 @@ const u32 sExpCandyExperienceTable[] = {
 // Returns TRUE if the item has no effect on the Pokémon, FALSE otherwise
 bool8 PokemonUseItemEffects(struct Pokemon *mon, enum Item item, u8 partyIndex, u8 moveIndex, bool8 usedByAI)
 {
+    // The Facility: rentals can't be leveled with candies.
+    if (FacilityIsRentalMon(mon) && (item == ITEM_RARE_CANDY || (item >= ITEM_EXP_CANDY_XS && item <= ITEM_EXP_CANDY_XL)))
+        return TRUE;
+
     u32 dataUnsigned;
     s32 dataSigned, evCap;
     s32 friendship;
@@ -4442,6 +4447,9 @@ enum Species GetEvolutionTargetSpecies(struct Pokemon *mon, enum EvolutionMode m
     u32 level = GetMonData(mon, MON_DATA_LEVEL, 0);
     enum HoldEffect holdEffect;
     const struct Evolution *evolutions = GetSpeciesEvolutions(species);
+
+    if (FacilityIsRentalMon(mon))
+        return SPECIES_NONE;
 
     if (evolutions == NULL)
         return SPECIES_NONE;

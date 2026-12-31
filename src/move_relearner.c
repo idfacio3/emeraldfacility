@@ -1,4 +1,5 @@
 #include "global.h"
+#include "facility.h"
 #include "main.h"
 #include "battle.h"
 #include "battle_util.h"
@@ -990,6 +991,8 @@ bool32 CanBoxMonRelearnAnyMove(struct BoxPokemon *boxMon)
 
 bool32 CanBoxMonRelearnMoves(struct BoxPokemon *boxMon, enum MoveRelearnerStates state)
 {
+    if (FacilityIsRentalBoxMon(boxMon))
+        return FALSE;
     if (!sRelearnTypes[state].isActive())
         return FALSE;
     if (GetBoxMonData(boxMon, MON_DATA_IS_EGG))

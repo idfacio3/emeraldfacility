@@ -1,4 +1,5 @@
 #include "global.h"
+#include "facility.h"
 #include "battle.h"
 #include "battle_anim.h"
 #include "battle_ai_main.h"
@@ -2044,7 +2045,8 @@ static u32 GetFacilityClassLevel(void)
     for (i = 0; i < PARTY_SIZE; i++)
     {
         if (GetMonData(&gPlayerParty[i], MON_DATA_SPECIES) == SPECIES_NONE
-         || GetMonData(&gPlayerParty[i], MON_DATA_IS_EGG))
+         || GetMonData(&gPlayerParty[i], MON_DATA_IS_EGG)
+         || FacilityIsRentalMon(&gPlayerParty[i])) // rentals don't raise class levels
             continue;
         if (GetMonData(&gPlayerParty[i], MON_DATA_LEVEL) > maxLevel)
             maxLevel = GetMonData(&gPlayerParty[i], MON_DATA_LEVEL);
@@ -2096,7 +2098,7 @@ void FacilityGetTokenMonLevel(void)
     gSpecialVar_0x8005 = GetFacilityClassLevel();
 }
 
-static u16 FacilityEvolveForLevel(u16 species, u32 level)
+u16 FacilityEvolveForLevel(u16 species, u32 level)
 {
     u32 step, i;
     for (step = 0; step < 3; step++)

@@ -1,4 +1,5 @@
 #include "global.h"
+#include "facility.h"
 #include "battle.h"
 #include "load_save.h"
 #include "battle_setup.h"
@@ -1434,6 +1435,7 @@ static void HandleBattleVariantEndParty(void)
 static void CB2_EndTrainerBattle(void)
 {
     HandleBattleVariantEndParty();
+    FacilityOnTrainerBattleEnd();
 
     gIsDebugBattle = FALSE;
     if (FollowerNPCIsBattlePartner())
@@ -1494,6 +1496,7 @@ static void CB2_EndTrainerBattle(void)
 
 static void CB2_EndRematchBattle(void)
 {
+    FacilityOnTrainerBattleEnd();
     if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_SECRET_BASE)
     {
         DowngradeBadPoison();

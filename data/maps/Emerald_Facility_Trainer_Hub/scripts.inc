@@ -408,18 +408,20 @@ Emerald_Facility_ClassBattle_Normal_1:
 # 178 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	trainerbattle_no_intro TRAINER_ANABEL, Emerald_Facility_ClassBattle_Normal_Text_2
 # 179 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	call EventScript_FacilityRentalReturnCheck
+# 180 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_NORMAL, Emerald_Facility_ClassBattle_Normal_5
-# 184 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	setflag FLAG_FACILITY_CLASS_CLEARED_NORMAL
 # 185 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
+	setflag FLAG_FACILITY_CLASS_CLEARED_NORMAL
 # 186 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Normal_Text_4
+	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
 # 187 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	giveitem ITEM_CLASS_TOKEN
+	msgbox Emerald_Facility_ClassBattle_Normal_Text_4
 # 188 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
+	giveitem ITEM_CLASS_TOKEN
 # 189 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
+# 190 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	return
 
@@ -432,9 +434,9 @@ Emerald_Facility_ClassBattle_Normal_2:
 	goto Emerald_Facility_ClassBattle_Normal_1
 
 Emerald_Facility_ClassBattle_Normal_5:
-# 180 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Normal_Text_3
 # 181 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Normal_Text_3
+# 182 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
@@ -445,1708 +447,1742 @@ Emerald_Facility_ClassBattle_Normal_7:
 
 
 Emerald_Facility_ClassBattle_Fire::
-# 193 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 194 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_FIRE, Emerald_Facility_ClassBattle_Fire_2
 Emerald_Facility_ClassBattle_Fire_1:
-# 200 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Fire_Text_1
 # 201 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	closemessage
+	msgbox Emerald_Facility_ClassBattle_Fire_Text_1
 # 202 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	trainerbattle_no_intro TRAINER_TUCKER, Emerald_Facility_ClassBattle_Normal_Text_2
+	closemessage
 # 203 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	trainerbattle_no_intro TRAINER_TUCKER, Emerald_Facility_ClassBattle_Normal_Text_2
+# 204 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	call EventScript_FacilityRentalReturnCheck
+# 205 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_FIRE, Emerald_Facility_ClassBattle_Fire_5
-# 208 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	setflag FLAG_FACILITY_CLASS_CLEARED_FIRE
-# 209 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
 # 210 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Fire_Text_3
+	setflag FLAG_FACILITY_CLASS_CLEARED_FIRE
 # 211 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	giveitem ITEM_CLASS_TOKEN
+	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
 # 212 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
+	msgbox Emerald_Facility_ClassBattle_Fire_Text_3
 # 213 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	giveitem ITEM_CLASS_TOKEN
+# 214 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
+# 215 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	return
 
 Emerald_Facility_ClassBattle_Fire_2:
-# 194 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Fire_Text_0, MSGBOX_YESNO
 # 195 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Fire_Text_0, MSGBOX_YESNO
+# 196 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_ClassBattle_Fire_7
 	goto Emerald_Facility_ClassBattle_Fire_1
 
 Emerald_Facility_ClassBattle_Fire_5:
-# 204 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 206 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Fire_Text_2
-# 205 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 207 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 Emerald_Facility_ClassBattle_Fire_7:
-# 196 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 197 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 
 Emerald_Facility_ClassBattle_Water::
-# 217 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 219 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_WATER, Emerald_Facility_ClassBattle_Water_2
 Emerald_Facility_ClassBattle_Water_1:
-# 224 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Water_Text_1
-# 225 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	closemessage
 # 226 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	trainerbattle_no_intro TRAINER_SPENSER, Emerald_Facility_ClassBattle_Normal_Text_2
+	msgbox Emerald_Facility_ClassBattle_Water_Text_1
 # 227 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	closemessage
+# 228 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	trainerbattle_no_intro TRAINER_SPENSER, Emerald_Facility_ClassBattle_Normal_Text_2
+# 229 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	call EventScript_FacilityRentalReturnCheck
+# 230 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_WATER, Emerald_Facility_ClassBattle_Water_5
-# 232 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	setflag FLAG_FACILITY_CLASS_CLEARED_WATER
-# 233 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
-# 234 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Water_Text_3
 # 235 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	giveitem ITEM_CLASS_TOKEN
+	setflag FLAG_FACILITY_CLASS_CLEARED_WATER
 # 236 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
+	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
 # 237 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Water_Text_3
+# 238 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	giveitem ITEM_CLASS_TOKEN
+# 239 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
+# 240 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	return
 
 Emerald_Facility_ClassBattle_Water_2:
-# 218 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 220 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Water_Text_0, MSGBOX_YESNO
-# 219 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 221 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_ClassBattle_Water_7
 	goto Emerald_Facility_ClassBattle_Water_1
 
 Emerald_Facility_ClassBattle_Water_5:
-# 228 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 231 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Water_Text_2
-# 229 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 232 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 Emerald_Facility_ClassBattle_Water_7:
-# 220 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 222 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 
 Emerald_Facility_ClassBattle_Grass::
-# 241 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 244 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_GRASS, Emerald_Facility_ClassBattle_Grass_2
 Emerald_Facility_ClassBattle_Grass_1:
-# 248 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Grass_Text_1
-# 249 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	closemessage
-# 250 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	trainerbattle_no_intro TRAINER_GRETA, Emerald_Facility_ClassBattle_Normal_Text_2
 # 251 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Grass_Text_1
+# 252 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	closemessage
+# 253 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	trainerbattle_no_intro TRAINER_GRETA, Emerald_Facility_ClassBattle_Normal_Text_2
+# 254 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	call EventScript_FacilityRentalReturnCheck
+# 255 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_GRASS, Emerald_Facility_ClassBattle_Grass_5
-# 256 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	setflag FLAG_FACILITY_CLASS_CLEARED_GRASS
-# 257 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
-# 258 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Grass_Text_3
-# 259 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	giveitem ITEM_CLASS_TOKEN
 # 260 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
+	setflag FLAG_FACILITY_CLASS_CLEARED_GRASS
 # 261 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
+# 262 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Grass_Text_3
+# 263 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	giveitem ITEM_CLASS_TOKEN
+# 264 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
+# 265 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	return
 
 Emerald_Facility_ClassBattle_Grass_2:
-# 242 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 245 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Grass_Text_0, MSGBOX_YESNO
-# 243 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 246 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_ClassBattle_Grass_7
 	goto Emerald_Facility_ClassBattle_Grass_1
 
 Emerald_Facility_ClassBattle_Grass_5:
-# 252 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 256 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Grass_Text_2
-# 253 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 257 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 Emerald_Facility_ClassBattle_Grass_7:
-# 244 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 247 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 
 Emerald_Facility_ClassBattle_Electric::
-# 265 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 269 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_ELECTRIC, Emerald_Facility_ClassBattle_Electric_2
 Emerald_Facility_ClassBattle_Electric_1:
-# 272 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 276 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Electric_Text_1
-# 273 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 277 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	closemessage
-# 274 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 278 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	trainerbattle_no_intro TRAINER_NOLAND, Emerald_Facility_ClassBattle_Normal_Text_2
-# 275 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	goto_if_set FLAG_FACILITY_CLASS_CLEARED_ELECTRIC, Emerald_Facility_ClassBattle_Electric_5
+# 279 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	call EventScript_FacilityRentalReturnCheck
 # 280 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	setflag FLAG_FACILITY_CLASS_CLEARED_ELECTRIC
-# 281 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
-# 282 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Electric_Text_3
-# 283 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	giveitem ITEM_CLASS_TOKEN
-# 284 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
+	goto_if_set FLAG_FACILITY_CLASS_CLEARED_ELECTRIC, Emerald_Facility_ClassBattle_Electric_5
 # 285 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	setflag FLAG_FACILITY_CLASS_CLEARED_ELECTRIC
+# 286 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
+# 287 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Electric_Text_3
+# 288 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	giveitem ITEM_CLASS_TOKEN
+# 289 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
+# 290 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	return
 
 Emerald_Facility_ClassBattle_Electric_2:
-# 266 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 270 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Electric_Text_0, MSGBOX_YESNO
-# 267 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 271 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_ClassBattle_Electric_7
 	goto Emerald_Facility_ClassBattle_Electric_1
 
 Emerald_Facility_ClassBattle_Electric_5:
-# 276 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 281 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Electric_Text_2
-# 277 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 282 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 Emerald_Facility_ClassBattle_Electric_7:
-# 268 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 272 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 
 Emerald_Facility_ClassBattle_Ice::
-# 289 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 294 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_ICE, Emerald_Facility_ClassBattle_Ice_2
 Emerald_Facility_ClassBattle_Ice_1:
-# 296 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 301 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Ice_Text_1
-# 297 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 302 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	closemessage
-# 298 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 303 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	trainerbattle_no_intro TRAINER_LUCY, Emerald_Facility_ClassBattle_Normal_Text_2
-# 299 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	goto_if_set FLAG_FACILITY_CLASS_CLEARED_ICE, Emerald_Facility_ClassBattle_Ice_5
 # 304 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	setflag FLAG_FACILITY_CLASS_CLEARED_ICE
+	call EventScript_FacilityRentalReturnCheck
 # 305 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	goto_if_set FLAG_FACILITY_CLASS_CLEARED_ICE, Emerald_Facility_ClassBattle_Ice_5
+# 310 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	setflag FLAG_FACILITY_CLASS_CLEARED_ICE
+# 311 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
-# 306 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 312 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Ice_Text_3
-# 307 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 313 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	giveitem ITEM_CLASS_TOKEN
-# 308 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 314 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
-# 309 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 315 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	return
 
 Emerald_Facility_ClassBattle_Ice_2:
-# 290 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 295 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Ice_Text_0, MSGBOX_YESNO
-# 291 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 296 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_ClassBattle_Ice_7
 	goto Emerald_Facility_ClassBattle_Ice_1
 
 Emerald_Facility_ClassBattle_Ice_5:
-# 300 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 306 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Ice_Text_2
-# 301 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 307 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 Emerald_Facility_ClassBattle_Ice_7:
-# 292 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 297 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 
 Emerald_Facility_ClassBattle_Fighting::
-# 313 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 319 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_FIGHTING, Emerald_Facility_ClassBattle_Fighting_2
 Emerald_Facility_ClassBattle_Fighting_1:
-# 320 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 326 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Fighting_Text_1
-# 321 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 327 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	closemessage
-# 322 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	trainerbattle_no_intro TRAINER_BRANDON, Emerald_Facility_ClassBattle_Normal_Text_2
-# 323 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	goto_if_set FLAG_FACILITY_CLASS_CLEARED_FIGHTING, Emerald_Facility_ClassBattle_Fighting_5
 # 328 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	setflag FLAG_FACILITY_CLASS_CLEARED_FIGHTING
+	trainerbattle_no_intro TRAINER_BRANDON, Emerald_Facility_ClassBattle_Normal_Text_2
 # 329 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
+	call EventScript_FacilityRentalReturnCheck
 # 330 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	goto_if_set FLAG_FACILITY_CLASS_CLEARED_FIGHTING, Emerald_Facility_ClassBattle_Fighting_5
+# 335 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	setflag FLAG_FACILITY_CLASS_CLEARED_FIGHTING
+# 336 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
+# 337 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Fighting_Text_3
-# 331 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 338 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	giveitem ITEM_CLASS_TOKEN
-# 332 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 339 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
-# 333 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 340 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	return
 
 Emerald_Facility_ClassBattle_Fighting_2:
-# 314 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 320 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Fighting_Text_0, MSGBOX_YESNO
-# 315 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 321 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_ClassBattle_Fighting_7
 	goto Emerald_Facility_ClassBattle_Fighting_1
 
 Emerald_Facility_ClassBattle_Fighting_5:
-# 324 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 331 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Fighting_Text_2
-# 325 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 332 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 Emerald_Facility_ClassBattle_Fighting_7:
-# 316 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 322 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 
 Emerald_Facility_ClassBattle_Poison::
-# 337 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 344 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_POISON, Emerald_Facility_ClassBattle_Poison_2
 Emerald_Facility_ClassBattle_Poison_1:
-# 344 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 351 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Poison_Text_1
-# 345 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	closemessage
-# 346 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	trainerbattle_no_intro TRAINER_STEVEN, Emerald_Facility_ClassBattle_Normal_Text_2
-# 347 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	goto_if_set FLAG_FACILITY_CLASS_CLEARED_POISON, Emerald_Facility_ClassBattle_Poison_5
 # 352 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	setflag FLAG_FACILITY_CLASS_CLEARED_POISON
+	closemessage
 # 353 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
+	trainerbattle_no_intro TRAINER_STEVEN, Emerald_Facility_ClassBattle_Normal_Text_2
 # 354 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Poison_Text_3
+	call EventScript_FacilityRentalReturnCheck
 # 355 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	goto_if_set FLAG_FACILITY_CLASS_CLEARED_POISON, Emerald_Facility_ClassBattle_Poison_5
+# 360 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	setflag FLAG_FACILITY_CLASS_CLEARED_POISON
+# 361 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
+# 362 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Poison_Text_3
+# 363 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	giveitem ITEM_CLASS_TOKEN
-# 356 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 364 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
-# 357 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 365 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	return
 
 Emerald_Facility_ClassBattle_Poison_2:
-# 338 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 345 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Poison_Text_0, MSGBOX_YESNO
-# 339 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 346 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_ClassBattle_Poison_7
 	goto Emerald_Facility_ClassBattle_Poison_1
 
 Emerald_Facility_ClassBattle_Poison_5:
-# 348 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 356 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Poison_Text_2
-# 349 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 357 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 Emerald_Facility_ClassBattle_Poison_7:
-# 340 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 347 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 
 Emerald_Facility_ClassBattle_Ground::
-# 361 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 369 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_GROUND, Emerald_Facility_ClassBattle_Ground_2
 Emerald_Facility_ClassBattle_Ground_1:
-# 368 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Ground_Text_1
-# 369 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	closemessage
-# 370 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	trainerbattle_no_intro TRAINER_RED, Emerald_Facility_ClassBattle_Normal_Text_2
-# 371 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	goto_if_set FLAG_FACILITY_CLASS_CLEARED_GROUND, Emerald_Facility_ClassBattle_Ground_5
 # 376 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	setflag FLAG_FACILITY_CLASS_CLEARED_GROUND
+	msgbox Emerald_Facility_ClassBattle_Ground_Text_1
 # 377 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
+	closemessage
 # 378 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Ground_Text_3
+	trainerbattle_no_intro TRAINER_RED, Emerald_Facility_ClassBattle_Normal_Text_2
 # 379 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	giveitem ITEM_CLASS_TOKEN
+	call EventScript_FacilityRentalReturnCheck
 # 380 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	goto_if_set FLAG_FACILITY_CLASS_CLEARED_GROUND, Emerald_Facility_ClassBattle_Ground_5
+# 385 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	setflag FLAG_FACILITY_CLASS_CLEARED_GROUND
+# 386 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
+# 387 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Ground_Text_3
+# 388 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	giveitem ITEM_CLASS_TOKEN
+# 389 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
-# 381 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 390 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	return
 
 Emerald_Facility_ClassBattle_Ground_2:
-# 362 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 370 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Ground_Text_0, MSGBOX_YESNO
-# 363 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 371 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_ClassBattle_Ground_7
 	goto Emerald_Facility_ClassBattle_Ground_1
 
 Emerald_Facility_ClassBattle_Ground_5:
-# 372 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 381 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Ground_Text_2
-# 373 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 382 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 Emerald_Facility_ClassBattle_Ground_7:
-# 364 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 372 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 
 Emerald_Facility_ClassBattle_Flying::
-# 385 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 394 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_FLYING, Emerald_Facility_ClassBattle_Flying_2
 Emerald_Facility_ClassBattle_Flying_1:
-# 392 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Flying_Text_1
-# 393 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	closemessage
-# 394 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	trainerbattle_no_intro TRAINER_LEAF, Emerald_Facility_ClassBattle_Normal_Text_2
-# 395 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	goto_if_set FLAG_FACILITY_CLASS_CLEARED_FLYING, Emerald_Facility_ClassBattle_Flying_5
-# 400 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	setflag FLAG_FACILITY_CLASS_CLEARED_FLYING
 # 401 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
+	msgbox Emerald_Facility_ClassBattle_Flying_Text_1
 # 402 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Flying_Text_3
+	closemessage
 # 403 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	giveitem ITEM_CLASS_TOKEN
+	trainerbattle_no_intro TRAINER_LEAF, Emerald_Facility_ClassBattle_Normal_Text_2
 # 404 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
+	call EventScript_FacilityRentalReturnCheck
 # 405 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	goto_if_set FLAG_FACILITY_CLASS_CLEARED_FLYING, Emerald_Facility_ClassBattle_Flying_5
+# 410 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	setflag FLAG_FACILITY_CLASS_CLEARED_FLYING
+# 411 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
+# 412 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Flying_Text_3
+# 413 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	giveitem ITEM_CLASS_TOKEN
+# 414 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
+# 415 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	return
 
 Emerald_Facility_ClassBattle_Flying_2:
-# 386 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 395 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Flying_Text_0, MSGBOX_YESNO
-# 387 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 396 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_ClassBattle_Flying_7
 	goto Emerald_Facility_ClassBattle_Flying_1
 
 Emerald_Facility_ClassBattle_Flying_5:
-# 396 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 406 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Flying_Text_2
-# 397 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 407 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 Emerald_Facility_ClassBattle_Flying_7:
-# 388 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 397 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 
 Emerald_Facility_ClassBattle_Psychic::
-# 409 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 419 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_PSYCHIC, Emerald_Facility_ClassBattle_Psychic_2
 Emerald_Facility_ClassBattle_Psychic_1:
-# 416 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Psychic_Text_1
-# 417 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	closemessage
-# 418 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	trainerbattle_no_intro TRAINER_BRENDAN_PLACEHOLDER, Emerald_Facility_ClassBattle_Normal_Text_2
-# 419 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	goto_if_set FLAG_FACILITY_CLASS_CLEARED_PSYCHIC, Emerald_Facility_ClassBattle_Psychic_5
-# 424 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	setflag FLAG_FACILITY_CLASS_CLEARED_PSYCHIC
-# 425 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
 # 426 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Psychic_Text_3
+	msgbox Emerald_Facility_ClassBattle_Psychic_Text_1
 # 427 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	giveitem ITEM_CLASS_TOKEN
+	closemessage
 # 428 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
+	trainerbattle_no_intro TRAINER_BRENDAN_PLACEHOLDER, Emerald_Facility_ClassBattle_Normal_Text_2
 # 429 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	call EventScript_FacilityRentalReturnCheck
+# 430 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	goto_if_set FLAG_FACILITY_CLASS_CLEARED_PSYCHIC, Emerald_Facility_ClassBattle_Psychic_5
+# 435 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	setflag FLAG_FACILITY_CLASS_CLEARED_PSYCHIC
+# 436 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
+# 437 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Psychic_Text_3
+# 438 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	giveitem ITEM_CLASS_TOKEN
+# 439 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
+# 440 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	return
 
 Emerald_Facility_ClassBattle_Psychic_2:
-# 410 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 420 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Psychic_Text_0, MSGBOX_YESNO
-# 411 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 421 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_ClassBattle_Psychic_7
 	goto Emerald_Facility_ClassBattle_Psychic_1
 
 Emerald_Facility_ClassBattle_Psychic_5:
-# 420 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 431 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Psychic_Text_2
-# 421 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 432 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 Emerald_Facility_ClassBattle_Psychic_7:
-# 412 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 422 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 
 Emerald_Facility_ClassBattle_Bug::
-# 433 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 444 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_BUG, Emerald_Facility_ClassBattle_Bug_2
 Emerald_Facility_ClassBattle_Bug_1:
-# 440 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Bug_Text_1
-# 441 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	closemessage
-# 442 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	trainerbattle_no_intro TRAINER_MAY_PLACEHOLDER, Emerald_Facility_ClassBattle_Normal_Text_2
-# 443 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	goto_if_set FLAG_FACILITY_CLASS_CLEARED_BUG, Emerald_Facility_ClassBattle_Bug_5
-# 448 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	setflag FLAG_FACILITY_CLASS_CLEARED_BUG
-# 449 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
-# 450 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Bug_Text_3
 # 451 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	giveitem ITEM_CLASS_TOKEN
+	msgbox Emerald_Facility_ClassBattle_Bug_Text_1
 # 452 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
+	closemessage
 # 453 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	trainerbattle_no_intro TRAINER_MAY_PLACEHOLDER, Emerald_Facility_ClassBattle_Normal_Text_2
+# 454 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	call EventScript_FacilityRentalReturnCheck
+# 455 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	goto_if_set FLAG_FACILITY_CLASS_CLEARED_BUG, Emerald_Facility_ClassBattle_Bug_5
+# 460 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	setflag FLAG_FACILITY_CLASS_CLEARED_BUG
+# 461 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
+# 462 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Bug_Text_3
+# 463 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	giveitem ITEM_CLASS_TOKEN
+# 464 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
+# 465 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	return
 
 Emerald_Facility_ClassBattle_Bug_2:
-# 434 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 445 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Bug_Text_0, MSGBOX_YESNO
-# 435 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 446 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_ClassBattle_Bug_7
 	goto Emerald_Facility_ClassBattle_Bug_1
 
 Emerald_Facility_ClassBattle_Bug_5:
-# 444 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 456 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Bug_Text_2
-# 445 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 457 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 Emerald_Facility_ClassBattle_Bug_7:
-# 436 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 447 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 
 Emerald_Facility_ClassBattle_Rock::
-# 457 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 469 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_ROCK, Emerald_Facility_ClassBattle_Rock_2
 Emerald_Facility_ClassBattle_Rock_1:
-# 464 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Rock_Text_1
-# 465 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	closemessage
-# 466 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	trainerbattle_no_intro TRAINER_FACILITY_CLASS_ROCK, Emerald_Facility_ClassBattle_Normal_Text_2
-# 467 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	goto_if_set FLAG_FACILITY_CLASS_CLEARED_ROCK, Emerald_Facility_ClassBattle_Rock_5
-# 472 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	setflag FLAG_FACILITY_CLASS_CLEARED_ROCK
-# 473 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
-# 474 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Rock_Text_3
-# 475 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	giveitem ITEM_CLASS_TOKEN
 # 476 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
+	msgbox Emerald_Facility_ClassBattle_Rock_Text_1
 # 477 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	closemessage
+# 478 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	trainerbattle_no_intro TRAINER_FACILITY_CLASS_ROCK, Emerald_Facility_ClassBattle_Normal_Text_2
+# 479 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	call EventScript_FacilityRentalReturnCheck
+# 480 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	goto_if_set FLAG_FACILITY_CLASS_CLEARED_ROCK, Emerald_Facility_ClassBattle_Rock_5
+# 485 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	setflag FLAG_FACILITY_CLASS_CLEARED_ROCK
+# 486 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
+# 487 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Rock_Text_3
+# 488 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	giveitem ITEM_CLASS_TOKEN
+# 489 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
+# 490 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	return
 
 Emerald_Facility_ClassBattle_Rock_2:
-# 458 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 470 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Rock_Text_0, MSGBOX_YESNO
-# 459 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 471 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_ClassBattle_Rock_7
 	goto Emerald_Facility_ClassBattle_Rock_1
 
 Emerald_Facility_ClassBattle_Rock_5:
-# 468 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 481 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Rock_Text_2
-# 469 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 482 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 Emerald_Facility_ClassBattle_Rock_7:
-# 460 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 472 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 
 Emerald_Facility_ClassBattle_Ghost::
-# 481 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 494 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_GHOST, Emerald_Facility_ClassBattle_Ghost_2
 Emerald_Facility_ClassBattle_Ghost_1:
-# 488 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Ghost_Text_1
-# 489 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	closemessage
-# 490 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	trainerbattle_no_intro TRAINER_FACILITY_CLASS_GHOST, Emerald_Facility_ClassBattle_Normal_Text_2
-# 491 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	goto_if_set FLAG_FACILITY_CLASS_CLEARED_GHOST, Emerald_Facility_ClassBattle_Ghost_5
-# 496 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	setflag FLAG_FACILITY_CLASS_CLEARED_GHOST
-# 497 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
-# 498 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Ghost_Text_3
-# 499 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	giveitem ITEM_CLASS_TOKEN
-# 500 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
 # 501 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Ghost_Text_1
+# 502 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	closemessage
+# 503 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	trainerbattle_no_intro TRAINER_FACILITY_CLASS_GHOST, Emerald_Facility_ClassBattle_Normal_Text_2
+# 504 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	call EventScript_FacilityRentalReturnCheck
+# 505 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	goto_if_set FLAG_FACILITY_CLASS_CLEARED_GHOST, Emerald_Facility_ClassBattle_Ghost_5
+# 510 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	setflag FLAG_FACILITY_CLASS_CLEARED_GHOST
+# 511 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
+# 512 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Ghost_Text_3
+# 513 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	giveitem ITEM_CLASS_TOKEN
+# 514 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
+# 515 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	return
 
 Emerald_Facility_ClassBattle_Ghost_2:
-# 482 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 495 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Ghost_Text_0, MSGBOX_YESNO
-# 483 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 496 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_ClassBattle_Ghost_7
 	goto Emerald_Facility_ClassBattle_Ghost_1
 
 Emerald_Facility_ClassBattle_Ghost_5:
-# 492 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 506 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Ghost_Text_2
-# 493 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 507 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 Emerald_Facility_ClassBattle_Ghost_7:
-# 484 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 497 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 
 Emerald_Facility_ClassBattle_Dragon::
-# 505 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 519 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_DRAGON, Emerald_Facility_ClassBattle_Dragon_2
 Emerald_Facility_ClassBattle_Dragon_1:
-# 512 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 526 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Dragon_Text_1
-# 513 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 527 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	closemessage
-# 514 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 528 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	trainerbattle_no_intro TRAINER_FACILITY_CLASS_DRAGON, Emerald_Facility_ClassBattle_Normal_Text_2
-# 515 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 529 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	call EventScript_FacilityRentalReturnCheck
+# 530 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_DRAGON, Emerald_Facility_ClassBattle_Dragon_5
-# 520 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 535 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setflag FLAG_FACILITY_CLASS_CLEARED_DRAGON
-# 521 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 536 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
-# 522 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 537 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Dragon_Text_3
-# 523 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 538 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	giveitem ITEM_CLASS_TOKEN
-# 524 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 539 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
-# 525 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 540 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	return
 
 Emerald_Facility_ClassBattle_Dragon_2:
-# 506 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 520 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Dragon_Text_0, MSGBOX_YESNO
-# 507 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 521 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_ClassBattle_Dragon_7
 	goto Emerald_Facility_ClassBattle_Dragon_1
 
 Emerald_Facility_ClassBattle_Dragon_5:
-# 516 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 531 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Dragon_Text_2
-# 517 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 532 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 Emerald_Facility_ClassBattle_Dragon_7:
-# 508 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 522 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 
 Emerald_Facility_ClassBattle_Dark::
-# 529 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 544 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_DARK, Emerald_Facility_ClassBattle_Dark_2
 Emerald_Facility_ClassBattle_Dark_1:
-# 536 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 551 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Dark_Text_1
-# 537 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 552 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	closemessage
-# 538 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 553 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	trainerbattle_no_intro TRAINER_FACILITY_CLASS_DARK, Emerald_Facility_ClassBattle_Normal_Text_2
-# 539 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 554 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	call EventScript_FacilityRentalReturnCheck
+# 555 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_DARK, Emerald_Facility_ClassBattle_Dark_5
-# 544 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 560 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setflag FLAG_FACILITY_CLASS_CLEARED_DARK
-# 545 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 561 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
-# 546 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 562 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Dark_Text_3
-# 547 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 563 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	giveitem ITEM_CLASS_TOKEN
-# 548 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 564 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
-# 549 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 565 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	return
 
 Emerald_Facility_ClassBattle_Dark_2:
-# 530 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 545 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Dark_Text_0, MSGBOX_YESNO
-# 531 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 546 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_ClassBattle_Dark_7
 	goto Emerald_Facility_ClassBattle_Dark_1
 
 Emerald_Facility_ClassBattle_Dark_5:
-# 540 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 556 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Dark_Text_2
-# 541 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 557 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 Emerald_Facility_ClassBattle_Dark_7:
-# 532 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 547 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 
 Emerald_Facility_ClassBattle_Steel::
-# 553 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 569 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_STEEL, Emerald_Facility_ClassBattle_Steel_2
 Emerald_Facility_ClassBattle_Steel_1:
-# 560 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 576 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Steel_Text_1
-# 561 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 577 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	closemessage
-# 562 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 578 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	trainerbattle_no_intro TRAINER_FACILITY_CLASS_STEEL, Emerald_Facility_ClassBattle_Normal_Text_2
-# 563 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 579 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	call EventScript_FacilityRentalReturnCheck
+# 580 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_STEEL, Emerald_Facility_ClassBattle_Steel_5
-# 568 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 585 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setflag FLAG_FACILITY_CLASS_CLEARED_STEEL
-# 569 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 586 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
-# 570 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 587 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Steel_Text_3
-# 571 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 588 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	giveitem ITEM_CLASS_TOKEN
-# 572 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 589 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
-# 573 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 590 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	return
 
 Emerald_Facility_ClassBattle_Steel_2:
-# 554 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 570 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Steel_Text_0, MSGBOX_YESNO
-# 555 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 571 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_ClassBattle_Steel_7
 	goto Emerald_Facility_ClassBattle_Steel_1
 
 Emerald_Facility_ClassBattle_Steel_5:
-# 564 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 581 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Steel_Text_2
-# 565 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 582 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 Emerald_Facility_ClassBattle_Steel_7:
-# 556 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 572 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 
 Emerald_Facility_ClassBattle_Fairy::
-# 577 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 594 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_FAIRY, Emerald_Facility_ClassBattle_Fairy_2
 Emerald_Facility_ClassBattle_Fairy_1:
-# 584 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 601 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Fairy_Text_1
-# 585 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 602 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	closemessage
-# 586 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 603 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	trainerbattle_no_intro TRAINER_FACILITY_CLASS_FAIRY, Emerald_Facility_ClassBattle_Normal_Text_2
-# 587 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 604 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	call EventScript_FacilityRentalReturnCheck
+# 605 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto_if_set FLAG_FACILITY_CLASS_CLEARED_FAIRY, Emerald_Facility_ClassBattle_Fairy_5
-# 592 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 610 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setflag FLAG_FACILITY_CLASS_CLEARED_FAIRY
-# 593 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 611 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	addvar VAR_FACILITY_CLASS_TOKENS_EARNED, 1
-# 594 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 612 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Fairy_Text_3
-# 595 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 613 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	giveitem ITEM_CLASS_TOKEN
-# 596 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 614 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Normal_Text_5
-# 597 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 615 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	return
 
 Emerald_Facility_ClassBattle_Fairy_2:
-# 578 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 595 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Fairy_Text_0, MSGBOX_YESNO
-# 579 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 596 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_ClassBattle_Fairy_7
 	goto Emerald_Facility_ClassBattle_Fairy_1
 
 Emerald_Facility_ClassBattle_Fairy_5:
-# 588 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 606 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_ClassBattle_Fairy_Text_2
-# 589 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 607 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 Emerald_Facility_ClassBattle_Fairy_7:
-# 580 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 597 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	release
 	end
 
 
 Emerald_Facility_Token_Terminal::
-# 604 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 622 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	lockall
-# 605 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 623 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	checkitem ITEM_CLASS_TOKEN
-# 606 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 624 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq Emerald_Facility_Token_Terminal_2
-# 611 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	msgbox Emerald_Facility_Token_Terminal_Text_1
-# 612 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_28, 0
-# 613 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_36, 1
-# 614 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_34, 2
-# 615 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_14, 3
-# 616 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_40, 4
-# 617 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_18, 5
-# 618 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_8, 6
-# 619 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_24, 7
-# 620 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_32, 8
-# 621 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_12, 9
-# 622 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_22, 10
-# 623 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_16, 11
-# 624 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_6, 12
-# 625 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_20, 13
-# 626 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_26, 14
-# 627 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_30, 15
-# 628 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_38, 16
 # 629 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_10, 17
+	msgbox Emerald_Facility_Token_Terminal_Text_1
 # 630 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_41, 18
+	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_28, 0
 # 631 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	dynmultistack 0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
+	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_36, 1
 # 632 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	switch VAR_RESULT
+	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_34, 2
 # 633 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	case 0, Emerald_Facility_Token_Terminal_6
+	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_14, 3
 # 634 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	case 1, Emerald_Facility_Token_Terminal_7
+	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_40, 4
 # 635 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	case 2, Emerald_Facility_Token_Terminal_8
+	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_18, 5
 # 636 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	case 3, Emerald_Facility_Token_Terminal_9
+	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_8, 6
 # 637 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	case 4, Emerald_Facility_Token_Terminal_10
+	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_24, 7
 # 638 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	case 5, Emerald_Facility_Token_Terminal_11
+	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_32, 8
 # 639 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	case 6, Emerald_Facility_Token_Terminal_12
+	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_12, 9
 # 640 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	case 7, Emerald_Facility_Token_Terminal_13
+	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_22, 10
 # 641 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	case 8, Emerald_Facility_Token_Terminal_14
+	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_16, 11
 # 642 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	case 9, Emerald_Facility_Token_Terminal_15
+	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_6, 12
 # 643 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	case 10, Emerald_Facility_Token_Terminal_16
+	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_20, 13
 # 644 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	case 11, Emerald_Facility_Token_Terminal_17
+	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_26, 14
 # 645 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	case 12, Emerald_Facility_Token_Terminal_18
+	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_30, 15
 # 646 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	case 13, Emerald_Facility_Token_Terminal_19
+	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_38, 16
 # 647 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	case 14, Emerald_Facility_Token_Terminal_20
+	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_10, 17
 # 648 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	case 15, Emerald_Facility_Token_Terminal_21
+	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_41, 18
 # 649 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
-	case 16, Emerald_Facility_Token_Terminal_22
+	dynmultistack 0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 # 650 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	switch VAR_RESULT
+# 651 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	case 0, Emerald_Facility_Token_Terminal_6
+# 652 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	case 1, Emerald_Facility_Token_Terminal_7
+# 653 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	case 2, Emerald_Facility_Token_Terminal_8
+# 654 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	case 3, Emerald_Facility_Token_Terminal_9
+# 655 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	case 4, Emerald_Facility_Token_Terminal_10
+# 656 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	case 5, Emerald_Facility_Token_Terminal_11
+# 657 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	case 6, Emerald_Facility_Token_Terminal_12
+# 658 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	case 7, Emerald_Facility_Token_Terminal_13
+# 659 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	case 8, Emerald_Facility_Token_Terminal_14
+# 660 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	case 9, Emerald_Facility_Token_Terminal_15
+# 661 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	case 10, Emerald_Facility_Token_Terminal_16
+# 662 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	case 11, Emerald_Facility_Token_Terminal_17
+# 663 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	case 12, Emerald_Facility_Token_Terminal_18
+# 664 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	case 13, Emerald_Facility_Token_Terminal_19
+# 665 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	case 14, Emerald_Facility_Token_Terminal_20
+# 666 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	case 15, Emerald_Facility_Token_Terminal_21
+# 667 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+	case 16, Emerald_Facility_Token_Terminal_22
+# 668 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 17, Emerald_Facility_Token_Terminal_23
 Emerald_Facility_Token_Terminal_4:
-# 652 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 670 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	return
 
 Emerald_Facility_Token_Terminal_2:
-# 607 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 625 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Token_Terminal_Text_0
-# 608 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 626 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Token_Terminal_6:
-# 633 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 651 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Bug
 	goto Emerald_Facility_Token_Terminal_4
 
 Emerald_Facility_Token_Terminal_7:
-# 634 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 652 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Dark
 	goto Emerald_Facility_Token_Terminal_4
 
 Emerald_Facility_Token_Terminal_8:
-# 635 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 653 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Dragon
 	goto Emerald_Facility_Token_Terminal_4
 
 Emerald_Facility_Token_Terminal_9:
-# 636 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 654 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Electric
 	goto Emerald_Facility_Token_Terminal_4
 
 Emerald_Facility_Token_Terminal_10:
-# 637 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 655 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Fairy
 	goto Emerald_Facility_Token_Terminal_4
 
 Emerald_Facility_Token_Terminal_11:
-# 638 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 656 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Fighting
 	goto Emerald_Facility_Token_Terminal_4
 
 Emerald_Facility_Token_Terminal_12:
-# 639 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 657 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Fire
 	goto Emerald_Facility_Token_Terminal_4
 
 Emerald_Facility_Token_Terminal_13:
-# 640 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 658 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Flying
 	goto Emerald_Facility_Token_Terminal_4
 
 Emerald_Facility_Token_Terminal_14:
-# 641 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 659 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Ghost
 	goto Emerald_Facility_Token_Terminal_4
 
 Emerald_Facility_Token_Terminal_15:
-# 642 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 660 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Grass
 	goto Emerald_Facility_Token_Terminal_4
 
 Emerald_Facility_Token_Terminal_16:
-# 643 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 661 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Ground
 	goto Emerald_Facility_Token_Terminal_4
 
 Emerald_Facility_Token_Terminal_17:
-# 644 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 662 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Ice
 	goto Emerald_Facility_Token_Terminal_4
 
 Emerald_Facility_Token_Terminal_18:
-# 645 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 663 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Normal
 	goto Emerald_Facility_Token_Terminal_4
 
 Emerald_Facility_Token_Terminal_19:
-# 646 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 664 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Poison
 	goto Emerald_Facility_Token_Terminal_4
 
 Emerald_Facility_Token_Terminal_20:
-# 647 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 665 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Psychic
 	goto Emerald_Facility_Token_Terminal_4
 
 Emerald_Facility_Token_Terminal_21:
-# 648 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 666 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Rock
 	goto Emerald_Facility_Token_Terminal_4
 
 Emerald_Facility_Token_Terminal_22:
-# 649 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 667 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Steel
 	goto Emerald_Facility_Token_Terminal_4
 
 Emerald_Facility_Token_Terminal_23:
-# 650 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 668 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Water
 	goto Emerald_Facility_Token_Terminal_4
 
 
 Emerald_Facility_Terminal_Bug::
-# 656 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 674 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Terminal_Bug_Text_0
-# 657 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 675 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Bug_Text_1, 0
-# 658 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 676 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Bug_Text_2, 1
-# 659 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 677 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_41, 2
-# 660 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 678 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultistack 0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE
-# 661 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 679 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	switch VAR_RESULT
-# 662 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 680 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 0, Emerald_Facility_Terminal_Bug_3
-# 663 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 681 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 1, Emerald_Facility_Terminal_Bug_4
-# 665 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 683 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Terminal_Bug_1:
-# 668 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 686 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Confirm
 	return
 
 Emerald_Facility_Terminal_Bug_3:
-# 662 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 680 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_LARVESTA
 	goto Emerald_Facility_Terminal_Bug_1
 
 Emerald_Facility_Terminal_Bug_4:
-# 663 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 681 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_CUTIEFLY
 	goto Emerald_Facility_Terminal_Bug_1
 
 
 Emerald_Facility_Terminal_Dark::
-# 672 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 690 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Terminal_Dark_Text_0
-# 673 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 691 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Dark_Text_1, 0
-# 674 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 692 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Dark_Text_2, 1
-# 675 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 693 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_41, 2
-# 676 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 694 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultistack 0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE
-# 677 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 695 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	switch VAR_RESULT
-# 678 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 696 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 0, Emerald_Facility_Terminal_Dark_3
-# 679 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 697 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 1, Emerald_Facility_Terminal_Dark_4
-# 681 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 699 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Terminal_Dark_1:
-# 684 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 702 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Confirm
 	return
 
 Emerald_Facility_Terminal_Dark_3:
-# 678 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 696 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_HOUNDOUR
 	goto Emerald_Facility_Terminal_Dark_1
 
 Emerald_Facility_Terminal_Dark_4:
-# 679 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 697 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_VULLABY
 	goto Emerald_Facility_Terminal_Dark_1
 
 
 Emerald_Facility_Terminal_Dragon::
-# 688 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 706 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Terminal_Dragon_Text_0
-# 689 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 707 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Dragon_Text_1, 0
-# 690 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 708 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Dragon_Text_2, 1
-# 691 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 709 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_41, 2
-# 692 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 710 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultistack 0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE
-# 693 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 711 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	switch VAR_RESULT
-# 694 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 712 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 0, Emerald_Facility_Terminal_Dragon_3
-# 695 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 713 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 1, Emerald_Facility_Terminal_Dragon_4
-# 697 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 715 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Terminal_Dragon_1:
-# 700 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 718 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Confirm
 	return
 
 Emerald_Facility_Terminal_Dragon_3:
-# 694 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 712 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_APPLIN
 	goto Emerald_Facility_Terminal_Dragon_1
 
 Emerald_Facility_Terminal_Dragon_4:
-# 695 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 713 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_DREEPY
 	goto Emerald_Facility_Terminal_Dragon_1
 
 
 Emerald_Facility_Terminal_Electric::
-# 704 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 722 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Terminal_Electric_Text_0
-# 705 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 723 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Electric_Text_1, 0
-# 706 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 724 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Electric_Text_2, 1
-# 707 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 725 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_41, 2
-# 708 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 726 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultistack 0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE
-# 709 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 727 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	switch VAR_RESULT
-# 710 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 728 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 0, Emerald_Facility_Terminal_Electric_3
-# 711 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 729 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 1, Emerald_Facility_Terminal_Electric_4
-# 713 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 731 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Terminal_Electric_1:
-# 716 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 734 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Confirm
 	return
 
 Emerald_Facility_Terminal_Electric_3:
-# 710 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 728 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_PAWMI
 	goto Emerald_Facility_Terminal_Electric_1
 
 Emerald_Facility_Terminal_Electric_4:
-# 711 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 729 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_WATTREL
 	goto Emerald_Facility_Terminal_Electric_1
 
 
 Emerald_Facility_Terminal_Fairy::
-# 720 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 738 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Terminal_Fairy_Text_0
-# 721 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 739 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Fairy_Text_1, 0
-# 722 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 740 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Fairy_Text_2, 1
-# 723 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 741 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_41, 2
-# 724 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 742 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultistack 0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE
-# 725 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 743 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	switch VAR_RESULT
-# 726 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 744 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 0, Emerald_Facility_Terminal_Fairy_3
-# 727 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 745 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 1, Emerald_Facility_Terminal_Fairy_4
-# 729 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 747 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Terminal_Fairy_1:
-# 732 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 750 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Confirm
 	return
 
 Emerald_Facility_Terminal_Fairy_3:
-# 726 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 744 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_IGGLYBUFF
 	goto Emerald_Facility_Terminal_Fairy_1
 
 Emerald_Facility_Terminal_Fairy_4:
-# 727 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 745 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_TOGEPI
 	goto Emerald_Facility_Terminal_Fairy_1
 
 
 Emerald_Facility_Terminal_Fighting::
-# 736 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 754 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Terminal_Fighting_Text_0
-# 737 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 755 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Fighting_Text_1, 0
-# 738 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 756 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Fighting_Text_2, 1
-# 739 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 757 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_41, 2
-# 740 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 758 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultistack 0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE
-# 741 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 759 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	switch VAR_RESULT
-# 742 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 760 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 0, Emerald_Facility_Terminal_Fighting_3
-# 743 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 761 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 1, Emerald_Facility_Terminal_Fighting_4
-# 745 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 763 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Terminal_Fighting_1:
-# 748 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 766 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Confirm
 	return
 
 Emerald_Facility_Terminal_Fighting_3:
-# 742 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 760 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_RIOLU
 	goto Emerald_Facility_Terminal_Fighting_1
 
 Emerald_Facility_Terminal_Fighting_4:
-# 743 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 761 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_FARFETCHD_GALAR
 	goto Emerald_Facility_Terminal_Fighting_1
 
 
 Emerald_Facility_Terminal_Fire::
-# 752 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 770 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Terminal_Fire_Text_0
-# 753 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 771 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Fire_Text_1, 0
-# 754 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 772 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Fire_Text_2, 1
-# 755 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 773 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_41, 2
-# 756 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 774 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultistack 0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE
-# 757 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 775 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	switch VAR_RESULT
-# 758 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 776 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 0, Emerald_Facility_Terminal_Fire_3
-# 759 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 777 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 1, Emerald_Facility_Terminal_Fire_4
-# 761 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 779 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Terminal_Fire_1:
-# 764 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 782 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Confirm
 	return
 
 Emerald_Facility_Terminal_Fire_3:
-# 758 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 776 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_GROWLITHE
 	goto Emerald_Facility_Terminal_Fire_1
 
 Emerald_Facility_Terminal_Fire_4:
-# 759 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 777 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_VULPIX
 	goto Emerald_Facility_Terminal_Fire_1
 
 
 Emerald_Facility_Terminal_Flying::
-# 768 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 786 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Terminal_Flying_Text_0
-# 769 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 787 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Flying_Text_1, 0
-# 770 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 788 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Flying_Text_2, 1
-# 771 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 789 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_41, 2
-# 772 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 790 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultistack 0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE
-# 773 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 791 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	switch VAR_RESULT
-# 774 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 792 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 0, Emerald_Facility_Terminal_Flying_3
-# 775 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 793 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 1, Emerald_Facility_Terminal_Flying_4
-# 777 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 795 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Terminal_Flying_1:
-# 780 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 798 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Confirm
 	return
 
 Emerald_Facility_Terminal_Flying_3:
-# 774 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 792 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_NOIBAT
 	goto Emerald_Facility_Terminal_Flying_1
 
 Emerald_Facility_Terminal_Flying_4:
-# 775 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 793 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_ROOKIDEE
 	goto Emerald_Facility_Terminal_Flying_1
 
 
 Emerald_Facility_Terminal_Ghost::
-# 784 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 802 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Terminal_Ghost_Text_0
-# 785 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 803 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Ghost_Text_1, 0
-# 786 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 804 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Ghost_Text_2, 1
-# 787 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 805 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_41, 2
-# 788 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 806 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultistack 0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE
-# 789 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 807 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	switch VAR_RESULT
-# 790 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 808 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 0, Emerald_Facility_Terminal_Ghost_3
-# 791 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 809 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 1, Emerald_Facility_Terminal_Ghost_4
-# 793 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 811 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Terminal_Ghost_1:
-# 796 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 814 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Confirm
 	return
 
 Emerald_Facility_Terminal_Ghost_3:
-# 790 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 808 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_SINISTEA
 	goto Emerald_Facility_Terminal_Ghost_1
 
 Emerald_Facility_Terminal_Ghost_4:
-# 791 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 809 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_ZORUA_HISUI
 	goto Emerald_Facility_Terminal_Ghost_1
 
 
 Emerald_Facility_Terminal_Grass::
-# 800 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 818 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Terminal_Grass_Text_0
-# 801 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 819 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Grass_Text_1, 0
-# 802 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 820 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Grass_Text_2, 1
-# 803 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 821 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_41, 2
-# 804 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 822 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultistack 0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE
-# 805 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 823 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	switch VAR_RESULT
-# 806 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 824 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 0, Emerald_Facility_Terminal_Grass_3
-# 807 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 825 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 1, Emerald_Facility_Terminal_Grass_4
-# 809 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 827 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Terminal_Grass_1:
-# 812 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 830 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Confirm
 	return
 
 Emerald_Facility_Terminal_Grass_3:
-# 806 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 824 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_COTTONEE
 	goto Emerald_Facility_Terminal_Grass_1
 
 Emerald_Facility_Terminal_Grass_4:
-# 807 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 825 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_FOONGUS
 	goto Emerald_Facility_Terminal_Grass_1
 
 
 Emerald_Facility_Terminal_Ground::
-# 816 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 834 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Terminal_Ground_Text_0
-# 817 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 835 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Ground_Text_1, 0
-# 818 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 836 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Ground_Text_2, 1
-# 819 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 837 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_41, 2
-# 820 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 838 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultistack 0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE
-# 821 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 839 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	switch VAR_RESULT
-# 822 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 840 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 0, Emerald_Facility_Terminal_Ground_3
-# 823 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 841 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 1, Emerald_Facility_Terminal_Ground_4
-# 825 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 843 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Terminal_Ground_1:
-# 828 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 846 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Confirm
 	return
 
 Emerald_Facility_Terminal_Ground_3:
-# 822 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 840 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_DIGLETT
 	goto Emerald_Facility_Terminal_Ground_1
 
 Emerald_Facility_Terminal_Ground_4:
-# 823 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 841 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_DRILBUR
 	goto Emerald_Facility_Terminal_Ground_1
 
 
 Emerald_Facility_Terminal_Ice::
-# 832 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 850 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Terminal_Ice_Text_0
-# 833 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 851 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Ice_Text_1, 0
-# 834 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 852 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Ice_Text_2, 1
-# 835 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 853 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_41, 2
-# 836 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 854 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultistack 0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE
-# 837 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 855 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	switch VAR_RESULT
-# 838 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 856 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 0, Emerald_Facility_Terminal_Ice_3
-# 839 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 857 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 1, Emerald_Facility_Terminal_Ice_4
-# 841 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 859 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Terminal_Ice_1:
-# 844 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 862 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Confirm
 	return
 
 Emerald_Facility_Terminal_Ice_3:
-# 838 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 856 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_SANDSHREW_ALOLA
 	goto Emerald_Facility_Terminal_Ice_1
 
 Emerald_Facility_Terminal_Ice_4:
-# 839 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 857 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_SWINUB
 	goto Emerald_Facility_Terminal_Ice_1
 
 
 Emerald_Facility_Terminal_Normal::
-# 848 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 866 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Terminal_Normal_Text_0
-# 849 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 867 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Normal_Text_1, 0
-# 850 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 868 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Normal_Text_2, 1
-# 851 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 869 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_41, 2
-# 852 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 870 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultistack 0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE
-# 853 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 871 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	switch VAR_RESULT
-# 854 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 872 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 0, Emerald_Facility_Terminal_Normal_3
-# 855 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 873 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 1, Emerald_Facility_Terminal_Normal_4
-# 857 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 875 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Terminal_Normal_1:
-# 860 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 878 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Confirm
 	return
 
 Emerald_Facility_Terminal_Normal_3:
-# 854 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 872 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_TANDEMAUS
 	goto Emerald_Facility_Terminal_Normal_1
 
 Emerald_Facility_Terminal_Normal_4:
-# 855 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 873 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_SWABLU
 	goto Emerald_Facility_Terminal_Normal_1
 
 
 Emerald_Facility_Terminal_Poison::
-# 864 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 882 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Terminal_Poison_Text_0
-# 865 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 883 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Poison_Text_1, 0
-# 866 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 884 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Poison_Text_2, 1
-# 867 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 885 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_41, 2
-# 868 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 886 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultistack 0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE
-# 869 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 887 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	switch VAR_RESULT
-# 870 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 888 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 0, Emerald_Facility_Terminal_Poison_3
-# 871 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 889 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 1, Emerald_Facility_Terminal_Poison_4
-# 873 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 891 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Terminal_Poison_1:
-# 876 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 894 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Confirm
 	return
 
 Emerald_Facility_Terminal_Poison_3:
-# 870 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 888 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_TOXEL
 	goto Emerald_Facility_Terminal_Poison_1
 
 Emerald_Facility_Terminal_Poison_4:
-# 871 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 889 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_WOOPER_PALDEA
 	goto Emerald_Facility_Terminal_Poison_1
 
 
 Emerald_Facility_Terminal_Psychic::
-# 880 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 898 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Terminal_Psychic_Text_0
-# 881 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 899 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Psychic_Text_1, 0
-# 882 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 900 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Psychic_Text_2, 1
-# 883 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 901 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_41, 2
-# 884 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 902 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultistack 0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE
-# 885 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 903 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	switch VAR_RESULT
-# 886 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 904 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 0, Emerald_Facility_Terminal_Psychic_3
-# 887 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 905 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 1, Emerald_Facility_Terminal_Psychic_4
-# 889 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 907 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Terminal_Psychic_1:
-# 892 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 910 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Confirm
 	return
 
 Emerald_Facility_Terminal_Psychic_3:
-# 886 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 904 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_HATENNA
 	goto Emerald_Facility_Terminal_Psychic_1
 
 Emerald_Facility_Terminal_Psychic_4:
-# 887 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 905 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_SOLOSIS
 	goto Emerald_Facility_Terminal_Psychic_1
 
 
 Emerald_Facility_Terminal_Rock::
-# 896 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 914 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Terminal_Rock_Text_0
-# 897 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 915 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Rock_Text_1, 0
-# 898 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 916 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Rock_Text_2, 1
-# 899 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 917 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_41, 2
-# 900 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 918 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultistack 0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE
-# 901 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 919 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	switch VAR_RESULT
-# 902 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 920 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 0, Emerald_Facility_Terminal_Rock_3
-# 903 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 921 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 1, Emerald_Facility_Terminal_Rock_4
-# 905 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 923 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Terminal_Rock_1:
-# 908 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 926 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Confirm
 	return
 
 Emerald_Facility_Terminal_Rock_3:
-# 902 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 920 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_NACLI
 	goto Emerald_Facility_Terminal_Rock_1
 
 Emerald_Facility_Terminal_Rock_4:
-# 903 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 921 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_GLIMMET
 	goto Emerald_Facility_Terminal_Rock_1
 
 
 Emerald_Facility_Terminal_Steel::
-# 912 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 930 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Terminal_Steel_Text_0
-# 913 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 931 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Steel_Text_1, 0
-# 914 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 932 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Steel_Text_2, 1
-# 915 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 933 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_41, 2
-# 916 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 934 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultistack 0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE
-# 917 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 935 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	switch VAR_RESULT
-# 918 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 936 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 0, Emerald_Facility_Terminal_Steel_3
-# 919 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 937 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 1, Emerald_Facility_Terminal_Steel_4
-# 921 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 939 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Terminal_Steel_1:
-# 924 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 942 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Confirm
 	return
 
 Emerald_Facility_Terminal_Steel_3:
-# 918 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 936 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_MEOWTH_GALAR
 	goto Emerald_Facility_Terminal_Steel_1
 
 Emerald_Facility_Terminal_Steel_4:
-# 919 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 937 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_BRONZOR
 	goto Emerald_Facility_Terminal_Steel_1
 
 
 Emerald_Facility_Terminal_Water::
-# 928 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 946 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Terminal_Water_Text_0
-# 929 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 947 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Water_Text_1, 0
-# 930 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 948 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Terminal_Water_Text_2, 1
-# 931 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 949 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultipush Emerald_Facility_Class_Battle_Bot_Text_41, 2
-# 932 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 950 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	dynmultistack 0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE
-# 933 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 951 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	switch VAR_RESULT
-# 934 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 952 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 0, Emerald_Facility_Terminal_Water_3
-# 935 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 953 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	case 1, Emerald_Facility_Terminal_Water_4
-# 937 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 955 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Terminal_Water_1:
-# 940 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 958 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	goto Emerald_Facility_Terminal_Confirm
 	return
 
 Emerald_Facility_Terminal_Water_3:
-# 934 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 952 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_SLOWPOKE
 	goto Emerald_Facility_Terminal_Water_1
 
 Emerald_Facility_Terminal_Water_4:
-# 935 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 953 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	setvar VAR_0x8004, SPECIES_WINGULL
 	goto Emerald_Facility_Terminal_Water_1
 
 
 Emerald_Facility_Terminal_Confirm::
-# 944 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 962 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	bufferspeciesname STR_VAR_1, VAR_0x8004
-# 945 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 963 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Terminal_Confirm_Text_0, MSGBOX_YESNO
-# 946 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 964 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_Terminal_Confirm_2
-# 950 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 968 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	special FacilityGetTokenMonLevel
-# 951 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 969 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	givemon VAR_0x8004, VAR_0x8005
-# 952 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 970 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	copyvar VAR_0x8006, VAR_RESULT
-# 953 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 971 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	compare VAR_0x8006, MON_CANT_GIVE
 	goto_if_eq Emerald_Facility_Terminal_Confirm_5
-# 958 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 976 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	removeitem ITEM_CLASS_TOKEN
-# 959 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 977 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	playfanfare MUS_OBTAIN_ITEM
-# 960 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 978 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Terminal_Confirm_Text_2
-# 961 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 979 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	waitfanfare
-# 962 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 980 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	compare VAR_0x8006, MON_GIVEN_TO_PC
 	goto_if_eq Emerald_Facility_Terminal_Confirm_8
 Emerald_Facility_Terminal_Confirm_7:
-# 965 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 983 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	return
 
 Emerald_Facility_Terminal_Confirm_2:
-# 947 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 965 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Terminal_Confirm_5:
-# 954 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 972 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Terminal_Confirm_Text_1
-# 955 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 973 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Terminal_Confirm_8:
-# 963 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 981 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	msgbox Emerald_Facility_Terminal_Confirm_Text_3
 	goto Emerald_Facility_Terminal_Confirm_7
 
@@ -2373,603 +2409,603 @@ Emerald_Facility_ClassBattle_Normal_Text_2:
 	.string "Lesson complete. Well done!$"
 
 Emerald_Facility_ClassBattle_Normal_Text_3:
-# 180 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 181 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "A fine review of Normal-type tactics.$"
 
 Emerald_Facility_ClassBattle_Normal_Text_4:
-# 186 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 187 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "That's a passing grade in the Normal\n"
 	.string "lesson. Here's a Class Token!$"
 
 Emerald_Facility_ClassBattle_Normal_Text_5:
-# 188 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 189 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Exchange Class Tokens for Pokémon at\n"
 	.string "the terminal by the classroom door.$"
 
 Emerald_Facility_ClassBattle_Fire_Text_0:
-# 194 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 195 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "You've already passed the Fire lesson. A\n"
 	.string "review won't earn a Class Token. Review\l"
 	.string "anyway?$"
 
 Emerald_Facility_ClassBattle_Fire_Text_1:
-# 200 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 201 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Today's lesson: Fire-type Pokémon.\n"
 	.string "Show me what you've learned!$"
 
 Emerald_Facility_ClassBattle_Fire_Text_2:
-# 204 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 206 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "A fine review of Fire-type tactics.$"
 
 Emerald_Facility_ClassBattle_Fire_Text_3:
-# 210 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 212 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "That's a passing grade in the Fire\n"
 	.string "lesson. Here's a Class Token!$"
 
 Emerald_Facility_ClassBattle_Water_Text_0:
-# 218 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 220 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "You've already passed the Water lesson.\n"
 	.string "A review won't earn a Class Token.\l"
 	.string "Review anyway?$"
 
 Emerald_Facility_ClassBattle_Water_Text_1:
-# 224 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 226 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Today's lesson: Water-type Pokémon.\n"
 	.string "Show me what you've learned!$"
 
 Emerald_Facility_ClassBattle_Water_Text_2:
-# 228 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 231 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "A fine review of Water-type tactics.$"
 
 Emerald_Facility_ClassBattle_Water_Text_3:
-# 234 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 237 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "That's a passing grade in the Water\n"
 	.string "lesson. Here's a Class Token!$"
 
 Emerald_Facility_ClassBattle_Grass_Text_0:
-# 242 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 245 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "You've already passed the Grass lesson.\n"
 	.string "A review won't earn a Class Token.\l"
 	.string "Review anyway?$"
 
 Emerald_Facility_ClassBattle_Grass_Text_1:
-# 248 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 251 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Today's lesson: Grass-type Pokémon.\n"
 	.string "Show me what you've learned!$"
 
 Emerald_Facility_ClassBattle_Grass_Text_2:
-# 252 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 256 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "A fine review of Grass-type tactics.$"
 
 Emerald_Facility_ClassBattle_Grass_Text_3:
-# 258 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 262 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "That's a passing grade in the Grass\n"
 	.string "lesson. Here's a Class Token!$"
 
 Emerald_Facility_ClassBattle_Electric_Text_0:
-# 266 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 270 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "You've already passed the Electric\n"
 	.string "lesson. A review won't earn a Class\l"
 	.string "Token. Review anyway?$"
 
 Emerald_Facility_ClassBattle_Electric_Text_1:
-# 272 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 276 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Today's lesson: Electric-type Pokémon.\n"
 	.string "Show me what you've learned!$"
 
 Emerald_Facility_ClassBattle_Electric_Text_2:
-# 276 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 281 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "A fine review of Electric-type tactics.$"
 
 Emerald_Facility_ClassBattle_Electric_Text_3:
-# 282 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 287 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "That's a passing grade in the Electric\n"
 	.string "lesson. Here's a Class Token!$"
 
 Emerald_Facility_ClassBattle_Ice_Text_0:
-# 290 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 295 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "You've already passed the Ice lesson. A\n"
 	.string "review won't earn a Class Token. Review\l"
 	.string "anyway?$"
 
 Emerald_Facility_ClassBattle_Ice_Text_1:
-# 296 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 301 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Today's lesson: Ice-type Pokémon. Show\n"
 	.string "me what you've learned!$"
 
 Emerald_Facility_ClassBattle_Ice_Text_2:
-# 300 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 306 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "A fine review of Ice-type tactics.$"
 
 Emerald_Facility_ClassBattle_Ice_Text_3:
-# 306 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 312 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "That's a passing grade in the Ice\n"
 	.string "lesson. Here's a Class Token!$"
 
 Emerald_Facility_ClassBattle_Fighting_Text_0:
-# 314 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 320 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "You've already passed the Fighting\n"
 	.string "lesson. A review won't earn a Class\l"
 	.string "Token. Review anyway?$"
 
 Emerald_Facility_ClassBattle_Fighting_Text_1:
-# 320 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 326 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Today's lesson: Fighting-type Pokémon.\n"
 	.string "Show me what you've learned!$"
 
 Emerald_Facility_ClassBattle_Fighting_Text_2:
-# 324 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 331 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "A fine review of Fighting-type tactics.$"
 
 Emerald_Facility_ClassBattle_Fighting_Text_3:
-# 330 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 337 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "That's a passing grade in the Fighting\n"
 	.string "lesson. Here's a Class Token!$"
 
 Emerald_Facility_ClassBattle_Poison_Text_0:
-# 338 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 345 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "You've already passed the Poison\n"
 	.string "lesson. A review won't earn a Class\l"
 	.string "Token. Review anyway?$"
 
 Emerald_Facility_ClassBattle_Poison_Text_1:
-# 344 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 351 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Today's lesson: Poison-type Pokémon.\n"
 	.string "Show me what you've learned!$"
 
 Emerald_Facility_ClassBattle_Poison_Text_2:
-# 348 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 356 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "A fine review of Poison-type tactics.$"
 
 Emerald_Facility_ClassBattle_Poison_Text_3:
-# 354 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 362 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "That's a passing grade in the Poison\n"
 	.string "lesson. Here's a Class Token!$"
 
 Emerald_Facility_ClassBattle_Ground_Text_0:
-# 362 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 370 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "You've already passed the Ground\n"
 	.string "lesson. A review won't earn a Class\l"
 	.string "Token. Review anyway?$"
 
 Emerald_Facility_ClassBattle_Ground_Text_1:
-# 368 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 376 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Today's lesson: Ground-type Pokémon.\n"
 	.string "Show me what you've learned!$"
 
 Emerald_Facility_ClassBattle_Ground_Text_2:
-# 372 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 381 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "A fine review of Ground-type tactics.$"
 
 Emerald_Facility_ClassBattle_Ground_Text_3:
-# 378 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 387 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "That's a passing grade in the Ground\n"
 	.string "lesson. Here's a Class Token!$"
 
 Emerald_Facility_ClassBattle_Flying_Text_0:
-# 386 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 395 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "You've already passed the Flying\n"
 	.string "lesson. A review won't earn a Class\l"
 	.string "Token. Review anyway?$"
 
 Emerald_Facility_ClassBattle_Flying_Text_1:
-# 392 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 401 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Today's lesson: Flying-type Pokémon.\n"
 	.string "Show me what you've learned!$"
 
 Emerald_Facility_ClassBattle_Flying_Text_2:
-# 396 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 406 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "A fine review of Flying-type tactics.$"
 
 Emerald_Facility_ClassBattle_Flying_Text_3:
-# 402 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 412 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "That's a passing grade in the Flying\n"
 	.string "lesson. Here's a Class Token!$"
 
 Emerald_Facility_ClassBattle_Psychic_Text_0:
-# 410 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 420 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "You've already passed the Psychic\n"
 	.string "lesson. A review won't earn a Class\l"
 	.string "Token. Review anyway?$"
 
 Emerald_Facility_ClassBattle_Psychic_Text_1:
-# 416 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 426 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Today's lesson: Psychic-type Pokémon.\n"
 	.string "Show me what you've learned!$"
 
 Emerald_Facility_ClassBattle_Psychic_Text_2:
-# 420 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 431 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "A fine review of Psychic-type tactics.$"
 
 Emerald_Facility_ClassBattle_Psychic_Text_3:
-# 426 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 437 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "That's a passing grade in the Psychic\n"
 	.string "lesson. Here's a Class Token!$"
 
 Emerald_Facility_ClassBattle_Bug_Text_0:
-# 434 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 445 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "You've already passed the Bug lesson. A\n"
 	.string "review won't earn a Class Token. Review\l"
 	.string "anyway?$"
 
 Emerald_Facility_ClassBattle_Bug_Text_1:
-# 440 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 451 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Today's lesson: Bug-type Pokémon. Show\n"
 	.string "me what you've learned!$"
 
 Emerald_Facility_ClassBattle_Bug_Text_2:
-# 444 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 456 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "A fine review of Bug-type tactics.$"
 
 Emerald_Facility_ClassBattle_Bug_Text_3:
-# 450 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 462 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "That's a passing grade in the Bug\n"
 	.string "lesson. Here's a Class Token!$"
 
 Emerald_Facility_ClassBattle_Rock_Text_0:
-# 458 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 470 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "You've already passed the Rock lesson.\n"
 	.string "A review won't earn a Class Token.\l"
 	.string "Review anyway?$"
 
 Emerald_Facility_ClassBattle_Rock_Text_1:
-# 464 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 476 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Today's lesson: Rock-type Pokémon.\n"
 	.string "Show me what you've learned!$"
 
 Emerald_Facility_ClassBattle_Rock_Text_2:
-# 468 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 481 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "A fine review of Rock-type tactics.$"
 
 Emerald_Facility_ClassBattle_Rock_Text_3:
-# 474 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 487 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "That's a passing grade in the Rock\n"
 	.string "lesson. Here's a Class Token!$"
 
 Emerald_Facility_ClassBattle_Ghost_Text_0:
-# 482 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 495 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "You've already passed the Ghost lesson.\n"
 	.string "A review won't earn a Class Token.\l"
 	.string "Review anyway?$"
 
 Emerald_Facility_ClassBattle_Ghost_Text_1:
-# 488 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 501 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Today's lesson: Ghost-type Pokémon.\n"
 	.string "Show me what you've learned!$"
 
 Emerald_Facility_ClassBattle_Ghost_Text_2:
-# 492 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 506 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "A fine review of Ghost-type tactics.$"
 
 Emerald_Facility_ClassBattle_Ghost_Text_3:
-# 498 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 512 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "That's a passing grade in the Ghost\n"
 	.string "lesson. Here's a Class Token!$"
 
 Emerald_Facility_ClassBattle_Dragon_Text_0:
-# 506 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 520 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "You've already passed the Dragon\n"
 	.string "lesson. A review won't earn a Class\l"
 	.string "Token. Review anyway?$"
 
 Emerald_Facility_ClassBattle_Dragon_Text_1:
-# 512 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 526 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Today's lesson: Dragon-type Pokémon.\n"
 	.string "Show me what you've learned!$"
 
 Emerald_Facility_ClassBattle_Dragon_Text_2:
-# 516 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 531 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "A fine review of Dragon-type tactics.$"
 
 Emerald_Facility_ClassBattle_Dragon_Text_3:
-# 522 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 537 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "That's a passing grade in the Dragon\n"
 	.string "lesson. Here's a Class Token!$"
 
 Emerald_Facility_ClassBattle_Dark_Text_0:
-# 530 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 545 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "You've already passed the Dark lesson.\n"
 	.string "A review won't earn a Class Token.\l"
 	.string "Review anyway?$"
 
 Emerald_Facility_ClassBattle_Dark_Text_1:
-# 536 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 551 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Today's lesson: Dark-type Pokémon.\n"
 	.string "Show me what you've learned!$"
 
 Emerald_Facility_ClassBattle_Dark_Text_2:
-# 540 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 556 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "A fine review of Dark-type tactics.$"
 
 Emerald_Facility_ClassBattle_Dark_Text_3:
-# 546 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 562 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "That's a passing grade in the Dark\n"
 	.string "lesson. Here's a Class Token!$"
 
 Emerald_Facility_ClassBattle_Steel_Text_0:
-# 554 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 570 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "You've already passed the Steel lesson.\n"
 	.string "A review won't earn a Class Token.\l"
 	.string "Review anyway?$"
 
 Emerald_Facility_ClassBattle_Steel_Text_1:
-# 560 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 576 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Today's lesson: Steel-type Pokémon.\n"
 	.string "Show me what you've learned!$"
 
 Emerald_Facility_ClassBattle_Steel_Text_2:
-# 564 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 581 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "A fine review of Steel-type tactics.$"
 
 Emerald_Facility_ClassBattle_Steel_Text_3:
-# 570 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 587 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "That's a passing grade in the Steel\n"
 	.string "lesson. Here's a Class Token!$"
 
 Emerald_Facility_ClassBattle_Fairy_Text_0:
-# 578 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 595 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "You've already passed the Fairy lesson.\n"
 	.string "A review won't earn a Class Token.\l"
 	.string "Review anyway?$"
 
 Emerald_Facility_ClassBattle_Fairy_Text_1:
-# 584 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 601 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Today's lesson: Fairy-type Pokémon.\n"
 	.string "Show me what you've learned!$"
 
 Emerald_Facility_ClassBattle_Fairy_Text_2:
-# 588 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 606 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "A fine review of Fairy-type tactics.$"
 
 Emerald_Facility_ClassBattle_Fairy_Text_3:
-# 594 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 612 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "That's a passing grade in the Fairy\n"
 	.string "lesson. Here's a Class Token!$"
 
 Emerald_Facility_Token_Terminal_Text_0:
-# 607 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 625 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "CLASS TOKEN EXCHANGE\p"
 	.string "No Class Tokens detected. Earn tokens\n"
 	.string "in class, then return to exchange them\l"
 	.string "for Pokémon.$"
 
 Emerald_Facility_Token_Terminal_Text_1:
-# 611 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 629 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "CLASS TOKEN EXCHANGE\p"
 	.string "Insert a Class Token to receive a\n"
 	.string "Pokémon. Select a type.$"
 
 Emerald_Facility_Terminal_Bug_Text_0:
-# 656 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 674 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Available Bug-type Pokémon:$"
 
 Emerald_Facility_Terminal_Bug_Text_1:
-# 657 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 675 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Larvesta$"
 
 Emerald_Facility_Terminal_Bug_Text_2:
-# 658 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 676 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Cutiefly$"
 
 Emerald_Facility_Terminal_Dark_Text_0:
-# 672 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 690 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Available Dark-type Pokémon:$"
 
 Emerald_Facility_Terminal_Dark_Text_1:
-# 673 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 691 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Houndour$"
 
 Emerald_Facility_Terminal_Dark_Text_2:
-# 674 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 692 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Vullaby$"
 
 Emerald_Facility_Terminal_Dragon_Text_0:
-# 688 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 706 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Available Dragon-type Pokémon:$"
 
 Emerald_Facility_Terminal_Dragon_Text_1:
-# 689 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 707 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Applin$"
 
 Emerald_Facility_Terminal_Dragon_Text_2:
-# 690 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 708 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Dreepy$"
 
 Emerald_Facility_Terminal_Electric_Text_0:
-# 704 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 722 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Available Electric-type Pokémon:$"
 
 Emerald_Facility_Terminal_Electric_Text_1:
-# 705 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 723 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Pawmi$"
 
 Emerald_Facility_Terminal_Electric_Text_2:
-# 706 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 724 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Wattrel$"
 
 Emerald_Facility_Terminal_Fairy_Text_0:
-# 720 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 738 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Available Fairy-type Pokémon:$"
 
 Emerald_Facility_Terminal_Fairy_Text_1:
-# 721 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 739 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Igglybuff$"
 
 Emerald_Facility_Terminal_Fairy_Text_2:
-# 722 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 740 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Togepi$"
 
 Emerald_Facility_Terminal_Fighting_Text_0:
-# 736 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 754 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Available Fighting-type Pokémon:$"
 
 Emerald_Facility_Terminal_Fighting_Text_1:
-# 737 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 755 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Riolu$"
 
 Emerald_Facility_Terminal_Fighting_Text_2:
-# 738 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 756 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Galarian Farfetch'd$"
 
 Emerald_Facility_Terminal_Fire_Text_0:
-# 752 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 770 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Available Fire-type Pokémon:$"
 
 Emerald_Facility_Terminal_Fire_Text_1:
-# 753 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 771 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Growlithe$"
 
 Emerald_Facility_Terminal_Fire_Text_2:
-# 754 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 772 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Vulpix$"
 
 Emerald_Facility_Terminal_Flying_Text_0:
-# 768 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 786 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Available Flying-type Pokémon:$"
 
 Emerald_Facility_Terminal_Flying_Text_1:
-# 769 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 787 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Noibat$"
 
 Emerald_Facility_Terminal_Flying_Text_2:
-# 770 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 788 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Rookidee$"
 
 Emerald_Facility_Terminal_Ghost_Text_0:
-# 784 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 802 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Available Ghost-type Pokémon:$"
 
 Emerald_Facility_Terminal_Ghost_Text_1:
-# 785 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 803 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Sinistea$"
 
 Emerald_Facility_Terminal_Ghost_Text_2:
-# 786 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 804 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Hisuian Zorua$"
 
 Emerald_Facility_Terminal_Grass_Text_0:
-# 800 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 818 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Available Grass-type Pokémon:$"
 
 Emerald_Facility_Terminal_Grass_Text_1:
-# 801 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 819 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Cottonee$"
 
 Emerald_Facility_Terminal_Grass_Text_2:
-# 802 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 820 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Foongus$"
 
 Emerald_Facility_Terminal_Ground_Text_0:
-# 816 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 834 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Available Ground-type Pokémon:$"
 
 Emerald_Facility_Terminal_Ground_Text_1:
-# 817 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 835 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Diglett$"
 
 Emerald_Facility_Terminal_Ground_Text_2:
-# 818 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 836 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Drilbur$"
 
 Emerald_Facility_Terminal_Ice_Text_0:
-# 832 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 850 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Available Ice-type Pokémon:$"
 
 Emerald_Facility_Terminal_Ice_Text_1:
-# 833 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 851 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Alolan Sandshrew$"
 
 Emerald_Facility_Terminal_Ice_Text_2:
-# 834 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 852 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Swinub$"
 
 Emerald_Facility_Terminal_Normal_Text_0:
-# 848 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 866 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Available Normal-type Pokémon:$"
 
 Emerald_Facility_Terminal_Normal_Text_1:
-# 849 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 867 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Tandemaus$"
 
 Emerald_Facility_Terminal_Normal_Text_2:
-# 850 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 868 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Swablu$"
 
 Emerald_Facility_Terminal_Poison_Text_0:
-# 864 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 882 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Available Poison-type Pokémon:$"
 
 Emerald_Facility_Terminal_Poison_Text_1:
-# 865 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 883 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Toxel$"
 
 Emerald_Facility_Terminal_Poison_Text_2:
-# 866 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 884 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Paldean Wooper$"
 
 Emerald_Facility_Terminal_Psychic_Text_0:
-# 880 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 898 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Available Psychic-type Pokémon:$"
 
 Emerald_Facility_Terminal_Psychic_Text_1:
-# 881 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 899 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Hatenna$"
 
 Emerald_Facility_Terminal_Psychic_Text_2:
-# 882 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 900 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Solosis$"
 
 Emerald_Facility_Terminal_Rock_Text_0:
-# 896 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 914 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Available Rock-type Pokémon:$"
 
 Emerald_Facility_Terminal_Rock_Text_1:
-# 897 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 915 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Nacli$"
 
 Emerald_Facility_Terminal_Rock_Text_2:
-# 898 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 916 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Glimmet$"
 
 Emerald_Facility_Terminal_Steel_Text_0:
-# 912 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 930 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Available Steel-type Pokémon:$"
 
 Emerald_Facility_Terminal_Steel_Text_1:
-# 913 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 931 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Galarian Meowth$"
 
 Emerald_Facility_Terminal_Steel_Text_2:
-# 914 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 932 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Bronzor$"
 
 Emerald_Facility_Terminal_Water_Text_0:
-# 928 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 946 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Available Water-type Pokémon:$"
 
 Emerald_Facility_Terminal_Water_Text_1:
-# 929 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 947 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Slowpoke$"
 
 Emerald_Facility_Terminal_Water_Text_2:
-# 930 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 948 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Wingull$"
 
 Emerald_Facility_Terminal_Confirm_Text_0:
-# 945 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 963 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Exchange 1 Class Token for\n"
 	.string "{STR_VAR_1}?$"
 
 Emerald_Facility_Terminal_Confirm_Text_1:
-# 954 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 972 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Your party and boxes are full. Make\n"
 	.string "some room and try again.$"
 
 Emerald_Facility_Terminal_Confirm_Text_2:
-# 960 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 978 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "{PLAYER} received {STR_VAR_1}!$"
 
 Emerald_Facility_Terminal_Confirm_Text_3:
-# 963 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
+# 981 "data/maps/Emerald_Facility_Trainer_Hub/scripts.pory"
 	.string "Your party was full, so it was sent to\n"
 	.string "the PC.$"

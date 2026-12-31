@@ -18,11 +18,59 @@ script Emerald_Facility_GymEntrance_EventScript_RentalIntro {
     releaseall
 }
 
-// Placeholder until the rental system is built.
+// Rental bot: rent one Pokemon at a time for 10 trainer battles.
 script Emerald_Facility_RentalBot1 {
     lock
     faceplayer
-    msgbox(format("The rental service is still being set up. Please check back soon!"))
+    call(EventScript_FacilityRentalReturnCheck)
+    special(FacilityRentalStatus)
+    if (var(VAR_RESULT) != 0) {
+        bufferspeciesname(STR_VAR_1, VAR_0x8007)
+        buffernumberstring(STR_VAR_2, VAR_RESULT)
+        msgbox(format("Your rental {STR_VAR_1} is still with you. Trainer battles left: {STR_VAR_2}.\pTake good care of it!"))
+        release
+        end
+    }
+    msgbox(format("I rent out Pokémon for 10 trainer battles. They come ready for your next Gym, but they can't gain EXP or learn new moves.\pThe price depends on how evolved it is: ¥500, ¥750 or ¥1000. Which would you like?"))
+    dynmultipush("Grookey", 0)
+    dynmultipush("Charmander", 1)
+    dynmultipush("Popplio", 2)
+    dynmultipush("Larvitar", 3)
+    dynmultipush("Gastly", 4)
+    dynmultipush("Pikachu", 5)
+    dynmultipush("Cancel", 6)
+    dynmultistack(0, 0, FALSE, 7, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    if (var(VAR_RESULT) >= 6) {
+        msgbox(format("Come back anytime!"))
+        release
+        end
+    }
+    copyvar(VAR_0x8004, VAR_RESULT)
+    special(FacilityRentalPrepare)
+    bufferspeciesname(STR_VAR_1, VAR_0x8007)
+    buffernumberstring(STR_VAR_2, VAR_0x8005)
+    buffernumberstring(STR_VAR_3, VAR_0x8006)
+    msgbox(format("A Lv. {STR_VAR_2} {STR_VAR_1} rents for ¥{STR_VAR_3}. Rent it?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Come back anytime!"))
+        release
+        end
+    }
+    special(FacilityRentalTryGive)
+    switch (var(VAR_RESULT)) {
+        case 1:
+            msgbox(format("Sorry, you don't have enough money."))
+        case 2:
+            msgbox(format("Your party is full. Make room for a rental first."))
+        case 3:
+            msgbox(format("You already have a rental out."))
+        default:
+            playse(SE_SHOP)
+            playfanfare(MUS_OBTAIN_ITEM)
+            msgbox(format("{PLAYER} rented {STR_VAR_1}!"))
+            waitfanfare
+            msgbox(format("It will come back to me after 10 trainer battles. Good luck!"))
+    }
     release
 }
 
@@ -126,9 +174,191 @@ movement Emerald_Facility_GymEntrance_Movement_BackUp { lock_facing_direction wa
 movement Emerald_Facility_GymEntrance_Movement_BackRight { lock_facing_direction walk_right unlock_facing_direction }
 movement Emerald_Facility_GymEntrance_Movement_BackLeft { lock_facing_direction walk_left unlock_facing_direction }
 
-// Placeholder until the milestone store is built.
+// ---------------------------------------------------------------------------
+// Battle milestone store: rewards for trainer battles won (VAR_FACILITY_TRAINER_WINS).
+// Each tier is claimed once. Gift Pokemon come at the current level cap.
+// ---------------------------------------------------------------------------
 script Emerald_Facility_GymEntrance_EventScript_MilestoneStore {
-    msgbox(format("BATTLE MILESTONE EXCHANGE\pThis storefront isn't open yet."), MSGBOX_SIGN)
+    lockall
+    buffernumberstring(STR_VAR_1, VAR_FACILITY_TRAINER_WINS)
+    msgbox(format("BATTLE MILESTONE EXCHANGE\pTrainer battles won: {STR_VAR_1}"))
+    goto(Emerald_Facility_Milestone_Check)
+}
+
+script Emerald_Facility_Milestone_Check {
+    if (!flag(FLAG_FACILITY_MILESTONE_10) && var(VAR_FACILITY_TRAINER_WINS) >= 10) {
+        msgbox(format("10 wins reward: 2 Safari Balls!"))
+        giveitem(ITEM_SAFARI_BALL, 2)
+        setflag(FLAG_FACILITY_MILESTONE_10)
+        goto(Emerald_Facility_Milestone_Check)
+    }
+    if (!flag(FLAG_FACILITY_MILESTONE_25) && var(VAR_FACILITY_TRAINER_WINS) >= 25) {
+        msgbox(format("25 wins reward: an Eviolite!"))
+        giveitem(ITEM_EVIOLITE)
+        setflag(FLAG_FACILITY_MILESTONE_25)
+        goto(Emerald_Facility_Milestone_Check)
+    }
+    if (!flag(FLAG_FACILITY_MILESTONE_50) && var(VAR_FACILITY_TRAINER_WINS) >= 50) {
+        goto(Emerald_Facility_Milestone_50)
+    }
+    if (!flag(FLAG_FACILITY_MILESTONE_100) && var(VAR_FACILITY_TRAINER_WINS) >= 100) {
+        msgbox(format("100 wins reward: 10 Safari Balls!"))
+        giveitem(ITEM_SAFARI_BALL, 10)
+        setflag(FLAG_FACILITY_MILESTONE_100)
+        goto(Emerald_Facility_Milestone_Check)
+    }
+    if (!flag(FLAG_FACILITY_MILESTONE_200) && var(VAR_FACILITY_TRAINER_WINS) >= 200) {
+        goto(Emerald_Facility_Milestone_200)
+    }
+    if (!flag(FLAG_FACILITY_MILESTONE_300) && var(VAR_FACILITY_TRAINER_WINS) >= 300) {
+        goto(Emerald_Facility_Milestone_300)
+    }
+    if (!flag(FLAG_FACILITY_MILESTONE_500) && var(VAR_FACILITY_TRAINER_WINS) >= 500) {
+        goto(Emerald_Facility_Milestone_500)
+    }
+    // Nothing (more) to claim: show the next goal.
+    if (!flag(FLAG_FACILITY_MILESTONE_10)) {
+        setvar(VAR_0x8004, 10)
+    } elif (!flag(FLAG_FACILITY_MILESTONE_25)) {
+        setvar(VAR_0x8004, 25)
+    } elif (!flag(FLAG_FACILITY_MILESTONE_50)) {
+        setvar(VAR_0x8004, 50)
+    } elif (!flag(FLAG_FACILITY_MILESTONE_100)) {
+        setvar(VAR_0x8004, 100)
+    } elif (!flag(FLAG_FACILITY_MILESTONE_200)) {
+        setvar(VAR_0x8004, 200)
+    } elif (!flag(FLAG_FACILITY_MILESTONE_300)) {
+        setvar(VAR_0x8004, 300)
+    } elif (!flag(FLAG_FACILITY_MILESTONE_500)) {
+        setvar(VAR_0x8004, 500)
+    } else {
+        msgbox(format("Every milestone has been claimed. Incredible work, trainer!"))
+        releaseall
+        end
+    }
+    buffernumberstring(STR_VAR_1, VAR_0x8004)
+    msgbox(format("Next reward at {STR_VAR_1} wins. Keep battling!"))
+    releaseall
+}
+
+script Emerald_Facility_Milestone_50 {
+    msgbox(format("50 wins reward: a starter Pokémon! Which type would you like?"))
+    dynmultipush("Grass", 0)
+    dynmultipush("Fire", 1)
+    dynmultipush("Water", 2)
+    dynmultistack(0, 0, TRUE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    copyvar(VAR_0x8004, VAR_RESULT)
+    special(FacilityRandomStarter)
+    call(Emerald_Facility_Milestone_GiveMon)
+    if (var(VAR_RESULT) == MON_CANT_GIVE) {
+        releaseall
+        end
+    }
+    setflag(FLAG_FACILITY_MILESTONE_50)
+    goto(Emerald_Facility_Milestone_Check)
+}
+
+script Emerald_Facility_Milestone_200 {
+    msgbox(format("200 wins reward: a rare Pokémon of your choice!"))
+    dynmultipush("Deino", 0)
+    dynmultipush("Dratini", 1)
+    dynmultipush("Beldum", 2)
+    dynmultipush("Jangmo-o", 3)
+    dynmultipush("Bagon", 4)
+    dynmultistack(0, 0, TRUE, 5, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0:
+            setvar(VAR_0x8004, SPECIES_DEINO)
+        case 1:
+            setvar(VAR_0x8004, SPECIES_DRATINI)
+        case 2:
+            setvar(VAR_0x8004, SPECIES_BELDUM)
+        case 3:
+            setvar(VAR_0x8004, SPECIES_JANGMO_O)
+        default:
+            setvar(VAR_0x8004, SPECIES_BAGON)
+    }
+    call(Emerald_Facility_Milestone_GiveMon)
+    if (var(VAR_RESULT) == MON_CANT_GIVE) {
+        releaseall
+        end
+    }
+    setflag(FLAG_FACILITY_MILESTONE_200)
+    goto(Emerald_Facility_Milestone_Check)
+}
+
+script Emerald_Facility_Milestone_300 {
+    msgbox(format("300 wins reward: a premium battle item of your choice!"))
+    dynmultipush("Assault Vest", 0)
+    dynmultipush("Life Orb", 1)
+    dynmultipush("Heavy-Duty Boots", 2)
+    dynmultistack(0, 0, TRUE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0:
+            giveitem(ITEM_ASSAULT_VEST)
+        case 1:
+            giveitem(ITEM_LIFE_ORB)
+        default:
+            giveitem(ITEM_HEAVY_DUTY_BOOTS)
+    }
+    setflag(FLAG_FACILITY_MILESTONE_300)
+    goto(Emerald_Facility_Milestone_Check)
+}
+
+script Emerald_Facility_Milestone_500 {
+    msgbox(format("500 wins reward: a legendary Pokémon of your choice!"))
+    dynmultipush("Mewtwo", 0)
+    dynmultipush("Rayquaza", 1)
+    dynmultipush("Regigigas", 2)
+    dynmultipush("Kyurem", 3)
+    dynmultipush("Zygarde", 4)
+    dynmultipush("Necrozma", 5)
+    dynmultipush("Enamorus", 6)
+    dynmultipush("Ogerpon", 7)
+    dynmultistack(0, 0, TRUE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 0:
+            setvar(VAR_0x8004, SPECIES_MEWTWO)
+        case 1:
+            setvar(VAR_0x8004, SPECIES_RAYQUAZA)
+        case 2:
+            setvar(VAR_0x8004, SPECIES_REGIGIGAS)
+        case 3:
+            setvar(VAR_0x8004, SPECIES_KYUREM)
+        case 4:
+            setvar(VAR_0x8004, SPECIES_ZYGARDE)
+        case 5:
+            setvar(VAR_0x8004, SPECIES_NECROZMA)
+        case 6:
+            setvar(VAR_0x8004, SPECIES_ENAMORUS)
+        default:
+            setvar(VAR_0x8004, SPECIES_OGERPON)
+    }
+    call(Emerald_Facility_Milestone_GiveMon)
+    if (var(VAR_RESULT) == MON_CANT_GIVE) {
+        releaseall
+        end
+    }
+    setflag(FLAG_FACILITY_MILESTONE_500)
+    goto(Emerald_Facility_Milestone_Check)
+}
+
+// Gives VAR_0x8004 at the level cap. Leaves VAR_RESULT = MON_GIVEN_TO_*.
+script Emerald_Facility_Milestone_GiveMon {
+    special(FacilityGiveGiftMon)
+    copyvar(VAR_0x8006, VAR_RESULT)
+    if (var(VAR_0x8006) == MON_CANT_GIVE) {
+        msgbox(format("Your party and boxes are full! Make some room and come back."))
+        return
+    }
+    bufferspeciesname(STR_VAR_1, VAR_0x8007)
+    playfanfare(MUS_OBTAIN_ITEM)
+    msgbox(format("{PLAYER} received {STR_VAR_1}!"))
+    waitfanfare
+    if (var(VAR_0x8006) == MON_GIVEN_TO_PC) {
+        msgbox(format("It was sent to the PC."))
+    }
+    copyvar(VAR_RESULT, VAR_0x8006)
 }
 
 script Emerald_Facility_GymEntrance_EventScript_MartMedicine {

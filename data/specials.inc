@@ -643,3 +643,8 @@ gSpecials::
 	def_special FacilityClassTokenStatus
 	def_special FacilityGetTokenMonLevel
 	def_special FacilityCanteenBerryShop
+	def_special FacilityRentalPrepare
+	def_special FacilityRentalStatus
+	def_special FacilityRentalTryGive
+	def_special FacilityRandomStarter
+	def_special FacilityGiveGiftMon

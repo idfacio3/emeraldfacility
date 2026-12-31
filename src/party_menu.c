@@ -1,4 +1,5 @@
 #include "global.h"
+#include "facility.h"
 #include "malloc.h"
 #include "battle.h"
 #include "battle_anim.h"
@@ -2355,6 +2356,8 @@ static enum CanMoveBeLearned CanTeachMove(struct Pokemon *mon, enum Move move)
 {
     if (GetMonData(mon, MON_DATA_IS_EGG))
         return CANNOT_LEARN_MOVE_IS_EGG;
+    else if (FacilityIsRentalMon(mon))
+        return CANNOT_LEARN_MOVE;
     else if (!CanLearnTeachableMove(GetMonData(mon, MON_DATA_SPECIES_OR_EGG), move))
         return CANNOT_LEARN_MOVE;
     else if (MonKnowsMove(mon, move) == TRUE)
