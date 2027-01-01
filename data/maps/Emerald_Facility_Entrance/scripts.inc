@@ -90,448 +90,474 @@ Emerald_Facility_Entrance_EventScript_Checkpoint::
 # 62 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	turnobject OBJ_EVENT_ID_PLAYER, DIR_WEST
 # 63 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	msgbox Emerald_Facility_Entrance_EventScript_Checkpoint_Text_0
+	call Emerald_Facility_Entrance_EventScript_GiveShoesAndCarePackage
 # 64 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	setflag FLAG_SYS_B_DASH
-# 65 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	playfanfare MUS_OBTAIN_ITEM
-# 66 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	msgbox Emerald_Facility_Entrance_EventScript_Checkpoint_Text_1
-# 67 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	waitfanfare
-# 68 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	msgbox Emerald_Facility_Entrance_EventScript_Checkpoint_Text_2
-# 69 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	call Emerald_Facility_Entrance_EventScript_WelcomeSpeech
-# 70 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 65 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	setvar VAR_FACILITY_ENTRANCE_STATE, 1
-# 71 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 66 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	releaseall
 	return
 
 
 Emerald_Facility_Entrance_EventScript_WelcomeBot::
-# 75 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 70 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	lock
-# 76 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 71 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	faceplayer
-# 77 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 72 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	compare VAR_FACILITY_ENTRANCE_STATE, 0
 	goto_if_eq Emerald_Facility_Entrance_EventScript_WelcomeBot_2
 Emerald_Facility_Entrance_EventScript_WelcomeBot_1:
-# 87 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 77 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	call Emerald_Facility_Entrance_EventScript_WelcomeSpeech
-# 88 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 78 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	release
 	return
 
 Emerald_Facility_Entrance_EventScript_WelcomeBot_2:
-# 79 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	msgbox Emerald_Facility_Entrance_EventScript_Checkpoint_Text_0
-# 80 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	setflag FLAG_SYS_B_DASH
-# 81 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	playfanfare MUS_OBTAIN_ITEM
-# 82 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	msgbox Emerald_Facility_Entrance_EventScript_Checkpoint_Text_1
-# 83 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	waitfanfare
-# 84 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	msgbox Emerald_Facility_Entrance_EventScript_Checkpoint_Text_2
-# 85 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 74 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	call Emerald_Facility_Entrance_EventScript_GiveShoesAndCarePackage
+# 75 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	setvar VAR_FACILITY_ENTRANCE_STATE, 1
 	goto Emerald_Facility_Entrance_EventScript_WelcomeBot_1
 
 
-Emerald_Facility_Entrance_EventScript_WelcomeSpeech::
+Emerald_Facility_Entrance_EventScript_GiveShoesAndCarePackage::
+# 83 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	msgbox Emerald_Facility_Entrance_EventScript_GiveShoesAndCarePackage_Text_0
+# 84 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	setflag FLAG_SYS_B_DASH
+# 85 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	playfanfare MUS_OBTAIN_ITEM
+# 86 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	msgbox Emerald_Facility_Entrance_EventScript_GiveShoesAndCarePackage_Text_1
+# 87 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	waitfanfare
+# 88 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	msgbox Emerald_Facility_Entrance_EventScript_GiveShoesAndCarePackage_Text_2
+# 89 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	additem ITEM_FRESH_WATER, 3
+# 90 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	additem ITEM_ANTIDOTE, 1
+# 91 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	additem ITEM_AWAKENING, 1
 # 92 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	msgbox Emerald_Facility_Entrance_EventScript_WelcomeSpeech_Text_0
+	additem ITEM_BURN_HEAL, 1
 # 93 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	msgbox Emerald_Facility_Entrance_EventScript_WelcomeSpeech_Text_1
+	additem ITEM_ICE_HEAL, 1
 # 94 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	msgbox Emerald_Facility_Entrance_EventScript_WelcomeSpeech_Text_2
+	additem ITEM_PARALYZE_HEAL, 1
 # 95 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	additem ITEM_SAFARI_BALL, 1
+# 96 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	playfanfare MUS_OBTAIN_ITEM
+# 97 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	msgbox Emerald_Facility_Entrance_EventScript_GiveShoesAndCarePackage_Text_3
+# 98 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	waitfanfare
+	return
+
+
+Emerald_Facility_Entrance_EventScript_WelcomeSpeech::
+# 103 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	msgbox Emerald_Facility_Entrance_EventScript_WelcomeSpeech_Text_0
+# 104 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	msgbox Emerald_Facility_Entrance_EventScript_WelcomeSpeech_Text_1
+# 105 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	msgbox Emerald_Facility_Entrance_EventScript_WelcomeSpeech_Text_2
+# 106 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	msgbox Emerald_Facility_Entrance_EventScript_WelcomeSpeech_Text_3
 	return
 
 
 Emerald_Facility_Entrance_EventScript_Pokedex::
-# 103 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 114 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	lockall
-# 104 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 115 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	playfanfare MUS_OBTAIN_ITEM
-# 105 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 116 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	msgbox Emerald_Facility_Entrance_EventScript_Pokedex_Text_0
-# 106 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 117 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	waitfanfare
-# 107 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 118 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	setflag FLAG_SYS_POKEDEX_GET
-# 108 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 119 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	setflag FLAG_RECEIVED_POKEDEX_FROM_BIRCH
-# 109 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 120 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	special SetUnlockedPokedexFlags
-# 110 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 121 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	special EnableNationalPokedex
-# 111 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 122 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	removeobject 10
-# 112 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 123 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	setflag FLAG_FACILITY_GOT_POKEDEX
-# 113 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 124 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	releaseall
 	return
 
 
 Emerald_Facility_Entrance_EventScript_MegaRing::
-# 122 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 133 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	lock
-# 123 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 134 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	checkitem ITEM_MEGA_RING
-# 124 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 135 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq Emerald_Facility_Entrance_EventScript_MegaRing_2
-# 131 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 142 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	msgbox Emerald_Facility_Entrance_EventScript_MegaRing_Text_2, MSGBOX_YESNO
-# 132 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 143 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq Emerald_Facility_Entrance_EventScript_MegaRing_7
 Emerald_Facility_Entrance_EventScript_MegaRing_1:
-# 136 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 147 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	release
 	return
 
 Emerald_Facility_Entrance_EventScript_MegaRing_2:
-# 125 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 136 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	msgbox Emerald_Facility_Entrance_EventScript_MegaRing_Text_0, MSGBOX_YESNO
-# 126 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 137 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq Emerald_Facility_Entrance_EventScript_MegaRing_5
 	goto Emerald_Facility_Entrance_EventScript_MegaRing_1
 
 Emerald_Facility_Entrance_EventScript_MegaRing_5:
-# 127 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 138 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	removeitem ITEM_MEGA_RING
-# 128 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 139 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	msgbox Emerald_Facility_Entrance_EventScript_MegaRing_Text_1
 	goto Emerald_Facility_Entrance_EventScript_MegaRing_1
 
 Emerald_Facility_Entrance_EventScript_MegaRing_7:
-# 133 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 144 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	giveitem ITEM_MEGA_RING
 	goto Emerald_Facility_Entrance_EventScript_MegaRing_1
 
 
 Emerald_Facility_Entrance_EventScript_ZRing::
-# 140 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 151 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	lock
-# 141 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 152 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	checkitem ITEM_Z_POWER_RING
-# 142 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 153 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq Emerald_Facility_Entrance_EventScript_ZRing_2
-# 149 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 160 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	msgbox Emerald_Facility_Entrance_EventScript_ZRing_Text_2, MSGBOX_YESNO
-# 150 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 161 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq Emerald_Facility_Entrance_EventScript_ZRing_7
 Emerald_Facility_Entrance_EventScript_ZRing_1:
-# 154 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 165 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	release
 	return
 
 Emerald_Facility_Entrance_EventScript_ZRing_2:
-# 143 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 154 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	msgbox Emerald_Facility_Entrance_EventScript_ZRing_Text_0, MSGBOX_YESNO
-# 144 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 155 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq Emerald_Facility_Entrance_EventScript_ZRing_5
 	goto Emerald_Facility_Entrance_EventScript_ZRing_1
 
 Emerald_Facility_Entrance_EventScript_ZRing_5:
-# 145 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 156 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	removeitem ITEM_Z_POWER_RING
-# 146 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 157 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	msgbox Emerald_Facility_Entrance_EventScript_ZRing_Text_1
 	goto Emerald_Facility_Entrance_EventScript_ZRing_1
 
 Emerald_Facility_Entrance_EventScript_ZRing_7:
-# 151 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 162 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	giveitem ITEM_Z_POWER_RING
 	goto Emerald_Facility_Entrance_EventScript_ZRing_1
 
 
 Emerald_Facility_Entrance_EventScript_DynamaxBand::
-# 158 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 169 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	lock
-# 159 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 170 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	checkitem ITEM_DYNAMAX_BAND
-# 160 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 171 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq Emerald_Facility_Entrance_EventScript_DynamaxBand_2
-# 168 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 179 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	msgbox Emerald_Facility_Entrance_EventScript_DynamaxBand_Text_2, MSGBOX_YESNO
-# 169 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 180 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq Emerald_Facility_Entrance_EventScript_DynamaxBand_7
 Emerald_Facility_Entrance_EventScript_DynamaxBand_1:
-# 174 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 185 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	release
 	return
 
 Emerald_Facility_Entrance_EventScript_DynamaxBand_2:
-# 161 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 172 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	msgbox Emerald_Facility_Entrance_EventScript_DynamaxBand_Text_0, MSGBOX_YESNO
-# 162 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 173 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq Emerald_Facility_Entrance_EventScript_DynamaxBand_5
 	goto Emerald_Facility_Entrance_EventScript_DynamaxBand_1
 
 Emerald_Facility_Entrance_EventScript_DynamaxBand_5:
-# 163 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 174 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	removeitem ITEM_DYNAMAX_BAND
-# 164 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 175 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	clearflag FLAG_FACILITY_DYNAMAX_ENABLED
-# 165 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 176 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	msgbox Emerald_Facility_Entrance_EventScript_DynamaxBand_Text_1
 	goto Emerald_Facility_Entrance_EventScript_DynamaxBand_1
 
 Emerald_Facility_Entrance_EventScript_DynamaxBand_7:
-# 170 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 181 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	giveitem ITEM_DYNAMAX_BAND
-# 171 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 182 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	setflag FLAG_FACILITY_DYNAMAX_ENABLED
 	goto Emerald_Facility_Entrance_EventScript_DynamaxBand_1
 
 
 Emerald_Facility_Entrance_EventScript_TeraOrb::
-# 178 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 189 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	lock
-# 179 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 190 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	checkitem ITEM_TERA_ORB
-# 180 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 191 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq Emerald_Facility_Entrance_EventScript_TeraOrb_2
-# 187 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 198 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	msgbox Emerald_Facility_Entrance_EventScript_TeraOrb_Text_2, MSGBOX_YESNO
-# 188 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 199 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq Emerald_Facility_Entrance_EventScript_TeraOrb_7
 Emerald_Facility_Entrance_EventScript_TeraOrb_1:
-# 193 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 204 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	release
 	return
 
 Emerald_Facility_Entrance_EventScript_TeraOrb_2:
-# 181 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 192 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	msgbox Emerald_Facility_Entrance_EventScript_TeraOrb_Text_0, MSGBOX_YESNO
-# 182 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 193 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq Emerald_Facility_Entrance_EventScript_TeraOrb_5
 	goto Emerald_Facility_Entrance_EventScript_TeraOrb_1
 
 Emerald_Facility_Entrance_EventScript_TeraOrb_5:
-# 183 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 194 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	removeitem ITEM_TERA_ORB
-# 184 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 195 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	msgbox Emerald_Facility_Entrance_EventScript_TeraOrb_Text_1
 	goto Emerald_Facility_Entrance_EventScript_TeraOrb_1
 
 Emerald_Facility_Entrance_EventScript_TeraOrb_7:
-# 189 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 200 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	giveitem ITEM_TERA_ORB
-# 190 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 201 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	setflag FLAG_FACILITY_TERA_ORB_CHARGED
 	goto Emerald_Facility_Entrance_EventScript_TeraOrb_1
 
 
 Emerald_Facility_Entrance_EventScript_FirstBattle::
-# 202 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 213 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	lockall
-# 203 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 214 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	playse SE_PIN
-# 204 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 215 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	applymovement 4, Common_Movement_ExclamationMark
-# 205 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 216 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	waitmovement 0
-# 206 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 217 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Emerald_Facility_Entrance_Movement_FaceRight
-# 207 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 218 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	waitmovement 0
-# 208 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 219 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	getpartysize
-# 209 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 220 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq Emerald_Facility_Entrance_EventScript_FirstBattle_2
-# 217 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 228 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	call Emerald_Facility_Entrance_EventScript_DoWarmupBattle
-# 218 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 229 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	releaseall
 	return
 
 Emerald_Facility_Entrance_EventScript_FirstBattle_2:
-# 210 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 221 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	msgbox Emerald_Facility_Entrance_EventScript_FirstBattle_Text_0
-# 211 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 222 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	closemessage
-# 212 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 223 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Emerald_Facility_Entrance_Movement_BackToCases
-# 213 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 224 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	waitmovement 0
-# 214 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 225 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	releaseall
 	end
 
 
 Emerald_Facility_Entrance_EventScript_DoWarmupBattle::
-# 222 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 233 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	msgbox Emerald_Facility_Entrance_EventScript_DoWarmupBattle_Text_0
-# 223 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 234 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	closemessage
-# 224 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 235 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	setflag FLAG_FACILITY_NO_WHITEOUT
-# 225 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 236 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	trainerbattle_no_intro TRAINER_FACILITY_WARMUP_BOT, Emerald_Facility_Entrance_EventScript_DoWarmupBattle_Text_1
-# 226 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 237 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	clearflag FLAG_FACILITY_NO_WHITEOUT
-# 227 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 238 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	specialvar VAR_RESULT, GetBattleOutcome
-# 228 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 239 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_WON
 	goto_if_ne Emerald_Facility_Entrance_EventScript_DoWarmupBattle_2
 Emerald_Facility_Entrance_EventScript_DoWarmupBattle_1:
-# 231 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 242 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	setvar VAR_FACILITY_FIRST_BATTLE_STATE, 1
-# 232 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 243 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	special HealPlayerParty
-# 233 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 244 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	msgbox Emerald_Facility_Entrance_EventScript_DoWarmupBattle_Text_2
 	return
 
 Emerald_Facility_Entrance_EventScript_DoWarmupBattle_2:
-# 229 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 240 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	goto Emerald_Facility_Entrance_EventScript_RestartRun
 	goto Emerald_Facility_Entrance_EventScript_DoWarmupBattle_1
 
 
 Emerald_Facility_Entrance_EventScript_RestartRun::
-# 237 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 248 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	msgbox Emerald_Facility_Entrance_EventScript_RestartRun_Text_0
-# 238 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 249 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	closemessage
-# 239 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 250 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	fadescreen FADE_TO_BLACK
-# 240 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 251 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	special FacilityRestartRun
-# 241 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 252 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	waitstate
 	return
 
 
 Emerald_Facility_Entrance_EventScript_WarmupBot::
-# 246 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 257 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	lock
-# 247 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 258 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	faceplayer
-# 248 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 259 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	compare VAR_FACILITY_FIRST_BATTLE_STATE, 0
 	goto_if_eq Emerald_Facility_Entrance_EventScript_WarmupBot_2
-# 259 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 270 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	goto_if_set FLAG_FACILITY_GOT_LILLIPUP, Emerald_Facility_Entrance_EventScript_WarmupBot_5
-# 264 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 275 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	msgbox Emerald_Facility_Entrance_EventScript_WarmupBot_Text_1, MSGBOX_YESNO
-# 265 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 276 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_Entrance_EventScript_WarmupBot_11
-# 270 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 281 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	givemon SPECIES_LILLIPUP, 5
-# 271 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 282 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	compare VAR_RESULT, MON_CANT_GIVE
 	goto_if_eq Emerald_Facility_Entrance_EventScript_WarmupBot_14
-# 276 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 287 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	setflag FLAG_FACILITY_GOT_LILLIPUP
-# 277 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 288 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	playfanfare MUS_OBTAIN_ITEM
-# 278 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 289 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	msgbox Emerald_Facility_Entrance_EventScript_WarmupBot_Text_4
-# 279 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 290 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	waitfanfare
-# 280 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 291 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	msgbox Emerald_Facility_Entrance_EventScript_WarmupBot_Text_0
-# 281 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 292 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	release
 	return
 
 Emerald_Facility_Entrance_EventScript_WarmupBot_2:
-# 249 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 260 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	getpartysize
-# 250 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 261 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq Emerald_Facility_Entrance_EventScript_WarmupBot_8
-# 255 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	call Emerald_Facility_Entrance_EventScript_DoWarmupBattle
-# 256 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	release
-	end
-
-Emerald_Facility_Entrance_EventScript_WarmupBot_5:
-# 260 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	msgbox Emerald_Facility_Entrance_EventScript_WarmupBot_Text_0
-# 261 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	release
-	end
-
-Emerald_Facility_Entrance_EventScript_WarmupBot_8:
-# 251 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	msgbox Emerald_Facility_Entrance_EventScript_FirstBattle_Text_0
-# 252 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	release
-	end
-
-Emerald_Facility_Entrance_EventScript_WarmupBot_11:
 # 266 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	msgbox Emerald_Facility_Entrance_EventScript_WarmupBot_Text_2
+	call Emerald_Facility_Entrance_EventScript_DoWarmupBattle
 # 267 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	release
 	end
 
-Emerald_Facility_Entrance_EventScript_WarmupBot_14:
+Emerald_Facility_Entrance_EventScript_WarmupBot_5:
+# 271 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	msgbox Emerald_Facility_Entrance_EventScript_WarmupBot_Text_0
 # 272 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	release
+	end
+
+Emerald_Facility_Entrance_EventScript_WarmupBot_8:
+# 262 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	msgbox Emerald_Facility_Entrance_EventScript_FirstBattle_Text_0
+# 263 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	release
+	end
+
+Emerald_Facility_Entrance_EventScript_WarmupBot_11:
+# 277 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	msgbox Emerald_Facility_Entrance_EventScript_WarmupBot_Text_2
+# 278 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	release
+	end
+
+Emerald_Facility_Entrance_EventScript_WarmupBot_14:
+# 283 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	msgbox Emerald_Facility_Entrance_EventScript_WarmupBot_Text_3
-# 273 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 284 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	release
 	end
 
 
-# 284 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 295 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 Emerald_Facility_Entrance_Movement_FaceRight:
-# 285 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 296 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	face_right
 	step_end
 
-# 288 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 299 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 Emerald_Facility_Entrance_Movement_BackToCases:
-# 289 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 300 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	walk_down
-# 289 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 300 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	walk_down
-# 289 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 300 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	walk_down
-# 289 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 300 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	walk_down
-# 289 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 300 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	walk_down
-# 289 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 300 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	walk_down
-# 289 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 300 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	walk_down
-# 289 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 300 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	walk_down
-# 289 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 300 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	walk_down
 	step_end
 
 Emerald_Facility_Entrance_EventScript_VSSeeker::
-# 294 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 305 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	finditem ITEM_VS_SEEKER
+	return
+
+
+Emerald_Facility_EventScript_ExpShare::
+# 311 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	finditem ITEM_EXP_SHARE
+# 312 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	setflag I_EXP_SHARE_FLAG
+# 313 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	msgbox Emerald_Facility_EventScript_ExpShare_Text_0
 	return
 
 
@@ -557,159 +583,174 @@ Emerald_Facility_Entrance_EventScript_SecretCase_Text_2:
 # 45 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "You took a Pokémon from the secret case!$"
 
-Emerald_Facility_Entrance_EventScript_Checkpoint_Text_0:
-# 63 "data/maps/Emerald_Facility_Entrance/scripts.pory"
-	.string "Welcome to Emerald Facility! Please put\n"
-	.string "on these shoes.$"
+Emerald_Facility_Entrance_EventScript_GiveShoesAndCarePackage_Text_0:
+# 83 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	.string "Welcome to Emerald Facility! Please\n"
+	.string "take these Running Shoes and this care\l"
+	.string "package, including a Safari Ball to use\l"
+	.string "in our famous wild Pokémon catching\l"
+	.string "zone!$"
 
-Emerald_Facility_Entrance_EventScript_Checkpoint_Text_1:
-# 66 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+Emerald_Facility_Entrance_EventScript_GiveShoesAndCarePackage_Text_1:
+# 86 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "{PLAYER} put on the Running Shoes!$"
 
-Emerald_Facility_Entrance_EventScript_Checkpoint_Text_2:
-# 68 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+Emerald_Facility_Entrance_EventScript_GiveShoesAndCarePackage_Text_2:
+# 88 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "Hold the B Button to run.$"
 
+Emerald_Facility_Entrance_EventScript_GiveShoesAndCarePackage_Text_3:
+# 97 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	.string "{PLAYER} received a care package: 3\n"
+	.string "Fresh Water, one each of Antidote,\l"
+	.string "Awakening, Burn Heal, Ice Heal and\l"
+	.string "Paralyze Heal, and a Safari Ball!$"
+
 Emerald_Facility_Entrance_EventScript_WelcomeSpeech_Text_0:
-# 92 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 103 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "Up ahead, you can select your starter\n"
 	.string "Pokémon from the case and pick up your\l"
 	.string "Pokédex.$"
 
 Emerald_Facility_Entrance_EventScript_WelcomeSpeech_Text_1:
-# 93 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 104 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "You may also customize your battle\n"
 	.string "experience with battle items like the\l"
 	.string "Tera Orb and the Z-Power Ring!$"
 
 Emerald_Facility_Entrance_EventScript_WelcomeSpeech_Text_2:
-# 94 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 105 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "Just remember: whatever items you pick\n"
 	.string "will also be enabled for the facility's\l"
 	.string "bots!$"
 
 Emerald_Facility_Entrance_EventScript_WelcomeSpeech_Text_3:
-# 95 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 106 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "Again, welcome to Emerald Facility.$"
 
 Emerald_Facility_Entrance_EventScript_Pokedex_Text_0:
-# 105 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 116 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "{PLAYER} received the Pokédex!$"
 
 Emerald_Facility_Entrance_EventScript_MegaRing_Text_0:
-# 125 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 136 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "Put the Mega Ring back? You and the\n"
 	.string "bots will no longer be able to Mega\l"
 	.string "Evolve.$"
 
 Emerald_Facility_Entrance_EventScript_MegaRing_Text_1:
-# 128 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 139 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "You put the Mega Ring back.$"
 
 Emerald_Facility_Entrance_EventScript_MegaRing_Text_2:
-# 131 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 142 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "It's a Mega Ring! It lets Pokémon\n"
 	.string "holding a Mega Stone Mega Evolve. The\l"
 	.string "bots will be able to Mega Evolve too.\l"
 	.string "Take it?$"
 
 Emerald_Facility_Entrance_EventScript_ZRing_Text_0:
-# 143 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 154 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "Put the Z-Power Ring back? You and the\n"
 	.string "bots will no longer be able to use\l"
 	.string "Z-Moves.$"
 
 Emerald_Facility_Entrance_EventScript_ZRing_Text_1:
-# 146 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 157 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "You put the Z-Power Ring back.$"
 
 Emerald_Facility_Entrance_EventScript_ZRing_Text_2:
-# 149 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 160 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "It's a Z-Power Ring! It lets Pokémon\n"
 	.string "holding a Z-Crystal use Z-Moves. The\l"
 	.string "bots will be able to use Z-Moves too.\l"
 	.string "Take it?$"
 
 Emerald_Facility_Entrance_EventScript_DynamaxBand_Text_0:
-# 161 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 172 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "Put the Dynamax Band back? You and the\n"
 	.string "bots will no longer be able to Dynamax.$"
 
 Emerald_Facility_Entrance_EventScript_DynamaxBand_Text_1:
-# 165 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 176 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "You put the Dynamax Band back.$"
 
 Emerald_Facility_Entrance_EventScript_DynamaxBand_Text_2:
-# 168 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 179 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "It's a Dynamax Band! It lets your\n"
 	.string "Pokémon Dynamax in battle. The bots\l"
 	.string "will be able to Dynamax too. Take it?$"
 
 Emerald_Facility_Entrance_EventScript_TeraOrb_Text_0:
-# 181 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 192 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "Put the Tera Orb back? You and the bots\n"
 	.string "will no longer be able to Terastallize.$"
 
 Emerald_Facility_Entrance_EventScript_TeraOrb_Text_1:
-# 184 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 195 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "You put the Tera Orb back.$"
 
 Emerald_Facility_Entrance_EventScript_TeraOrb_Text_2:
-# 187 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 198 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "It's a Tera Orb! It lets your Pokémon\n"
 	.string "Terastallize once, then recharges at a\l"
 	.string "Pokémon Center. The bots will be able to\l"
 	.string "Terastallize too. Take it?$"
 
 Emerald_Facility_Entrance_EventScript_FirstBattle_Text_0:
-# 210 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 221 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "Hello, trainer! Please select your\n"
 	.string "starter Pokémon from the case before\l"
 	.string "continuing into the facility.$"
 
 Emerald_Facility_Entrance_EventScript_DoWarmupBattle_Text_0:
-# 222 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 233 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "Hello, trainer! It is time for your first\n"
 	.string "battle. Let's see how you and your new\l"
 	.string "Pokémon work together!$"
 
 Emerald_Facility_Entrance_EventScript_DoWarmupBattle_Text_1:
-# 225 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 236 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "Warmup complete. Your teamwork is\n"
 	.string "acceptable.$"
 
 Emerald_Facility_Entrance_EventScript_DoWarmupBattle_Text_2:
-# 233 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 244 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "Your Pokémon have been restored. If\n"
 	.string "you'd like, come talk to me. I have\l"
 	.string "something for you.$"
 
 Emerald_Facility_Entrance_EventScript_RestartRun_Text_0:
-# 237 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 248 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "{PLAYER} is out of usable Pokémon!\p"
 	.string "{PLAYER} blacked out!$"
 
 Emerald_Facility_Entrance_EventScript_WarmupBot_Text_0:
-# 260 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 271 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "Take good care of Lillipup. It was my\n"
 	.string "favorite sparring partner.$"
 
 Emerald_Facility_Entrance_EventScript_WarmupBot_Text_1:
-# 264 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 275 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "My Lillipup took a liking to you during\n"
 	.string "our battle. Would you like to take it\l"
 	.string "with you?$"
 
 Emerald_Facility_Entrance_EventScript_WarmupBot_Text_2:
-# 266 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 277 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "Understood. The offer stands if you\n"
 	.string "change your mind.$"
 
 Emerald_Facility_Entrance_EventScript_WarmupBot_Text_3:
-# 272 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 283 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "Your party and boxes are full. Come\n"
 	.string "back when you have room.$"
 
 Emerald_Facility_Entrance_EventScript_WarmupBot_Text_4:
-# 278 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+# 289 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "{PLAYER} received Lillipup!$"
+
+Emerald_Facility_EventScript_ExpShare_Text_0:
+# 313 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	.string "The Exp. Share is switched on. Use it\n"
+	.string "from the Bag to turn it off or on.$"

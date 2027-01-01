@@ -89,7 +89,7 @@
 #define FLAG_FACILITY_VS_SEEKER_CHARGING  0x43 // VS Seeker charging state
 #define FLAG_ITEM_FACILITY_VS_SEEKER  0x44 // VS Seeker item ball in the entrance
 #define FLAG_UNUSED_0x045    0x45 // Unused Flag
-#define FLAG_UNUSED_0x046    0x46 // Unused Flag
+#define FLAG_ITEM_FACILITY_EXP_SHARE  0x46 // Exp. Share item ball
 #define FLAG_UNUSED_0x047    0x47 // Unused Flag
 #define FLAG_UNUSED_0x048    0x48 // Unused Flag
 #define FLAG_UNUSED_0x049    0x49 // Unused Flag

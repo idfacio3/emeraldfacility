@@ -60,12 +60,7 @@ script Emerald_Facility_Entrance_EventScript_Checkpoint {
     waitmovement(0)
     turnobject(LOCALID_WELCOME_BOT, DIR_EAST)
     turnobject(OBJ_EVENT_ID_PLAYER, DIR_WEST)
-    msgbox(format("Welcome to Emerald Facility! Please put on these shoes."))
-    setflag(FLAG_SYS_B_DASH)
-    playfanfare(MUS_OBTAIN_ITEM)
-    msgbox(format("{PLAYER} put on the Running Shoes!"))
-    waitfanfare
-    msgbox(format("Hold the B Button to run."))
+    call(Emerald_Facility_Entrance_EventScript_GiveShoesAndCarePackage)
     call(Emerald_Facility_Entrance_EventScript_WelcomeSpeech)
     setvar(VAR_FACILITY_ENTRANCE_STATE, 1)
     releaseall
@@ -76,16 +71,32 @@ script Emerald_Facility_Entrance_EventScript_WelcomeBot {
     faceplayer
     if (var(VAR_FACILITY_ENTRANCE_STATE) == 0) {
         // Talked to before crossing the checkpoint: same greeting, same shoes.
-        msgbox(format("Welcome to Emerald Facility! Please put on these shoes."))
-        setflag(FLAG_SYS_B_DASH)
-        playfanfare(MUS_OBTAIN_ITEM)
-        msgbox(format("{PLAYER} put on the Running Shoes!"))
-        waitfanfare
-        msgbox(format("Hold the B Button to run."))
+        call(Emerald_Facility_Entrance_EventScript_GiveShoesAndCarePackage)
         setvar(VAR_FACILITY_ENTRANCE_STATE, 1)
     }
     call(Emerald_Facility_Entrance_EventScript_WelcomeSpeech)
     release
+}
+
+// Running Shoes + starter care package (3 Fresh Water, 5 status cures, 1 Safari Ball).
+script Emerald_Facility_Entrance_EventScript_GiveShoesAndCarePackage {
+    msgbox(format("Welcome to Emerald Facility! Please take these Running Shoes and this care package, including a Safari Ball to use in our famous wild Pokémon catching zone!"))
+    setflag(FLAG_SYS_B_DASH)
+    playfanfare(MUS_OBTAIN_ITEM)
+    msgbox(format("{PLAYER} put on the Running Shoes!"))
+    waitfanfare
+    msgbox(format("Hold the B Button to run."))
+    additem(ITEM_FRESH_WATER, 3)
+    additem(ITEM_ANTIDOTE, 1)
+    additem(ITEM_AWAKENING, 1)
+    additem(ITEM_BURN_HEAL, 1)
+    additem(ITEM_ICE_HEAL, 1)
+    additem(ITEM_PARALYZE_HEAL, 1)
+    additem(ITEM_SAFARI_BALL, 1)
+    playfanfare(MUS_OBTAIN_ITEM)
+    msgbox(format("{PLAYER} received a care package: 3 Fresh Water, one each of Antidote, Awakening, Burn Heal, Ice Heal and Paralyze Heal, and a Safari Ball!"))
+    waitfanfare
+    return
 }
 
 script Emerald_Facility_Entrance_EventScript_WelcomeSpeech {
@@ -292,4 +303,12 @@ movement Emerald_Facility_Entrance_Movement_BackToCases {
 // VS Seeker pickup (optional, like the gimmick items). Rematches work from 0 badges, indoors, 75-step recharge.
 script Emerald_Facility_Entrance_EventScript_VSSeeker {
     finditem(ITEM_VS_SEEKER)
+}
+
+// Exp. Share pickup (place an item ball with this script; give it a flag so it hides once taken).
+// Gen 6+ style: a key item that switches party-wide EXP on/off. It starts switched on.
+script Emerald_Facility_EventScript_ExpShare {
+    finditem(ITEM_EXP_SHARE)
+    setflag(I_EXP_SHARE_FLAG)
+    msgbox(format("The Exp. Share is switched on. Use it from the Bag to turn it off or on."))
 }
