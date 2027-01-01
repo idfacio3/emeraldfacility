@@ -1,6 +1,7 @@
 #include "global.h"
 #include "item.h"
 #include "move.h"
+#include "line_break.h"
 #include "berry.h"
 #include "pokeball.h"
 #include "string_util.h"
@@ -857,9 +858,17 @@ u32 GetItemHoldEffectParam(enum Item itemId)
 
 const u8 *GetItemDescription(enum Item itemId)
 {
-    // The Facility: TMs/HMs describe the move they teach.
+    // The Facility: TMs/HMs describe the move they teach, re-wrapped to fit the
+    // bag/shop description box (14 tiles wide, 3 lines).
     if (GetItemTMHMIndex(itemId) != 0)
-        return GetMoveDescription(GetItemTMHMMoveId(itemId));
+    {
+        static u8 sTMDescription[160];
+        StringCopyN(sTMDescription, GetMoveDescription(GetItemTMHMMoveId(itemId)), sizeof(sTMDescription) - 1);
+        sTMDescription[sizeof(sTMDescription) - 1] = EOS;
+        StripLineBreaks(sTMDescription);
+        BreakStringAutomatic(sTMDescription, 104, 3, FONT_NORMAL, HIDE_SCROLL_PROMPT);
+        return sTMDescription;
+    }
     return gItemsInfo[SanitizeItemId(itemId)].description;
 }
 
