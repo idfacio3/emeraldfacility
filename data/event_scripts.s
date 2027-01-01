@@ -1776,3 +1776,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/Emerald_Facility_HoF4/scripts.inc"
 
 	.include "data/maps/Emerald_Facility_GymEntrance/scripts.inc"
+
+	.include "data/maps/Emerald_Facility_Gym2_Floor2/scripts.inc"
+
+	.include "data/maps/Emerald_Facility_Gym1_Floor1/scripts.inc"

@@ -158,7 +158,9 @@
     "Emerald_Facility_HoF2",
     "Emerald_Facility_HoF3",
     "Emerald_Facility_HoF4",
-    "Emerald_Facility_GymEntrance"
+    "Emerald_Facility_GymEntrance",
+    "Emerald_Facility_Gym1_Floor1",
+    "Emerald_Facility_Gym2_Floor2"
   ],
   "gMapGroup_IndoorOldale": [
     "OldaleTown_House1",

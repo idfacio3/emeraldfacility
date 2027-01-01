@@ -9438,7 +9438,7 @@
       "id": "LAYOUT_EMERALD_FACILITY_MAIN_HUB",
       "name": "Emerald_Facility_Main_Hub_Layout",
       "width": 23,
-      "height": 10,
+      "height": 8,
       "primary_tileset": "gTileset_Building",
       "secondary_tileset": "gTileset_TrainerHill",
       "border_filepath": "data/layouts/Emerald_Facility_Main_Hub/border.bin",
@@ -9516,6 +9516,28 @@
       "secondary_tileset": "gTileset_BattleDome",
       "border_filepath": "data/layouts/Emerald_Facility_GymEntrance/border.bin",
       "blockdata_filepath": "data/layouts/Emerald_Facility_GymEntrance/map.bin"
+    },
+    {
+      "id": "LAYOUT_EMERALD_FACILITY_GYM2_FLOOR2",
+      "name": "Emerald_Facility_Gym2_Floor2_Layout",
+      "width": 9,
+      "height": 8,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_BrendansMaysHouse",
+      "border_filepath": "data/layouts/Emerald_Facility_Gym2_Floor2/border.bin",
+      "blockdata_filepath": "data/layouts/Emerald_Facility_Gym2_Floor2/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_EMERALD_FACILITY_GYM1_FLOOR1",
+      "name": "Emerald_Facility_Gym1_Floor1_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_BrendansMaysHouse",
+      "border_filepath": "data/layouts/Emerald_Facility_Gym1_Floor1/border.bin",
+      "blockdata_filepath": "data/layouts/Emerald_Facility_Gym1_Floor1/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }
