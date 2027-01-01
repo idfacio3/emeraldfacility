@@ -312,3 +312,11 @@ script Emerald_Facility_EventScript_ExpShare {
     setflag(I_EXP_SHARE_FLAG)
     msgbox(format("The Exp. Share is switched on. Use it from the Bag to turn it off or on."))
 }
+
+// Boost Pass pickup (place an item ball with this script and FLAG_ITEM_FACILITY_BOOST_PASS as its flag).
+// Key item that switches Gen 3-style badge stat boosts on/off. Starts switched on.
+script Emerald_Facility_EventScript_BoostPass {
+    finditem(ITEM_BOOST_PASS)
+    setflag(FLAG_FACILITY_BOOST_PASS_ON)
+    msgbox(format("The Boost Pass is switched on: each badge now boosts your Pokémon's stats in battle. Use it from the Bag to turn it off or on."))
+}

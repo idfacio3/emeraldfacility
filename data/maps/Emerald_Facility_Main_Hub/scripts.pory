@@ -14,8 +14,6 @@ mapscripts Emerald_Facility_Main_Hub_MapScripts {
 script Emerald_Facility_EventScript_Nurse {
     setvar(VAR_0x800B, LOCALID_Emerald_Facility_Nurse)
     call(Common_EventScript_PkmnCenterNurse)
-    waitmessage
-    waitbuttonpress
     release
 }
 

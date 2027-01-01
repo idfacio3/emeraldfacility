@@ -7630,6 +7630,9 @@ static inline uq4_12_t GetOtherModifiers(struct DamageContext *ctx)
         DAMAGE_MULTIPLY_MODIFIER(GetDefenderItemsModifier(ctx));
         DAMAGE_MULTIPLY_MODIFIER(GetAttackerItemsModifier(ctx->battlerAtk, ctx->typeEffectivenessModifier, ctx->holdEffects[ctx->battlerAtk]));
     }
+    // The Facility: Boost Pass HP boost (badge 8) - taking 1/1.1 damage is the same as having x1.1 HP.
+    if (ShouldGetStatBadgeBoost(B_FLAG_BADGE_BOOST_HP, ctx->battlerDef))
+        DAMAGE_MULTIPLY_MODIFIER(UQ_4_12(0.9091));
     return finalModifier;
 }
 
@@ -9016,6 +9019,8 @@ bool32 ShouldGetStatBadgeBoost(u16 badgeFlag, enum BattlerId battler)
         else if (!IsOnPlayerSide(battler))
             return FALSE;
         else if (gBattleTypeFlags & BATTLE_TYPE_TRAINER && TRAINER_BATTLE_PARAM.opponentA == TRAINER_SECRET_BASE)
+            return FALSE;
+        else if (!FlagGet(FLAG_FACILITY_BOOST_PASS_ON)) // The Facility: boosts only with the Boost Pass on
             return FALSE;
         else if (FlagGet(badgeFlag))
             return TRUE;

@@ -5,7 +5,18 @@ Std_ObtainItem::
 	copyvar VAR_0x8006, ITEMID
 	additem ITEMID, AMOUNT
 	copyvar VAR_0x8007, VAR_RESULT
+	call_if_eq VAR_0x8007, FALSE, EventScript_FacilityTryObtainItemToPC
 	call EventScript_ObtainItemMessage
+	return
+
+@ The Facility: if the Bag is full, non-key items go to the PC instead (VAR_0x8007 = 2).
+EventScript_FacilityTryObtainItemToPC::
+	checkitemtype ITEMID
+	goto_if_eq VAR_RESULT, POCKET_KEY_ITEMS, EventScript_FacilityTryItemToPC_End
+	addpcitem ITEMID, AMOUNT
+	goto_if_eq VAR_RESULT, FALSE, EventScript_FacilityTryItemToPC_End
+	setvar VAR_0x8007, 2
+EventScript_FacilityTryItemToPC_End::
 	return
 
 EventScript_ObtainItemMessage::
@@ -13,7 +24,24 @@ EventScript_ObtainItemMessage::
 	checkitemtype ITEMID
 	call EventScript_BufferPocketNameAndTryFanfare
 	call_if_eq VAR_0x8007, TRUE, EventScript_ObtainedItem
+	call_if_eq VAR_0x8007, 2, EventScript_FacilityObtainedItemToPC
 	call_if_eq VAR_0x8007, FALSE, EventScript_NoRoomForItem
+	return
+
+EventScript_FacilityObtainedItemToPC::
+	playfanfare MUS_OBTAIN_ITEM
+	compare VAR_0x8001, TRUE
+	goto_if_eq EventScript_FacilityObtainedOneItemToPC
+	buffernumberstring 0, VAR_0x8001
+	message gText_ObtainedTheItems
+	goto EventScript_FacilityObtainedItemToPC_Continue
+EventScript_FacilityObtainedOneItemToPC:
+	message gText_ObtainedTheItem
+EventScript_FacilityObtainedItemToPC_Continue:
+	waitfanfare
+	waitmessage
+	msgbox Text_FacilityBagFullSentToPC, MSGBOX_DEFAULT
+	setvar VAR_RESULT, TRUE
 	return
 
 EventScript_BufferPocketNameAndTryFanfare::
@@ -116,8 +144,24 @@ Std_FindItem::
 	checkitemtype ITEMID
 	call EventScript_BufferPocketNameAndTryFanfare
 	call_if_eq VAR_0x8007, TRUE, EventScript_PickUpItem
-	call_if_eq VAR_0x8007, FALSE, EventScript_NoRoomToPickUpItem
+	call_if_eq VAR_0x8007, FALSE, EventScript_FacilityTryPickUpItemToPC
 	release
+	return
+
+@ The Facility: item ball with a full Bag - send non-key items to the PC.
+EventScript_FacilityTryPickUpItemToPC::
+	checkitemtype VAR_0x8004
+	goto_if_eq VAR_RESULT, POCKET_KEY_ITEMS, EventScript_NoRoomToPickUpItem
+	addpcitem VAR_0x8004, VAR_0x8005
+	goto_if_eq VAR_RESULT, FALSE, EventScript_NoRoomToPickUpItem
+	removeobject VAR_LAST_TALKED
+	playfanfare MUS_OBTAIN_ITEM
+	bufferitemnameplural STR_VAR_2, VAR_0x8004, VAR_0x8005
+	message gText_PlayerFoundOneItem
+	waitfanfare
+	waitmessage
+	msgbox Text_FacilityBagFullSentToPC, MSGBOX_DEFAULT
+	setvar VAR_RESULT, TRUE
 	return
 
 EventScript_PickUpItem::
@@ -183,7 +227,25 @@ EventScript_HiddenItemScript::
 	checkitemtype VAR_0x8005
 	call EventScript_BufferPocketNameAndTryFanfare
 	goto_if_eq VAR_0x8007, TRUE, EventScript_PickUpHiddenItem
-	goto_if_eq VAR_0x8007, FALSE, EventScript_NoRoomForHiddenItem
+	goto_if_eq VAR_0x8007, FALSE, EventScript_FacilityTryHiddenItemToPC
+	end
+
+@ The Facility: hidden item with a full Bag - send non-key items to the PC.
+EventScript_FacilityTryHiddenItemToPC::
+	checkitemtype VAR_0x8005
+	goto_if_eq VAR_RESULT, POCKET_KEY_ITEMS, EventScript_NoRoomForHiddenItem
+	addpcitem VAR_0x8005, VAR_0x8009
+	goto_if_eq VAR_RESULT, FALSE, EventScript_NoRoomForHiddenItem
+	bufferitemnameplural STR_VAR_2, VAR_0x8005, 1
+	playfanfare MUS_OBTAIN_ITEM
+	message gText_PlayerFoundOneItem
+	waitfanfare
+	waitmessage
+	msgbox Text_FacilityBagFullSentToPC, MSGBOX_DEFAULT
+	callnative Script_ClearDowsingColor
+	special SetHiddenItemFlag
+	callnative Script_UpdateDowseState
+	releaseall
 	end
 
 EventScript_PickUpHiddenItem::

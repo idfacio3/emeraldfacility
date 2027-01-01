@@ -90,8 +90,8 @@
 #define FLAG_ITEM_FACILITY_VS_SEEKER  0x44 // VS Seeker item ball in the entrance
 #define FLAG_UNUSED_0x045    0x45 // Unused Flag
 #define FLAG_ITEM_FACILITY_EXP_SHARE  0x46 // Exp. Share item ball
-#define FLAG_UNUSED_0x047    0x47 // Unused Flag
-#define FLAG_UNUSED_0x048    0x48 // Unused Flag
+#define FLAG_FACILITY_BOOST_PASS_ON  0x47 // Boost Pass switched on: badge stat boosts apply
+#define FLAG_ITEM_FACILITY_BOOST_PASS  0x48 // Boost Pass item ball
 #define FLAG_UNUSED_0x049    0x49 // Unused Flag
 #define FLAG_UNUSED_0x04A    0x4A // Unused Flag
 #define FLAG_UNUSED_0x04B    0x4B // Unused Flag

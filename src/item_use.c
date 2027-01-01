@@ -272,6 +272,30 @@ void ItemUseOutOfBattle_ExpShare(u8 taskId)
 #endif
 }
 
+// The Facility: Boost Pass toggles the Gen 3-style badge stat boosts (FLAG_FACILITY_BOOST_PASS_ON).
+static const u8 sText_BoostPassOn[] = _("The Boost Pass has been turned on.\nBadges now boost your Pokémon's stats.{PAUSE_UNTIL_PRESS}");
+static const u8 sText_BoostPassOff[] = _("The Boost Pass has been turned off.\nBadges no longer boost stats.{PAUSE_UNTIL_PRESS}");
+
+void ItemUseOutOfBattle_BoostPass(u8 taskId)
+{
+    const u8 *text;
+    if (FlagGet(FLAG_FACILITY_BOOST_PASS_ON))
+    {
+        PlaySE(SE_PC_OFF);
+        text = sText_BoostPassOff;
+    }
+    else
+    {
+        PlaySE(SE_EXP_MAX);
+        text = sText_BoostPassOn;
+    }
+    FlagToggle(FLAG_FACILITY_BOOST_PASS_ON);
+    if (!gTasks[taskId].data[2]) // to account for pressing select in the overworld
+        DisplayItemMessageOnField(taskId, text, Task_CloseCantUseKeyItemMessage);
+    else
+        DisplayItemMessage(taskId, FONT_NORMAL, text, CloseItemMessage);
+}
+
 void ItemUseOutOfBattle_Bike(u8 taskId)
 {
     s16 *data = gTasks[taskId].data;

@@ -4924,6 +4924,22 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_RelicGold,
     },
 
+    [ITEM_BOOST_PASS] =
+    {
+        .name = ITEM_NAME("Boost Pass"),
+        .price = 0,
+        .importance = 1,
+        .description = COMPOUND_STRING(
+            "Turns badge stat\n"
+            "boosts on or off\n"
+            "in battle."),
+        .pocket = POCKET_KEY_ITEMS,
+        .type = ITEM_USE_FIELD,
+        .fieldUseFunc = ItemUseOutOfBattle_BoostPass,
+        .iconPic = gItemIcon_RainbowPass,
+        .iconPalette = gItemIconPalette_RainbowPass,
+    },
+
 // Nectars
 
     [ITEM_RED_NECTAR] =

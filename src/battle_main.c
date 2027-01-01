@@ -127,6 +127,7 @@ static void HandleEndTurn_ContinueBattle(void);
 static void HandleEndTurn_BattleWon(void);
 static void HandleEndTurn_BattleLost(void);
 static void HandleEndTurn_RanFromBattle(void);
+static EWRAM_DATA bool8 sFacilityQuickRun = FALSE; // The Facility: quick run from wild battles
 static void HandleEndTurn_MonFled(void);
 static void HandleEndTurn_FinishBattle(void);
 static u32 GeneratePartyHash(const struct Trainer *trainer, u32 i);
@@ -3719,6 +3720,8 @@ static void DoBattleIntro(void)
     case BATTLE_INTRO_STATE_WAIT_FOR_INTRO_TEXT:
         if (!IsBattlerMarkedForControllerExec(GetBattlerAtPosition(B_POSITION_PLAYER_LEFT)))
         {
+            // The Facility: holding Right as the wild Pokemon appears runs right away.
+            sFacilityQuickRun = (!(gBattleTypeFlags & BATTLE_TYPE_TRAINER) && JOY_HELD(DPAD_RIGHT));
             if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
             {
                 gBattleStruct->eventState.battleIntro++;
@@ -3866,6 +3869,19 @@ static void DoBattleIntro(void)
             }
             STARTING_STATUS_DEFINITIONS(UNPACK_STARTING_STATUS_TO_BATTLE);
             gBattleMainFunc = TryDoEventsBeforeFirstTurn;
+
+            // The Facility: quick run (Right held during the wild intro), if running is allowed.
+            if (sFacilityQuickRun)
+            {
+                enum BattlerId player = GetBattlerAtPosition(B_POSITION_PLAYER_LEFT);
+                sFacilityQuickRun = FALSE;
+                if (gBattleTypeFlags & BATTLE_TYPE_SAFARI || IsRunningFromBattleImpossible(player) == BATTLE_RUN_SUCCESS)
+                {
+                    gBattlerAttacker = player;
+                    gBattleOutcome = B_OUTCOME_RAN;
+                    gBattleMainFunc = HandleEndTurn_RanFromBattle;
+                }
+            }
         }
         break;
     }

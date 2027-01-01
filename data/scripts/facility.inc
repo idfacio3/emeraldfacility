@@ -13,3 +13,7 @@ Text_FacilityRentalReturned::
 	.string "Your rental {STR_VAR_1} has finished its\n"
 	.string "10 battles and returned to the\l"
 	.string "Rental Bot. Thanks for renting!$"
+
+Text_FacilityBagFullSentToPC::
+	.string "The Bag is full, so {STR_VAR_2}\n"
+	.string "was sent to the PC.$"

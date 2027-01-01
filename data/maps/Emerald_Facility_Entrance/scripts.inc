@@ -561,6 +561,16 @@ Emerald_Facility_EventScript_ExpShare::
 	return
 
 
+Emerald_Facility_EventScript_BoostPass::
+# 319 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	finditem ITEM_BOOST_PASS
+# 320 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	setflag FLAG_FACILITY_BOOST_PASS_ON
+# 321 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	msgbox Emerald_Facility_EventScript_BoostPass_Text_0
+	return
+
+
 Emerald_Facility_Entrance_EventScript_StarterCase_Text_0:
 # 16 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "Choose your starter.$"
@@ -754,3 +764,10 @@ Emerald_Facility_EventScript_ExpShare_Text_0:
 # 313 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "The Exp. Share is switched on. Use it\n"
 	.string "from the Bag to turn it off or on.$"
+
+Emerald_Facility_EventScript_BoostPass_Text_0:
+# 321 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	.string "The Boost Pass is switched on: each\n"
+	.string "badge now boosts your Pokémon's stats\l"
+	.string "in battle. Use it from the Bag to turn it\l"
+	.string "off or on.$"

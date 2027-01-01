@@ -24,53 +24,49 @@ Emerald_Facility_EventScript_Nurse::
 # 16 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
 	call Common_EventScript_PkmnCenterNurse
 # 17 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
-	waitmessage
-# 18 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
-	waitbuttonpress
-# 19 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
 	release
 	return
 
 
 Emerald_Facility_EventScript_HubWelcome::
-# 24 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
+# 22 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
 	lockall
-# 25 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
+# 23 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
 	playse SE_PIN
-# 26 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
+# 24 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
 	applymovement LOCALID_FACILITY_HUB_GUIDE, Common_Movement_ExclamationMark
-# 27 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
+# 25 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
 	waitmovement 0
-# 28 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
+# 26 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
 	msgbox Emerald_Facility_EventScript_HubWelcome_Text_0
-# 29 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
+# 27 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
 	closemessage
-# 30 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
+# 28 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
 	setvar VAR_FACILITY_HUB_WELCOME_STATE, 1
-# 31 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
+# 29 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
 	releaseall
 	return
 
 
 Emerald_Facility_EventScript_Directions::
-# 35 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
+# 33 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
 	lock
-# 36 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
+# 34 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
 	faceplayer
-# 37 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
+# 35 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
 	msgbox Emerald_Facility_EventScript_Directions_Text_0
-# 38 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
+# 36 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
 	release
 	return
 
 
 Emerald_Facility_EventScript_HubWelcome_Text_0:
-# 28 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
+# 26 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
 	.string "Welcome to the Facility hub! Talk to me\n"
 	.string "any time you need directions.$"
 
 Emerald_Facility_EventScript_Directions_Text_0:
-# 37 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
+# 35 "data/maps/Emerald_Facility_Main_Hub/scripts.pory"
 	.string "Lost? Just follow the colored tiles!\p"
 	.string "Green tiles lead to the Safari Zone,\n"
 	.string "where you can catch Pokémon.\p"
