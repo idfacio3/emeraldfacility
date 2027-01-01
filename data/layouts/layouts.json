@@ -9360,8 +9360,8 @@
     {
       "id": "LAYOUT_EMERALD_FACILITY_SHOPPING",
       "name": "Emerald_Facility_Shopping_Layout",
-      "width": 20,
-      "height": 20,
+      "width": 19,
+      "height": 13,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Shop",
       "border_filepath": "data/layouts/Emerald_Facility_Shopping/border.bin",
@@ -9537,6 +9537,37 @@
       "secondary_tileset": "gTileset_BrendansMaysHouse",
       "border_filepath": "data/layouts/Emerald_Facility_Gym1_Floor1/border.bin",
       "blockdata_filepath": "data/layouts/Emerald_Facility_Gym1_Floor1/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_EMERALD_FACILITY_SHOPPING_HIDDEN",
+      "name": "Emerald_Facility_Shopping_Hidden_Layout",
+      "width": 5,
+      "height": 28,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/Emerald_Facility_Shopping_Hidden/border.bin",
+      "blockdata_filepath": "data/layouts/Emerald_Facility_Shopping_Hidden/map.bin"
+    },
+    {
+      "id": "LAYOUT_EMERALD_FACILITY_SHOPPING_HIDDEN1",
+      "name": "Emerald_Facility_Shopping_Hidden1_Layout",
+      "width": 10,
+      "height": 10,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/Emerald_Facility_Shopping_Hidden1/border.bin",
+      "blockdata_filepath": "data/layouts/Emerald_Facility_Shopping_Hidden1/map.bin"
+    },
+    {
+      "id": "LAYOUT_EMERALD_FACILITY_SHOPPING_2",
+      "name": "Emerald_Facility_Shopping_2_Layout",
+      "width": 19,
+      "height": 13,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Shop",
+      "border_filepath": "data/layouts/Emerald_Facility_Shopping_2/border.bin",
+      "blockdata_filepath": "data/layouts/Emerald_Facility_Shopping_2/map.bin",
       "layout_version": "emerald"
     }
   ]

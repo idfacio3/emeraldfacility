@@ -1,5 +1,6 @@
 {
   "group_order": [
+    "gMapGroup_EmeraldFacility",
     "gMapGroup_TownsAndRoutes",
     "gMapGroup_IndoorLittleroot",
     "gMapGroup_IndoorOldale",
@@ -74,8 +75,32 @@
     "gMapGroup_IndoorFiveIslandRoute_Frlg",
     "gMapGroup_IndoorTwoIslandRoute_Frlg",
     "gMapGroup_IndoorSixIslandRoute_Frlg",
-    "gMapGroup_IndoorSevenIslandRoute_Frlg",
-    "gMapGroup_EmeraldFacility"
+    "gMapGroup_IndoorSevenIslandRoute_Frlg"
+  ],
+  "gMapGroup_EmeraldFacility": [
+    "Emerald_Facility_Entrance",
+    "Emerald_Facility_Main_Hub",
+    "Emerald_Facility_SafariZoneEntrance",
+    "Emerald_Facility_Shopping",
+    "Emerald_Facility_Shopping_2",
+    "Emerald_Facility_Shopping_Hidden",
+    "Emerald_Facility_Shopping_Hidden1",
+    "Emerald_Facility_Trainer_Hub",
+    "Emerald_Facility_Classroom",
+    "Emerald_Facility_Dorms",
+    "Emerald_Facility_Canteen",
+    "Emerald_Facility_HoF1",
+    "Emerald_Facility_HoF2",
+    "Emerald_Facility_HoF3",
+    "Emerald_Facility_HoF4",
+    "Emerald_Facility_GymEntrance",
+    "Emerald_Facility_Gym1_Route",
+    "Emerald_Facility_Gym1_Floor1",
+    "Emerald_Facility_Gym1_Floor2",
+    "DoNotUse_OldEmeraldFacilityHub",
+    "DoNotUse_EmeraldFacilityElevator",
+    "DoNotUse_Floor_2",
+    "DoNotUse_DarkRoom"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",
@@ -1161,27 +1186,5 @@
   ],
   "gMapGroup_IndoorSevenIslandRoute_Frlg": [
     "SevenIsland_SevaultCanyon_House_Frlg"
-  ],
-  "gMapGroup_EmeraldFacility": [
-    "Emerald_Facility_Entrance",
-    "Emerald_Facility_Main_Hub",
-    "Emerald_Facility_Trainer_Hub",
-    "Emerald_Facility_Classroom",
-    "Emerald_Facility_Dorms",
-    "Emerald_Facility_Canteen",
-    "Emerald_Facility_Shopping",
-    "Emerald_Facility_SafariZoneEntrance",
-    "Emerald_Facility_HoF1",
-    "Emerald_Facility_HoF2",
-    "Emerald_Facility_HoF3",
-    "Emerald_Facility_HoF4",
-    "Emerald_Facility_GymEntrance",
-    "Emerald_Facility_Gym1_Route",
-    "Emerald_Facility_Gym1_Floor1",
-    "Emerald_Facility_Gym1_Floor2",
-    "DoNotUse_OldEmeraldFacilityHub",
-    "DoNotUse_EmeraldFacilityElevator",
-    "DoNotUse_Floor_2",
-    "DoNotUse_DarkRoom"
   ]
 }
