@@ -88,13 +88,13 @@
 #define FLAG_FACILITY_SAFARI_FREE_VISIT  0x42 // current Safari visit is a free (pre-badge 7) visit using bag Safari Balls
 #define FLAG_FACILITY_VS_SEEKER_CHARGING  0x43 // VS Seeker charging state
 #define FLAG_ITEM_FACILITY_VS_SEEKER  0x44 // VS Seeker item ball in the entrance
-#define FLAG_UNUSED_0x045    0x45 // Unused Flag
+#define FLAG_FACILITY_FREEZER_UNLOCKED  0x45 // Shopping floor 1 freezer unlocked with the Freezer Key
 #define FLAG_ITEM_FACILITY_EXP_SHARE  0x46 // Exp. Share item ball
 #define FLAG_FACILITY_BOOST_PASS_ON  0x47 // Boost Pass switched on: badge stat boosts apply
 #define FLAG_ITEM_FACILITY_BOOST_PASS  0x48 // Boost Pass item ball
-#define FLAG_UNUSED_0x049    0x49 // Unused Flag
-#define FLAG_UNUSED_0x04A    0x4A // Unused Flag
-#define FLAG_UNUSED_0x04B    0x4B // Unused Flag
+#define FLAG_FACILITY_FOONGUS_SHOP_MET  0x49 // Met the Foongus bot in his hidden candy shop
+#define FLAG_HIDE_FACILITY_CANDY_VENDOR  0x4A // Shopping floor 1 ob7 candy vendor hidden (until badge 8)
+#define FLAG_HIDE_FACILITY_STAFF_BOT  0x4B // Staff-door shopkeeper bot hidden (shown only for its warning)
 #define FLAG_UNUSED_0x04C    0x4C // Unused Flag
 #define FLAG_UNUSED_0x04D    0x4D // Unused Flag
 #define FLAG_UNUSED_0x04E    0x4E // Unused Flag
@@ -666,7 +666,7 @@
 
 #define FLAG_UNUSED_0x264  0x264 // Unused Flag
 #define FLAG_HIDDEN_ITEM_FACILITY_ENTRANCE_SECRET_KEY    0x265 // The Facility: hidden Secret Key in the entrance
-#define FLAG_UNUSED_0x266  0x266 // Unused Flag
+#define FLAG_HIDDEN_ITEM_FACILITY_OFFICE_FREEZER_KEY  0x266 // The Facility: hidden Freezer Key in the staff office
 #define FLAG_UNUSED_0x267  0x267 // Unused Flag
 #define FLAG_UNUSED_0x268  0x268 // Unused Flag
 #define FLAG_UNUSED_0x269  0x269 // Unused Flag

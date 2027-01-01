@@ -648,3 +648,10 @@ gSpecials::
 	def_special FacilityRentalTryGive
 	def_special FacilityRandomStarter
 	def_special FacilityGiveGiftMon
+	def_special FacilityVendingPrepare
+	def_special FacilityVendingGive
+	def_special FacilityPartyHasFoongus
+	def_special FacilityTeraShardCheck
+	def_special FacilityTeraShardMark
+	def_special FacilityTeraBulkSnapshot
+	def_special FacilityTeraBulkBonus

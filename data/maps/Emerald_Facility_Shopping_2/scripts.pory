@@ -1,9 +1,498 @@
-mapscripts Emerald_Facility_Shopping_2_MapScripts {}
+// ---------------------------------------------------------------------------
+// The Facility: Shopping floor 2.
+//   ob1 Evolution Stones  - badge 2
+//   ob2 Regional Stones   - badge 2 (Oddity/Past/Future Stones added at badge 4)
+//   ob3 Type Boosters     - badge 2
+//   ob4 Tera Shards       - badge 3 (one per type, six total until badge 6; then bulk + bonus)
+//   ob5 Evolution Items   - badge 4
+//   ob6 Staff bot         - shown only for the staff-door warning (flag FLAG_HIDE_FACILITY_STAFF_BOT)
+//   sign 0                - floor directory
+//   signs 2-4             - Forme Items rack (badge 4)
+//   signs 9-11            - Drives & Memories rack (badge 4)
+//   signs 12-14           - Plates rack (badge 4)
+//   signs 15-17           - Orbs & Relics rack (badge 4)
+//   staff door trigger    - coord event, VAR_FACILITY_STAFF_DOOR = 0
+// ---------------------------------------------------------------------------
 
-// Placeholder until these stores are assigned.
+mapscripts Emerald_Facility_Shopping_2_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION {
+        setflag(FLAG_HIDE_FACILITY_STAFF_BOT)
+    }
+}
+
+// Placeholder for any counter not assigned yet.
 script Emerald_Facility_Shopping_2_EventScript_ClosedCounter {
     lock
     faceplayer
     msgbox(format("Sorry, this counter isn't open yet."))
     release
+}
+
+// sign 0: floor directory (lists everything, open or not).
+script Emerald_Facility_Shopping_2_EventScript_Directory {
+    lockall
+    msgbox(format("SHOPPING 2F DIRECTORY\nEvolution Stones / Regional Stones / Type Boosters"))
+    msgbox(format("Tera Shards / Evolution Items"))
+    msgbox(format("Racks: Forme Items / Drives & Memories / Arceus Plates / Orbs & Relics"))
+    releaseall
+}
+
+script Emerald_Facility_Shopping_2_EventScript_StoneShop {
+    lock
+    faceplayer
+    if (!flag(FLAG_BADGE02_GET)) {
+        msgbox(format("Sorry, the Stone Shop is only open to trainers with at least two badges."))
+        release
+        end
+    }
+    msgbox(format("Welcome to the Stone Shop! Evolution stones of every kind."))
+    pokemart(Emerald_Facility_Shopping_2_Mart_Stones)
+    msgbox(gText_PleaseComeAgain)
+    release
+}
+
+mart Emerald_Facility_Shopping_2_Mart_Stones {
+    ITEM_FIRE_STONE
+    ITEM_WATER_STONE
+    ITEM_THUNDER_STONE
+    ITEM_LEAF_STONE
+    ITEM_ICE_STONE
+    ITEM_SUN_STONE
+    ITEM_MOON_STONE
+    ITEM_SHINY_STONE
+    ITEM_DUSK_STONE
+    ITEM_DAWN_STONE
+    ITEM_OVAL_STONE
+}
+
+script Emerald_Facility_Shopping_2_EventScript_RegionalStoneShop {
+    lock
+    faceplayer
+    if (!flag(FLAG_BADGE02_GET)) {
+        msgbox(format("Sorry, the Regional Stone Shop is only open to trainers with at least two badges."))
+        release
+        end
+    }
+    if (flag(FLAG_BADGE04_GET)) {
+        msgbox(format("Welcome! Regional Stones, plus our rarest stock: the Oddity, Past and Future Stones."))
+        pokemart(Emerald_Facility_Shopping_2_Mart_RegionalStonesFull)
+    } else {
+        msgbox(format("Welcome! Regional Stones bring out a Pokémon's forms from other regions."))
+        pokemart(Emerald_Facility_Shopping_2_Mart_RegionalStones)
+    }
+    msgbox(gText_PleaseComeAgain)
+    release
+}
+
+mart Emerald_Facility_Shopping_2_Mart_RegionalStones {
+    ITEM_ALOLA_STONE
+    ITEM_KANTO_STONE
+    ITEM_JOHTO_STONE
+    ITEM_HOENN_STONE
+    ITEM_SINNOH_STONE
+    ITEM_UNOVA_STONE
+    ITEM_KALOS_STONE
+    ITEM_GALAR_STONE
+    ITEM_HISUI_STONE
+    ITEM_PALDEA_STONE
+}
+
+mart Emerald_Facility_Shopping_2_Mart_RegionalStonesFull {
+    ITEM_ALOLA_STONE
+    ITEM_KANTO_STONE
+    ITEM_JOHTO_STONE
+    ITEM_HOENN_STONE
+    ITEM_SINNOH_STONE
+    ITEM_UNOVA_STONE
+    ITEM_KALOS_STONE
+    ITEM_GALAR_STONE
+    ITEM_HISUI_STONE
+    ITEM_PALDEA_STONE
+    ITEM_ODDITY_STONE
+    ITEM_PAST_STONE
+    ITEM_FUTURE_STONE
+}
+
+script Emerald_Facility_Shopping_2_EventScript_TypeBoosterShop {
+    lock
+    faceplayer
+    if (!flag(FLAG_BADGE02_GET)) {
+        msgbox(format("Sorry, the Type Booster shop is only open to trainers with at least two badges."))
+        release
+        end
+    }
+    msgbox(format("Welcome! Hold items that power up moves of one type."))
+    pokemart(Emerald_Facility_Shopping_2_Mart_TypeBoosters)
+    msgbox(gText_PleaseComeAgain)
+    release
+}
+
+mart Emerald_Facility_Shopping_2_Mart_TypeBoosters {
+    ITEM_SILK_SCARF
+    ITEM_CHARCOAL
+    ITEM_MYSTIC_WATER
+    ITEM_MAGNET
+    ITEM_MIRACLE_SEED
+    ITEM_NEVER_MELT_ICE
+    ITEM_BLACK_BELT
+    ITEM_POISON_BARB
+    ITEM_SOFT_SAND
+    ITEM_SHARP_BEAK
+    ITEM_TWISTED_SPOON
+    ITEM_SILVER_POWDER
+    ITEM_HARD_STONE
+    ITEM_SPELL_TAG
+    ITEM_DRAGON_FANG
+    ITEM_BLACK_GLASSES
+    ITEM_METAL_COAT
+    ITEM_FAIRY_FEATHER
+}
+
+// ob4: Tera Shards. Use a shard on a Pokémon to change its Tera Type.
+// Badge 3-5: one of each type, six total. Badge 6+: bulk, 1 free random shard per 5 bought.
+script Emerald_Facility_Shopping_2_EventScript_TeraShop {
+    lock
+    faceplayer
+    if (!flag(FLAG_BADGE03_GET)) {
+        msgbox(format("Sorry, the Tera Shard counter is only open to trainers with at least three badges."))
+        release
+        end
+    }
+    if (flag(FLAG_BADGE06_GET)) {
+        msgbox(format("Welcome! Tera Shards in bulk. For every 5 you buy, I'll add a free shard of a random type!"))
+        special(FacilityTeraBulkSnapshot)
+        pokemart(Emerald_Facility_Shopping_2_Mart_TeraBulk)
+        special(FacilityTeraBulkBonus)
+        if (var(VAR_0x8005) == 1) {
+            playfanfare(MUS_OBTAIN_ITEM)
+            msgbox(format("Bulk bonus! Here's a free Tera Shard of a random type. I put it in your bag."))
+            waitfanfare
+        } elif (var(VAR_0x8005) > 1) {
+            buffernumberstring(STR_VAR_1, VAR_0x8005)
+            playfanfare(MUS_OBTAIN_ITEM)
+            msgbox(format("Bulk bonus! Here are {STR_VAR_1} free Tera Shards of random types. I put them in your bag."))
+            waitfanfare
+        }
+        buffernumberstring(STR_VAR_1, VAR_0x8006)
+        msgbox(format("Buy {STR_VAR_1} more and your next free shard is on the house!"))
+        release
+        end
+    }
+    setvar(VAR_0x8004, 0)
+    special(FacilityTeraShardCheck)
+    if (var(VAR_0x8005) >= 6) {
+        msgbox(format("You've bought all six shards I can spare. Supplies open up once you have six badges!"))
+        release
+        end
+    }
+    setvar(VAR_0x8007, 6)
+    subvar(VAR_0x8007, VAR_0x8005)
+    buffernumberstring(STR_VAR_1, VAR_0x8007)
+    msgbox(format("Tera Shards change a Pokémon's Tera Type. Supplies are short: one of each type, six in all, until you have six badges."))
+    message(format("You can buy {STR_VAR_1} more. ¥2000 each. Which type?"))
+    waitmessage
+    dynmultipush("Normal", 0)
+    dynmultipush("Fire", 1)
+    dynmultipush("Water", 2)
+    dynmultipush("Electric", 3)
+    dynmultipush("Grass", 4)
+    dynmultipush("Ice", 5)
+    dynmultipush("Fighting", 6)
+    dynmultipush("Poison", 7)
+    dynmultipush("Ground", 8)
+    dynmultipush("Flying", 9)
+    dynmultipush("Psychic", 10)
+    dynmultipush("Bug", 11)
+    dynmultipush("Rock", 12)
+    dynmultipush("Ghost", 13)
+    dynmultipush("Dragon", 14)
+    dynmultipush("Dark", 15)
+    dynmultipush("Steel", 16)
+    dynmultipush("Fairy", 17)
+    dynmultipush("Cancel", 18)
+    dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    if (var(VAR_RESULT) >= 18) {
+        msgbox(gText_PleaseComeAgain)
+        release
+        end
+    }
+    copyvar(VAR_0x8004, VAR_RESULT)
+    special(FacilityTeraShardCheck)
+    if (var(VAR_RESULT) == 1) {
+        msgbox(format("You already bought a shard of that type. Only one of each until you have six badges!"))
+        release
+        end
+    }
+    bufferitemname(STR_VAR_1, VAR_0x8006)
+    msgbox(format("One {STR_VAR_1} for ¥2000?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(gText_PleaseComeAgain)
+        release
+        end
+    }
+    checkmoney(2000)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox(format("You don't have enough money."))
+        release
+        end
+    }
+    checkitemspace(VAR_0x8006, 1)
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox(format("Your bag is full."))
+        release
+        end
+    }
+    removemoney(2000)
+    additem(VAR_0x8006, 1)
+    special(FacilityTeraShardMark)
+    playse(SE_SHOP)
+    waitse
+    msgbox(format("Here's your {STR_VAR_1}! Use it on a Pokémon from your bag to change its Tera Type."))
+    release
+}
+
+mart Emerald_Facility_Shopping_2_Mart_TeraBulk {
+    ITEM_NORMAL_TERA_SHARD
+    ITEM_FIRE_TERA_SHARD
+    ITEM_WATER_TERA_SHARD
+    ITEM_ELECTRIC_TERA_SHARD
+    ITEM_GRASS_TERA_SHARD
+    ITEM_ICE_TERA_SHARD
+    ITEM_FIGHTING_TERA_SHARD
+    ITEM_POISON_TERA_SHARD
+    ITEM_GROUND_TERA_SHARD
+    ITEM_FLYING_TERA_SHARD
+    ITEM_PSYCHIC_TERA_SHARD
+    ITEM_BUG_TERA_SHARD
+    ITEM_ROCK_TERA_SHARD
+    ITEM_GHOST_TERA_SHARD
+    ITEM_DRAGON_TERA_SHARD
+    ITEM_DARK_TERA_SHARD
+    ITEM_STEEL_TERA_SHARD
+    ITEM_FAIRY_TERA_SHARD
+}
+
+script Emerald_Facility_Shopping_2_EventScript_EvoItemShop {
+    lock
+    faceplayer
+    if (!flag(FLAG_BADGE04_GET)) {
+        msgbox(format("Sorry, the Evolution Item shop is only open to trainers with at least four badges."))
+        release
+        end
+    }
+    msgbox(format("Welcome! Everything a Pokémon might need to evolve."))
+    pokemart(Emerald_Facility_Shopping_2_Mart_EvoItems)
+    msgbox(gText_PleaseComeAgain)
+    release
+}
+
+mart Emerald_Facility_Shopping_2_Mart_EvoItems {
+    ITEM_PROTECTOR
+    ITEM_ELECTIRIZER
+    ITEM_MAGMARIZER
+    ITEM_UPGRADE
+    ITEM_DUBIOUS_DISC
+    ITEM_REAPER_CLOTH
+    ITEM_PRISM_SCALE
+    ITEM_RAZOR_CLAW
+    ITEM_RAZOR_FANG
+    ITEM_BLACK_AUGURITE
+    ITEM_LINKING_CORD
+    ITEM_PEAT_BLOCK
+    ITEM_GALARICA_CUFF
+    ITEM_GALARICA_WREATH
+    ITEM_SWEET_APPLE
+    ITEM_TART_APPLE
+    ITEM_SYRUPY_APPLE
+    ITEM_CRACKED_POT
+    ITEM_CHIPPED_POT
+    ITEM_UNREMARKABLE_TEACUP
+    ITEM_MASTERPIECE_TEACUP
+    ITEM_WHIPPED_DREAM
+    ITEM_SACHET
+    ITEM_STRAWBERRY_SWEET
+    ITEM_LOVE_SWEET
+    ITEM_BERRY_SWEET
+    ITEM_CLOVER_SWEET
+    ITEM_FLOWER_SWEET
+    ITEM_STAR_SWEET
+    ITEM_RIBBON_SWEET
+    ITEM_KINGS_ROCK
+    ITEM_METAL_COAT
+    ITEM_DRAGON_SCALE
+    ITEM_DEEP_SEA_TOOTH
+    ITEM_DEEP_SEA_SCALE
+    ITEM_AUSPICIOUS_ARMOR
+    ITEM_MALICIOUS_ARMOR
+    ITEM_METAL_ALLOY
+    ITEM_SCROLL_OF_DARKNESS
+    ITEM_SCROLL_OF_WATERS
+}
+
+script Emerald_Facility_Shopping_2_EventScript_FormeRack {
+    lockall
+    if (!flag(FLAG_BADGE04_GET)) {
+        msgbox(format("A rack of special items that change Pokémon Formes. It's roped off.\pA tag says: “Available to trainers with 4 or more badges.”"))
+        releaseall
+        end
+    }
+    msgbox(format("A rack of special items that change Pokémon Formes. Take a look?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        releaseall
+        end
+    }
+    pokemart(Emerald_Facility_Shopping_2_Mart_FormeItems)
+    releaseall
+}
+
+mart Emerald_Facility_Shopping_2_Mart_FormeItems {
+    ITEM_ROTOM_CATALOG
+    ITEM_GRACIDEA
+    ITEM_REVEAL_GLASS
+    ITEM_DNA_SPLICERS
+    ITEM_ZYGARDE_CUBE
+    ITEM_PRISON_BOTTLE
+    ITEM_N_SOLARIZER
+    ITEM_N_LUNARIZER
+    ITEM_REINS_OF_UNITY
+}
+
+script Emerald_Facility_Shopping_2_EventScript_DriveMemoryRack {
+    lockall
+    if (!flag(FLAG_BADGE04_GET)) {
+        msgbox(format("A rack of Genesect Drives and Silvally Memories. It's roped off.\pA tag says: “Available to trainers with 4 or more badges.”"))
+        releaseall
+        end
+    }
+    msgbox(format("A rack of Genesect Drives and Silvally Memories. Take a look?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        releaseall
+        end
+    }
+    pokemart(Emerald_Facility_Shopping_2_Mart_DrivesMemories)
+    releaseall
+}
+
+mart Emerald_Facility_Shopping_2_Mart_DrivesMemories {
+    ITEM_BURN_DRIVE
+    ITEM_CHILL_DRIVE
+    ITEM_DOUSE_DRIVE
+    ITEM_SHOCK_DRIVE
+    ITEM_FIRE_MEMORY
+    ITEM_WATER_MEMORY
+    ITEM_ELECTRIC_MEMORY
+    ITEM_GRASS_MEMORY
+    ITEM_ICE_MEMORY
+    ITEM_FIGHTING_MEMORY
+    ITEM_POISON_MEMORY
+    ITEM_GROUND_MEMORY
+    ITEM_FLYING_MEMORY
+    ITEM_PSYCHIC_MEMORY
+    ITEM_BUG_MEMORY
+    ITEM_ROCK_MEMORY
+    ITEM_GHOST_MEMORY
+    ITEM_DRAGON_MEMORY
+    ITEM_DARK_MEMORY
+    ITEM_STEEL_MEMORY
+    ITEM_FAIRY_MEMORY
+}
+
+script Emerald_Facility_Shopping_2_EventScript_PlateRack {
+    lockall
+    if (!flag(FLAG_BADGE04_GET)) {
+        msgbox(format("A rack of Arceus Plates. It's roped off.\pA tag says: “Available to trainers with 4 or more badges.”"))
+        releaseall
+        end
+    }
+    msgbox(format("A rack of Arceus Plates. Take a look?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        releaseall
+        end
+    }
+    pokemart(Emerald_Facility_Shopping_2_Mart_Plates)
+    releaseall
+}
+
+mart Emerald_Facility_Shopping_2_Mart_Plates {
+    ITEM_FLAME_PLATE
+    ITEM_SPLASH_PLATE
+    ITEM_ZAP_PLATE
+    ITEM_MEADOW_PLATE
+    ITEM_ICICLE_PLATE
+    ITEM_FIST_PLATE
+    ITEM_TOXIC_PLATE
+    ITEM_EARTH_PLATE
+    ITEM_SKY_PLATE
+    ITEM_MIND_PLATE
+    ITEM_INSECT_PLATE
+    ITEM_STONE_PLATE
+    ITEM_SPOOKY_PLATE
+    ITEM_DRACO_PLATE
+    ITEM_DREAD_PLATE
+    ITEM_IRON_PLATE
+    ITEM_PIXIE_PLATE
+}
+
+script Emerald_Facility_Shopping_2_EventScript_OrbRack {
+    lockall
+    if (!flag(FLAG_BADGE04_GET)) {
+        msgbox(format("A rack of legendary orbs and relics. It's roped off.\pA tag says: “Available to trainers with 4 or more badges.”"))
+        releaseall
+        end
+    }
+    msgbox(format("A rack of legendary orbs and relics. Take a look?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        releaseall
+        end
+    }
+    pokemart(Emerald_Facility_Shopping_2_Mart_OrbsRelics)
+    releaseall
+}
+
+mart Emerald_Facility_Shopping_2_Mart_OrbsRelics {
+    ITEM_ADAMANT_CRYSTAL
+    ITEM_LUSTROUS_GLOBE
+    ITEM_GRISEOUS_CORE
+    ITEM_ADAMANT_ORB
+    ITEM_LUSTROUS_ORB
+    ITEM_GRISEOUS_ORB
+    ITEM_RED_ORB
+    ITEM_BLUE_ORB
+    ITEM_METEORITE
+    ITEM_RUSTED_SWORD
+    ITEM_RUSTED_SHIELD
+    ITEM_WELLSPRING_MASK
+    ITEM_HEARTHFLAME_MASK
+    ITEM_CORNERSTONE_MASK
+    ITEM_RED_NECTAR
+    ITEM_YELLOW_NECTAR
+    ITEM_PINK_NECTAR
+    ITEM_PURPLE_NECTAR
+}
+
+// Staff door: coord trigger on the tile in front of the employee door
+// (var VAR_FACILITY_STAFF_DOOR, value 0). The first time, the staff bot (ob6)
+// pops out, warns the player and the player steps back. After that the
+// trigger is off and the door works normally.
+script Emerald_Facility_Shopping_2_EventScript_StaffDoorWarning {
+    lockall
+    clearflag(FLAG_HIDE_FACILITY_STAFF_BOT)
+    addobject(6)
+    playse(SE_PIN)
+    applymovement(6, Common_Movement_ExclamationMark)
+    waitmovement(0)
+    msgbox(format("SHOPKEEPER BOT: That area is for Facility staff only. Please do not enter.\pI will now return to my duties."))
+    closemessage
+    removeobject(6)
+    setflag(FLAG_HIDE_FACILITY_STAFF_BOT)
+    applymovement(OBJ_EVENT_ID_PLAYER, Emerald_Facility_Shopping_2_Movement_StepBack)
+    waitmovement(0)
+    setvar(VAR_FACILITY_STAFF_DOOR, 1)
+    releaseall
+}
+
+movement Emerald_Facility_Shopping_2_Movement_StepBack {
+    lock_facing_direction
+    walk_down
+    unlock_facing_direction
 }

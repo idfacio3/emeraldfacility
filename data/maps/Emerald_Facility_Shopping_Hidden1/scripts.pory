@@ -1,9 +1,34 @@
+// The Facility: the Foongus bot's secret candy stash, behind the freezer.
+// He sells candies here until badge 8, when the Candy Counter opens on 1F.
+//   ob1 Foongus bot
+
 mapscripts Emerald_Facility_Shopping_Hidden1_MapScripts {}
 
-// Placeholder: this hidden shop's contents haven't been decided yet.
 script Emerald_Facility_Shopping_FoongusCandy {
     lock
     faceplayer
-    msgbox(format("Psst... you found my secret shop. Come back later, I'm still setting up!"))
+    if (flag(FLAG_BADGE08_GET)) {
+        msgbox(format("FOONGUS BOT: The staff opened a real Candy Counter out on 1F. My little secret business is finished!\pThanks for keeping quiet all this time. You're alright, kid."))
+        release
+        end
+    }
+    if (!flag(FLAG_FACILITY_FOONGUS_SHOP_MET)) {
+        playse(SE_PIN)
+        applymovement(1, Common_Movement_ExclamationMark)
+        waitmovement(0)
+        msgbox(format("FOONGUS BOT: Wh-WHAT?! How did you get back here?! Nobody is supposed to open that freezer!"))
+        special(FacilityPartyHasFoongus)
+        if (var(VAR_RESULT) == TRUE) {
+            msgbox(format("...Wait. Is that a Foongus with you? A fellow fungus fan! Okay. Okay. I trust you a little more now."))
+        } else {
+            msgbox(format("...You don't even have a Foongus with you. Hmph. I suppose I'll have to trust you anyway."))
+        }
+        msgbox(format("Look. I've been stashing candies back here. I'll sell them to you, as long as you keep this hideout a secret. Deal?"))
+        setflag(FLAG_FACILITY_FOONGUS_SHOP_MET)
+    } else {
+        msgbox(format("FOONGUS BOT: Shh! Keep it down. Here for candy?"))
+    }
+    pokemart(Emerald_Facility_Shopping_Mart_Candy)
+    msgbox(format("FOONGUS BOT: Remember: you never saw me."))
     release
 }

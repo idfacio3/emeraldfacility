@@ -1,16 +1,26 @@
 // ---------------------------------------------------------------------------
 // The Facility: Shopping floor 1.
 // Stores unlock by badge count. The concierge (ob5) welcomes the player on
-// their first visit and can list which stores are open.
+// their first visit and lists which stores are open.
 //   ob4 Basic Supplies  - always open
 //   ob3 Specialty Foods - always open
 //   ob2 Gem Shop        - badge 1
 //   ob1 TM Shop 01-50   - badge 1
 //   ob6 TM Shop 51-100  - badge 3
-//   ob7                 - not assigned yet
+//   ob7 Candy Counter   - appears at badge 8 (object flag FLAG_HIDE_FACILITY_CANDY_VENDOR)
+//   sign 16             - floor directory
+//   sign 17             - locked freezer (Freezer Key puzzle, badge 1+)
+//   signs 18/19/20      - vending machines (badge 3): Pikachu / Vivillon / Essentials
 // ---------------------------------------------------------------------------
 
 mapscripts Emerald_Facility_Shopping_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION {
+        if (flag(FLAG_BADGE08_GET)) {
+            clearflag(FLAG_HIDE_FACILITY_CANDY_VENDOR)
+        } else {
+            setflag(FLAG_HIDE_FACILITY_CANDY_VENDOR)
+        }
+    }
     MAP_SCRIPT_ON_FRAME_TABLE [
         VAR_FACILITY_SHOP_STATE, 0: Emerald_Facility_Shopping_EventScript_FirstVisit
     ]
@@ -23,23 +33,12 @@ script Emerald_Facility_Shopping_EventScript_FirstVisit {
     releaseall
 }
 
-// Concierge: lists the stores that are open right now.
+// Concierge: lists the stores that are open right now (both floors).
 script Emerald_Facility_Shopping_EventScript_Concierge {
     lock
     faceplayer
     msgbox(format("CONCIERGE: Welcome back! Here's what's open for you right now:"))
-    msgbox(format("Basic Supplies: Potions and status cures.\nSpecialty Foods: treats from every region."))
-    if (flag(FLAG_BADGE01_GET)) {
-        msgbox(format("Gem Shop: type Gems of every kind.\nTM Shop: TMs 01 to 50."))
-    }
-    if (flag(FLAG_BADGE03_GET)) {
-        msgbox(format("TM Shop: TMs 51 to 100."))
-    }
-    if (!flag(FLAG_BADGE03_GET)) {
-        msgbox(format("More stores open as you earn more badges. Good luck out there!"))
-    } else {
-        msgbox(format("Enjoy your shopping!"))
-    }
+    call(Emerald_Facility_Shopping_EventScript_ConciergeList)
     release
 }
 
@@ -48,19 +47,30 @@ script Emerald_Facility_Shopping_EventScript_Concierge {
 script Emerald_Facility_Shopping_EventScript_ConciergeDesk {
     lockall
     msgbox(format("CONCIERGE: Welcome to the shopping floors! Here's what's open for you right now:"))
-    msgbox(format("Basic Supplies: Potions and status cures.\nSpecialty Foods: treats from every region."))
+    call(Emerald_Facility_Shopping_EventScript_ConciergeList)
+    releaseall
+}
+
+script Emerald_Facility_Shopping_EventScript_ConciergeList {
+    msgbox(format("1F: Basic Supplies for Potions and status cures, and Specialty Foods from every region."))
     if (flag(FLAG_BADGE01_GET)) {
-        msgbox(format("Gem Shop: type Gems of every kind.\nTM Shop: TMs 01 to 50."))
+        msgbox(format("1F: the Gem Shop, and the TM Shop for TMs 01 to 50."))
+    }
+    if (flag(FLAG_BADGE02_GET)) {
+        msgbox(format("2F: Evolution Stones, Regional Stones and Type Boosters."))
     }
     if (flag(FLAG_BADGE03_GET)) {
-        msgbox(format("TM Shop: TMs 51 to 100."))
+        msgbox(format("1F: TMs 51 to 100, and the Pokémon vending machines.\n2F: the Tera Shard counter."))
     }
-    if (!flag(FLAG_BADGE03_GET)) {
-        msgbox(format("More stores open as you earn more badges. Good luck out there!"))
+    if (flag(FLAG_BADGE04_GET)) {
+        msgbox(format("2F: Evolution Items, the special item racks, and more Regional Stones."))
+    }
+    if (flag(FLAG_BADGE08_GET)) {
+        msgbox(format("1F: the Candy Counter. Enjoy your shopping!"))
     } else {
-        msgbox(format("Enjoy your shopping!"))
+        msgbox(format("More stores open as you earn more badges. Good luck out there!"))
     }
-    releaseall
+    return
 }
 
 // ob4: always open.
@@ -278,9 +288,237 @@ mart Emerald_Facility_Shopping_Mart_TM2 {
 }
 
 // ob7: not assigned yet.
+// Kept for any object still pointing at it.
 script Emerald_Facility_Shopping_EventScript_ClosedCounter {
     lock
     faceplayer
     msgbox(format("Sorry, this counter isn't open yet."))
     release
+}
+
+// sign 16: floor directory (lists everything, open or not).
+script Emerald_Facility_Shopping_EventScript_Directory {
+    lockall
+    msgbox(format("SHOPPING 1F DIRECTORY\nBasic Supplies / Specialty Foods / Gem Shop"))
+    msgbox(format("TM Shop: TMs 01-50 / TM Shop: TMs 51-100 / Candy Counter"))
+    msgbox(format("Vending machines: Pikachu Costumes / Vivillon Patterns / Trainer Essentials"))
+    releaseall
+}
+
+// ob7: Candy Counter. Only visible from badge 8 (see ON_TRANSITION).
+script Emerald_Facility_Shopping_EventScript_CandyShop {
+    lock
+    faceplayer
+    msgbox(format("Welcome to the Candy Counter! Rare Candies and Exp. Candies, all in stock."))
+    pokemart(Emerald_Facility_Shopping_Mart_Candy)
+    msgbox(gText_PleaseComeAgain)
+    release
+}
+
+mart Emerald_Facility_Shopping_Mart_Candy {
+    ITEM_RARE_CANDY
+    ITEM_EXP_CANDY_XS
+    ITEM_EXP_CANDY_S
+    ITEM_EXP_CANDY_M
+    ITEM_EXP_CANDY_L
+    ITEM_EXP_CANDY_XL
+}
+
+// sign 17: the locked freezer. Badge 1+ shows the staff note; the Freezer Key
+// (hidden in the staff office) unlocks it for good and leads to the Foongus bot.
+script Emerald_Facility_Shopping_EventScript_Freezer {
+    lockall
+    if (flag(FLAG_FACILITY_FREEZER_UNLOCKED)) {
+        msgbox(format("The freezer door is unlocked. Go inside?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == YES) {
+            goto(Emerald_Facility_Shopping_EventScript_EnterFreezer)
+        }
+        releaseall
+        end
+    }
+    if (!flag(FLAG_BADGE01_GET)) {
+        msgbox(format("It's a big walk-in freezer. Brrr, it's cold!"))
+        releaseall
+        end
+    }
+    msgbox(format("There's a note:\n“Due to continuing issues leaving this door open, maintenance is now locking this freezer.\p“See Shopping staff for more information.”"))
+    checkitem(ITEM_FREEZER_KEY, 1)
+    if (var(VAR_RESULT) == FALSE) {
+        releaseall
+        end
+    }
+    msgbox(format("Use the Freezer Key to unlock it?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        releaseall
+        end
+    }
+    playse(SE_UNLOCK)
+    waitse
+    setflag(FLAG_FACILITY_FREEZER_UNLOCKED)
+    msgbox(format("The freezer door unlocked!"))
+    goto(Emerald_Facility_Shopping_EventScript_EnterFreezer)
+}
+
+// Remember where the player stood so the freezer exit puts them back here.
+script Emerald_Facility_Shopping_EventScript_EnterFreezer {
+    closemessage
+    getplayerxy(VAR_FACILITY_FREEZER_X, VAR_FACILITY_FREEZER_Y)
+    playse(SE_EXIT)
+    warp(MAP_EMERALD_FACILITY_SHOPPING_HIDDEN, 2, 26)
+    waitstate
+    releaseall
+}
+
+// signs 18/19/20: vending machines (badge 3). Pokemon come out at the level of
+// the highest-level Pokemon in the party.
+script Emerald_Facility_Shopping_EventScript_VendingPikachu {
+    lockall
+    call(Emerald_Facility_Shopping_EventScript_VendingCheckOpen)
+    message(format("PIKACHU COSTUME VENDING\nEvery Pikachu is ¥5000. Pick one!"))
+    waitmessage
+    dynmultipush("Cosplay", 0)
+    dynmultipush("Rock Star", 1)
+    dynmultipush("Belle", 2)
+    dynmultipush("Pop Star", 3)
+    dynmultipush("Ph. D.", 4)
+    dynmultipush("Libre", 5)
+    dynmultipush("Original Cap", 6)
+    dynmultipush("Hoenn Cap", 7)
+    dynmultipush("Sinnoh Cap", 8)
+    dynmultipush("Unova Cap", 9)
+    dynmultipush("Kalos Cap", 10)
+    dynmultipush("Alola Cap", 11)
+    dynmultipush("Partner Cap", 12)
+    dynmultipush("World Cap", 13)
+    dynmultipush("Cancel", 14)
+    dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    if (var(VAR_RESULT) >= 14) {
+        closemessage
+        releaseall
+        end
+    }
+    setvar(VAR_0x8004, 0)
+    copyvar(VAR_0x8005, VAR_RESULT)
+    call(Emerald_Facility_Shopping_EventScript_VendingBuy)
+    releaseall
+}
+
+script Emerald_Facility_Shopping_EventScript_VendingVivillon {
+    lockall
+    call(Emerald_Facility_Shopping_EventScript_VendingCheckOpen)
+    message(format("VIVILLON PATTERN VENDING\nEvery Vivillon is ¥5000. Pick one!"))
+    waitmessage
+    dynmultipush("Archipelago", 0)
+    dynmultipush("Continental", 1)
+    dynmultipush("Elegant", 2)
+    dynmultipush("Fancy", 3)
+    dynmultipush("Garden", 4)
+    dynmultipush("High Plains", 5)
+    dynmultipush("Icy Snow", 6)
+    dynmultipush("Jungle", 7)
+    dynmultipush("Marine", 8)
+    dynmultipush("Meadow", 9)
+    dynmultipush("Modern", 10)
+    dynmultipush("Monsoon", 11)
+    dynmultipush("Ocean", 12)
+    dynmultipush("Poké Ball", 13)
+    dynmultipush("Polar", 14)
+    dynmultipush("River", 15)
+    dynmultipush("Sandstorm", 16)
+    dynmultipush("Savanna", 17)
+    dynmultipush("Sun", 18)
+    dynmultipush("Tundra", 19)
+    dynmultipush("Cancel", 20)
+    dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    if (var(VAR_RESULT) >= 20) {
+        closemessage
+        releaseall
+        end
+    }
+    setvar(VAR_0x8004, 1)
+    copyvar(VAR_0x8005, VAR_RESULT)
+    call(Emerald_Facility_Shopping_EventScript_VendingBuy)
+    releaseall
+}
+
+script Emerald_Facility_Shopping_EventScript_VendingEssentials {
+    lockall
+    call(Emerald_Facility_Shopping_EventScript_VendingCheckOpen)
+    message(format("TRAINER ESSENTIALS VENDING\nEvery Pokémon is ¥3000. Pick one!"))
+    waitmessage
+    dynmultipush("Eevee", 0)
+    dynmultipush("Ditto", 1)
+    dynmultipush("Smeargle", 2)
+    dynmultipush("Magikarp", 3)
+    dynmultipush("Delibird", 4)
+    dynmultipush("Bidoof", 5)
+    dynmultipush("Zigzagoon", 6)
+    dynmultipush("Krabby", 7)
+    dynmultipush("Tropius", 8)
+    dynmultipush("Sentret", 9)
+    dynmultipush("Cancel", 10)
+    dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    if (var(VAR_RESULT) >= 10) {
+        closemessage
+        releaseall
+        end
+    }
+    setvar(VAR_0x8004, 2)
+    copyvar(VAR_0x8005, VAR_RESULT)
+    call(Emerald_Facility_Shopping_EventScript_VendingBuy)
+    releaseall
+}
+
+script Emerald_Facility_Shopping_EventScript_VendingCheckOpen {
+    if (!flag(FLAG_BADGE03_GET)) {
+        msgbox(format("A Pokémon vending machine. It's switched off.\pA sticker says: “Available to trainers with 3 or more badges.”"))
+        releaseall
+        end
+    }
+    return
+}
+
+// In: VAR_0x8004 = machine (0/1 = ¥5000, 2 = ¥3000), VAR_0x8005 = menu index.
+script Emerald_Facility_Shopping_EventScript_VendingBuy {
+    special(FacilityVendingPrepare)
+    bufferspeciesname(STR_VAR_1, VAR_0x8006)
+    buffernumberstring(STR_VAR_2, VAR_0x8007)
+    if (var(VAR_0x8004) == 2) {
+        msgbox(format("A Lv. {STR_VAR_2} {STR_VAR_1} for ¥3000. Buy it?"), MSGBOX_YESNO)
+    } else {
+        msgbox(format("A Lv. {STR_VAR_2} {STR_VAR_1} for ¥5000. Buy it?"), MSGBOX_YESNO)
+    }
+    if (var(VAR_RESULT) == NO) {
+        return
+    }
+    if (var(VAR_0x8004) == 2) {
+        checkmoney(3000)
+    } else {
+        checkmoney(5000)
+    }
+    if (var(VAR_RESULT) == FALSE) {
+        msgbox(format("You don't have enough money."))
+        return
+    }
+    special(FacilityVendingGive)
+    if (var(VAR_RESULT) == MON_CANT_GIVE) {
+        msgbox(format("There's no room for another Pokémon in your party or your PC."))
+        return
+    }
+    copyvar(VAR_0x8008, VAR_RESULT)
+    if (var(VAR_0x8004) == 2) {
+        removemoney(3000)
+    } else {
+        removemoney(5000)
+    }
+    playse(SE_SHOP)
+    waitse
+    playfanfare(MUS_OBTAIN_ITEM)
+    if (var(VAR_0x8008) == MON_GIVEN_TO_PC) {
+        msgbox(format("Ka-chunk! {STR_VAR_1} came out of the machine!\pYour party is full, so it was sent to the PC."))
+    } else {
+        msgbox(format("Ka-chunk! {STR_VAR_1} came out of the machine!"))
+    }
+    waitfanfare
+    return
 }

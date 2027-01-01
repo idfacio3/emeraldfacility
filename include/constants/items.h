@@ -1068,6 +1068,7 @@ enum __attribute__((packed)) Item
     ITEM_UNOVA_STONE,
     ITEM_CLASS_TOKEN,
     ITEM_BOOST_PASS,
+    ITEM_FREEZER_KEY,
 
     ITEMS_COUNT,
     ITEM_FIELD_ARROW = ITEMS_COUNT,

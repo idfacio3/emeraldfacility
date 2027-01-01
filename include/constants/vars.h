@@ -269,12 +269,12 @@
 #define VAR_FACILITY_RENTAL_SPECIES                      0x40F7 // rental species (for the return message)
 #define VAR_FACILITY_SAFARI_RETURNED                     0x40F8 // Safari Balls returned to the bag after a free visit
 #define VAR_FACILITY_SHOP_STATE                          0x40F9 // shopping concierge: 0 = not welcomed yet
-#define VAR_UNUSED_0x40FA                                0x40FA // Unused Var
-#define VAR_UNUSED_0x40FB                                0x40FB // Unused Var
-#define VAR_UNUSED_0x40FC                                0x40FC // Unused Var
-#define VAR_UNUSED_0x40FD                                0x40FD // Unused Var
-#define VAR_UNUSED_0x40FE                                0x40FE // Unused Var
-#define VAR_UNUSED_0x40FF                                0x40FF // Unused Var
+#define VAR_FACILITY_STAFF_DOOR                          0x40FA // 0 = staff bot not met yet, 1 = warned (door open)
+#define VAR_FACILITY_TERA_BOUGHT_LO                      0x40FB // Tera shard types bought before badge 6 (bits 0-15)
+#define VAR_FACILITY_TERA_BOUGHT_HI                      0x40FC // Tera shard types bought before badge 6 (bits 16+)
+#define VAR_FACILITY_TERA_BONUS                          0x40FD // Shards bought toward the next free bonus shard (0-4)
+#define VAR_FACILITY_FREEZER_X                           0x40FE // Where the player entered the Shopping 1F freezer (x)
+#define VAR_FACILITY_FREEZER_Y                           0x40FF // Where the player entered the Shopping 1F freezer (y)
 
 #define VARS_END                                         0x40FF
 #define VARS_COUNT                                       (VARS_END - VARS_START + 1)

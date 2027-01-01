@@ -1,0 +1,13 @@
+// The Facility: the freezer corridor behind Shopping 1F's locked freezer.
+// The player arrives at (2,26). Put a trigger (any var, e.g. VAR_TEMP_1 = 0)
+// on the bottom row running the exit script to go back out through the freezer.
+
+mapscripts Emerald_Facility_Shopping_Hidden_MapScripts {}
+
+script Emerald_Facility_Shopping_Hidden_EventScript_ExitToShop {
+    lockall
+    playse(SE_EXIT)
+    warp(MAP_EMERALD_FACILITY_SHOPPING, VAR_FACILITY_FREEZER_X, VAR_FACILITY_FREEZER_Y)
+    waitstate
+    releaseall
+}
