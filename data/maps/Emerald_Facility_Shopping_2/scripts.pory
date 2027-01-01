@@ -327,6 +327,8 @@ mart Emerald_Facility_Shopping_2_Mart_EvoItems {
     ITEM_METAL_ALLOY
     ITEM_SCROLL_OF_DARKNESS
     ITEM_SCROLL_OF_WATERS
+    ITEM_LEADERS_CREST
+    ITEM_GIMMIGHOUL_COIN
 }
 
 script Emerald_Facility_Shopping_2_EventScript_FormeRack {

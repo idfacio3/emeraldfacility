@@ -598,313 +598,317 @@ Emerald_Facility_Shopping_2_Mart_EvoItems:
 	.2byte ITEM_SCROLL_OF_DARKNESS
 # 329 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	.2byte ITEM_SCROLL_OF_WATERS
+# 330 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+	.2byte ITEM_LEADERS_CREST
+# 331 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+	.2byte ITEM_GIMMIGHOUL_COIN
 	.2byte ITEM_NONE
 
 Emerald_Facility_Shopping_2_EventScript_FormeRack::
-# 333 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 335 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	lockall
-# 334 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 336 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	goto_if_unset FLAG_BADGE04_GET, Emerald_Facility_Shopping_2_EventScript_FormeRack_2
-# 339 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 341 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	msgbox Emerald_Facility_Shopping_2_EventScript_FormeRack_Text_1, MSGBOX_YESNO
-# 340 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 342 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_Shopping_2_EventScript_FormeRack_5
-# 344 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 346 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	pokemart Emerald_Facility_Shopping_2_Mart_FormeItems
-# 345 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 347 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	releaseall
 	return
 
 Emerald_Facility_Shopping_2_EventScript_FormeRack_2:
-# 335 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 337 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	msgbox Emerald_Facility_Shopping_2_EventScript_FormeRack_Text_0
-# 336 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 338 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Shopping_2_EventScript_FormeRack_5:
-# 341 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 343 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	releaseall
 	end
 
 
 	.align 2
-# 348 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-Emerald_Facility_Shopping_2_Mart_FormeItems:
-# 349 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_ROTOM_CATALOG
 # 350 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_GRACIDEA
+Emerald_Facility_Shopping_2_Mart_FormeItems:
 # 351 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_REVEAL_GLASS
+	.2byte ITEM_ROTOM_CATALOG
 # 352 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_DNA_SPLICERS
+	.2byte ITEM_GRACIDEA
 # 353 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_ZYGARDE_CUBE
+	.2byte ITEM_REVEAL_GLASS
 # 354 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_PRISON_BOTTLE
+	.2byte ITEM_DNA_SPLICERS
 # 355 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_N_SOLARIZER
+	.2byte ITEM_ZYGARDE_CUBE
 # 356 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_N_LUNARIZER
+	.2byte ITEM_PRISON_BOTTLE
 # 357 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+	.2byte ITEM_N_SOLARIZER
+# 358 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+	.2byte ITEM_N_LUNARIZER
+# 359 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	.2byte ITEM_REINS_OF_UNITY
 	.2byte ITEM_NONE
 
 Emerald_Facility_Shopping_2_EventScript_DriveMemoryRack::
-# 361 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 363 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	lockall
-# 362 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 364 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	goto_if_unset FLAG_BADGE04_GET, Emerald_Facility_Shopping_2_EventScript_DriveMemoryRack_2
-# 367 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 369 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	msgbox Emerald_Facility_Shopping_2_EventScript_DriveMemoryRack_Text_1, MSGBOX_YESNO
-# 368 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 370 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_Shopping_2_EventScript_DriveMemoryRack_5
-# 372 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 374 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	pokemart Emerald_Facility_Shopping_2_Mart_DrivesMemories
-# 373 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 375 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	releaseall
 	return
 
 Emerald_Facility_Shopping_2_EventScript_DriveMemoryRack_2:
-# 363 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 365 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	msgbox Emerald_Facility_Shopping_2_EventScript_DriveMemoryRack_Text_0
-# 364 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 366 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Shopping_2_EventScript_DriveMemoryRack_5:
-# 369 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 371 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	releaseall
 	end
 
 
 	.align 2
-# 376 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-Emerald_Facility_Shopping_2_Mart_DrivesMemories:
-# 377 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_BURN_DRIVE
 # 378 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_CHILL_DRIVE
+Emerald_Facility_Shopping_2_Mart_DrivesMemories:
 # 379 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_DOUSE_DRIVE
+	.2byte ITEM_BURN_DRIVE
 # 380 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_SHOCK_DRIVE
+	.2byte ITEM_CHILL_DRIVE
 # 381 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_FIRE_MEMORY
+	.2byte ITEM_DOUSE_DRIVE
 # 382 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_WATER_MEMORY
+	.2byte ITEM_SHOCK_DRIVE
 # 383 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_ELECTRIC_MEMORY
+	.2byte ITEM_FIRE_MEMORY
 # 384 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_GRASS_MEMORY
+	.2byte ITEM_WATER_MEMORY
 # 385 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_ICE_MEMORY
+	.2byte ITEM_ELECTRIC_MEMORY
 # 386 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_FIGHTING_MEMORY
+	.2byte ITEM_GRASS_MEMORY
 # 387 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_POISON_MEMORY
+	.2byte ITEM_ICE_MEMORY
 # 388 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_GROUND_MEMORY
+	.2byte ITEM_FIGHTING_MEMORY
 # 389 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_FLYING_MEMORY
+	.2byte ITEM_POISON_MEMORY
 # 390 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_PSYCHIC_MEMORY
+	.2byte ITEM_GROUND_MEMORY
 # 391 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_BUG_MEMORY
+	.2byte ITEM_FLYING_MEMORY
 # 392 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_ROCK_MEMORY
+	.2byte ITEM_PSYCHIC_MEMORY
 # 393 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_GHOST_MEMORY
+	.2byte ITEM_BUG_MEMORY
 # 394 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_DRAGON_MEMORY
+	.2byte ITEM_ROCK_MEMORY
 # 395 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_DARK_MEMORY
+	.2byte ITEM_GHOST_MEMORY
 # 396 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_STEEL_MEMORY
+	.2byte ITEM_DRAGON_MEMORY
 # 397 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+	.2byte ITEM_DARK_MEMORY
+# 398 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+	.2byte ITEM_STEEL_MEMORY
+# 399 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	.2byte ITEM_FAIRY_MEMORY
 	.2byte ITEM_NONE
 
 Emerald_Facility_Shopping_2_EventScript_PlateRack::
-# 401 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 403 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	lockall
-# 402 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 404 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	goto_if_unset FLAG_BADGE04_GET, Emerald_Facility_Shopping_2_EventScript_PlateRack_2
-# 407 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 409 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	msgbox Emerald_Facility_Shopping_2_EventScript_PlateRack_Text_1, MSGBOX_YESNO
-# 408 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 410 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_Shopping_2_EventScript_PlateRack_5
-# 412 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 414 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	pokemart Emerald_Facility_Shopping_2_Mart_Plates
-# 413 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 415 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	releaseall
 	return
 
 Emerald_Facility_Shopping_2_EventScript_PlateRack_2:
-# 403 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 405 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	msgbox Emerald_Facility_Shopping_2_EventScript_PlateRack_Text_0
-# 404 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 406 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Shopping_2_EventScript_PlateRack_5:
-# 409 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 411 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	releaseall
 	end
 
 
 	.align 2
-# 416 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-Emerald_Facility_Shopping_2_Mart_Plates:
-# 417 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_FLAME_PLATE
 # 418 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_SPLASH_PLATE
+Emerald_Facility_Shopping_2_Mart_Plates:
 # 419 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_ZAP_PLATE
+	.2byte ITEM_FLAME_PLATE
 # 420 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_MEADOW_PLATE
+	.2byte ITEM_SPLASH_PLATE
 # 421 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_ICICLE_PLATE
+	.2byte ITEM_ZAP_PLATE
 # 422 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_FIST_PLATE
+	.2byte ITEM_MEADOW_PLATE
 # 423 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_TOXIC_PLATE
+	.2byte ITEM_ICICLE_PLATE
 # 424 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_EARTH_PLATE
+	.2byte ITEM_FIST_PLATE
 # 425 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_SKY_PLATE
+	.2byte ITEM_TOXIC_PLATE
 # 426 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_MIND_PLATE
+	.2byte ITEM_EARTH_PLATE
 # 427 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_INSECT_PLATE
+	.2byte ITEM_SKY_PLATE
 # 428 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_STONE_PLATE
+	.2byte ITEM_MIND_PLATE
 # 429 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_SPOOKY_PLATE
+	.2byte ITEM_INSECT_PLATE
 # 430 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_DRACO_PLATE
+	.2byte ITEM_STONE_PLATE
 # 431 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_DREAD_PLATE
+	.2byte ITEM_SPOOKY_PLATE
 # 432 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_IRON_PLATE
+	.2byte ITEM_DRACO_PLATE
 # 433 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+	.2byte ITEM_DREAD_PLATE
+# 434 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+	.2byte ITEM_IRON_PLATE
+# 435 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	.2byte ITEM_PIXIE_PLATE
 	.2byte ITEM_NONE
 
 Emerald_Facility_Shopping_2_EventScript_OrbRack::
-# 437 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 439 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	lockall
-# 438 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 440 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	goto_if_unset FLAG_BADGE04_GET, Emerald_Facility_Shopping_2_EventScript_OrbRack_2
-# 443 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 445 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	msgbox Emerald_Facility_Shopping_2_EventScript_OrbRack_Text_1, MSGBOX_YESNO
-# 444 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 446 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq Emerald_Facility_Shopping_2_EventScript_OrbRack_5
-# 448 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 450 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	pokemart Emerald_Facility_Shopping_2_Mart_OrbsRelics
-# 449 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 451 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	releaseall
 	return
 
 Emerald_Facility_Shopping_2_EventScript_OrbRack_2:
-# 439 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 441 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	msgbox Emerald_Facility_Shopping_2_EventScript_OrbRack_Text_0
-# 440 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 442 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	releaseall
 	end
 
 Emerald_Facility_Shopping_2_EventScript_OrbRack_5:
-# 445 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 447 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	releaseall
 	end
 
 
 	.align 2
-# 452 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-Emerald_Facility_Shopping_2_Mart_OrbsRelics:
-# 453 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_ADAMANT_CRYSTAL
 # 454 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_LUSTROUS_GLOBE
+Emerald_Facility_Shopping_2_Mart_OrbsRelics:
 # 455 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_GRISEOUS_CORE
+	.2byte ITEM_ADAMANT_CRYSTAL
 # 456 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_ADAMANT_ORB
+	.2byte ITEM_LUSTROUS_GLOBE
 # 457 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_LUSTROUS_ORB
+	.2byte ITEM_GRISEOUS_CORE
 # 458 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_GRISEOUS_ORB
+	.2byte ITEM_ADAMANT_ORB
 # 459 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_RED_ORB
+	.2byte ITEM_LUSTROUS_ORB
 # 460 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_BLUE_ORB
+	.2byte ITEM_GRISEOUS_ORB
 # 461 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_METEORITE
+	.2byte ITEM_RED_ORB
 # 462 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_RUSTED_SWORD
+	.2byte ITEM_BLUE_ORB
 # 463 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_RUSTED_SHIELD
+	.2byte ITEM_METEORITE
 # 464 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_WELLSPRING_MASK
+	.2byte ITEM_RUSTED_SWORD
 # 465 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_HEARTHFLAME_MASK
+	.2byte ITEM_RUSTED_SHIELD
 # 466 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_CORNERSTONE_MASK
+	.2byte ITEM_WELLSPRING_MASK
 # 467 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_RED_NECTAR
+	.2byte ITEM_HEARTHFLAME_MASK
 # 468 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_YELLOW_NECTAR
+	.2byte ITEM_CORNERSTONE_MASK
 # 469 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	.2byte ITEM_PINK_NECTAR
+	.2byte ITEM_RED_NECTAR
 # 470 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+	.2byte ITEM_YELLOW_NECTAR
+# 471 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+	.2byte ITEM_PINK_NECTAR
+# 472 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	.2byte ITEM_PURPLE_NECTAR
 	.2byte ITEM_NONE
 
 Emerald_Facility_Shopping_2_EventScript_StaffDoorWarning::
-# 478 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	lockall
-# 479 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	clearflag FLAG_HIDE_FACILITY_STAFF_BOT
 # 480 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	addobject 6
+	lockall
 # 481 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	playse SE_PIN
+	clearflag FLAG_HIDE_FACILITY_STAFF_BOT
 # 482 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	applymovement 6, Common_Movement_ExclamationMark
+	addobject 6
 # 483 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	waitmovement 0
+	playse SE_PIN
 # 484 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	msgbox Emerald_Facility_Shopping_2_EventScript_StaffDoorWarning_Text_0
+	applymovement 6, Common_Movement_ExclamationMark
 # 485 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	closemessage
-# 486 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	removeobject 6
-# 487 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	setflag FLAG_HIDE_FACILITY_STAFF_BOT
-# 488 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, Emerald_Facility_Shopping_2_Movement_StepBack
-# 489 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	waitmovement 0
+# 486 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+	msgbox Emerald_Facility_Shopping_2_EventScript_StaffDoorWarning_Text_0
+# 487 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+	closemessage
+# 488 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+	removeobject 6
+# 489 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+	setflag FLAG_HIDE_FACILITY_STAFF_BOT
 # 490 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	setvar VAR_FACILITY_STAFF_DOOR, 1
+	applymovement OBJ_EVENT_ID_PLAYER, Emerald_Facility_Shopping_2_Movement_StepBack
 # 491 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+	waitmovement 0
+# 492 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+	setvar VAR_FACILITY_STAFF_DOOR, 1
+# 493 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	releaseall
 	return
 
 
-# 494 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-Emerald_Facility_Shopping_2_Movement_StepBack:
-# 495 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	lock_facing_direction
 # 496 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
-	walk_down
+Emerald_Facility_Shopping_2_Movement_StepBack:
 # 497 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+	lock_facing_direction
+# 498 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+	walk_down
+# 499 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	unlock_facing_direction
 	step_end
 
@@ -1123,53 +1127,53 @@ Emerald_Facility_Shopping_2_EventScript_EvoItemShop_Text_1:
 	.string "need to evolve.$"
 
 Emerald_Facility_Shopping_2_EventScript_FormeRack_Text_0:
-# 335 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 337 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	.string "A rack of special items that change\n"
 	.string "Pokémon Formes. It's roped off.\p"
 	.string "A tag says: “Available to trainers with\n"
 	.string "4 or more badges.”$"
 
 Emerald_Facility_Shopping_2_EventScript_FormeRack_Text_1:
-# 339 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 341 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	.string "A rack of special items that change\n"
 	.string "Pokémon Formes. Take a look?$"
 
 Emerald_Facility_Shopping_2_EventScript_DriveMemoryRack_Text_0:
-# 363 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 365 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	.string "A rack of Genesect Drives and Silvally\n"
 	.string "Memories. It's roped off.\p"
 	.string "A tag says: “Available to trainers with\n"
 	.string "4 or more badges.”$"
 
 Emerald_Facility_Shopping_2_EventScript_DriveMemoryRack_Text_1:
-# 367 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 369 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	.string "A rack of Genesect Drives and Silvally\n"
 	.string "Memories. Take a look?$"
 
 Emerald_Facility_Shopping_2_EventScript_PlateRack_Text_0:
-# 403 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 405 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	.string "A rack of Arceus Plates. It's roped off.\p"
 	.string "A tag says: “Available to trainers with\n"
 	.string "4 or more badges.”$"
 
 Emerald_Facility_Shopping_2_EventScript_PlateRack_Text_1:
-# 407 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 409 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	.string "A rack of Arceus Plates. Take a look?$"
 
 Emerald_Facility_Shopping_2_EventScript_OrbRack_Text_0:
-# 439 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 441 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	.string "A rack of legendary orbs and relics.\n"
 	.string "It's roped off.\p"
 	.string "A tag says: “Available to trainers with\n"
 	.string "4 or more badges.”$"
 
 Emerald_Facility_Shopping_2_EventScript_OrbRack_Text_1:
-# 443 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 445 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	.string "A rack of legendary orbs and relics.\n"
 	.string "Take a look?$"
 
 Emerald_Facility_Shopping_2_EventScript_StaffDoorWarning_Text_0:
-# 484 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
+# 486 "data/maps/Emerald_Facility_Shopping_2/scripts.pory"
 	.string "SHOPKEEPER BOT: That area is for\n"
 	.string "Facility staff only. Please do not\l"
 	.string "enter.\p"

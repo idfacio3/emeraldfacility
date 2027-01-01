@@ -11596,7 +11596,8 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .levelUpLearnset = sBisharpLevelUpLearnset,
         .teachableLearnset = sBisharpTeachableLearnset,
     #if P_GEN_9_CROSS_EVOS
-        .evolutions = EVOLUTION({EVO_ITEM, ITEM_METAL_COAT, SPECIES_KINGAMBIT},
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_LEADERS_CREST, SPECIES_KINGAMBIT},
+                                {EVO_ITEM, ITEM_METAL_COAT, SPECIES_KINGAMBIT},
                                 {EVO_ITEM, ITEM_ODDITY_STONE, SPECIES_KARTANA}),
     #endif
     },
