@@ -1,0 +1,9 @@
+mapscripts Emerald_Facility_Shopping_2_MapScripts {}
+
+// Placeholder until these stores are assigned.
+script Emerald_Facility_Shopping_2_EventScript_ClosedCounter {
+    lock
+    faceplayer
+    msgbox(format("Sorry, this counter isn't open yet."))
+    release
+}

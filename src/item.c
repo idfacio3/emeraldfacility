@@ -1,5 +1,6 @@
 #include "global.h"
 #include "item.h"
+#include "move.h"
 #include "berry.h"
 #include "pokeball.h"
 #include "string_util.h"
@@ -856,6 +857,9 @@ u32 GetItemHoldEffectParam(enum Item itemId)
 
 const u8 *GetItemDescription(enum Item itemId)
 {
+    // The Facility: TMs/HMs describe the move they teach.
+    if (GetItemTMHMIndex(itemId) != 0)
+        return GetMoveDescription(GetItemTMHMMoveId(itemId));
     return gItemsInfo[SanitizeItemId(itemId)].description;
 }
 

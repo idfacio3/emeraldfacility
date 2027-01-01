@@ -1536,6 +1536,9 @@ static bool32 IsValidLocationForVsSeeker(void)
 
     if (IsMapTypeOutdoors(mapType))
         return TRUE;
+    // The Facility: everything is indoors, so the VS Seeker works everywhere.
+    if (TRUE)
+        return TRUE;
 
     for (i = 0; i < ARRAY_COUNT(validIndoorLocations); i++)
     {

@@ -86,8 +86,8 @@
 #define FLAG_FACILITY_MILESTONE_300      0x40
 #define FLAG_FACILITY_MILESTONE_500      0x41
 #define FLAG_FACILITY_SAFARI_FREE_VISIT  0x42 // current Safari visit is a free (pre-badge 7) visit using bag Safari Balls
-#define FLAG_UNUSED_0x043    0x43 // Unused Flag
-#define FLAG_UNUSED_0x044    0x44 // Unused Flag
+#define FLAG_FACILITY_VS_SEEKER_CHARGING  0x43 // VS Seeker charging state
+#define FLAG_ITEM_FACILITY_VS_SEEKER  0x44 // VS Seeker item ball in the entrance
 #define FLAG_UNUSED_0x045    0x45 // Unused Flag
 #define FLAG_UNUSED_0x046    0x46 // Unused Flag
 #define FLAG_UNUSED_0x047    0x47 // Unused Flag

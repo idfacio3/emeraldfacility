@@ -529,6 +529,12 @@ Emerald_Facility_Entrance_Movement_BackToCases:
 	walk_down
 	step_end
 
+Emerald_Facility_Entrance_EventScript_VSSeeker::
+# 294 "data/maps/Emerald_Facility_Entrance/scripts.pory"
+	finditem ITEM_VS_SEEKER
+	return
+
+
 Emerald_Facility_Entrance_EventScript_StarterCase_Text_0:
 # 16 "data/maps/Emerald_Facility_Entrance/scripts.pory"
 	.string "Choose your starter.$"

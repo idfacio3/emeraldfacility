@@ -288,3 +288,8 @@ movement Emerald_Facility_Entrance_Movement_FaceRight {
 movement Emerald_Facility_Entrance_Movement_BackToCases {
     walk_down * 9
 }
+
+// VS Seeker pickup (optional, like the gimmick items). Rematches work from 0 badges, indoors, 75-step recharge.
+script Emerald_Facility_Entrance_EventScript_VSSeeker {
+    finditem(ITEM_VS_SEEKER)
+}

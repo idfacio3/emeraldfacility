@@ -1,5 +1,25 @@
 mapscripts Emerald_Facility_Gym1_Floor2_MapScripts {}
 
+// Gym Leader Roxanne (Komala is her ace: AI_FLAG_ACE_POKEMON keeps it for last).
+script Emerald_Facility_Gym1_EventScript_Roxanne {
+    trainerbattle_single(TRAINER_ROXANNE_1, format("Oh! Welcome home. Please, come in.\pEverything here is perfectly normal. There's nothing to worry about. Nothing at all.\pNow, shall we have a perfectly normal Gym battle?"), format("I... lost? That's not normal. Being beaten is very abnormal for me."), Emerald_Facility_Gym1_EventScript_RoxanneDefeated, NO_MUSIC)
+    msgbox(format("Everything is normal. Everything is fine. Go on, the next Gym is waiting for you."), MSGBOX_DEFAULT)
+    release
+}
+
+// First win: badge + reward. Prize money comes from the battle itself.
+script Emerald_Facility_Gym1_EventScript_RoxanneDefeated {
+    message(format("{PLAYER} received the Stone Badge from Roxanne."))
+    waitmessage
+    call(Common_EventScript_PlayGymBadgeFanfare)
+    setflag(FLAG_DEFEATED_RUSTBORO_GYM)
+    setflag(FLAG_BADGE01_GET)
+    msgbox(format("That badge means you've completed this Gym. Please also take these. It's... normal to give a reward."))
+    giveitem(ITEM_SAFARI_BALL, 5)
+    msgbox(format("Safari Balls are a sure catch in the Safari Zone. Use them well."))
+    release
+}
+
 // Placeholder text for the Gym 1 leader's room objects (replace when the room's story is written).
 script Emerald_Facility_Gym1_GameCube {
     msgbox(format("It's a GameCube. Someone has been playing it recently."), MSGBOX_SIGN)

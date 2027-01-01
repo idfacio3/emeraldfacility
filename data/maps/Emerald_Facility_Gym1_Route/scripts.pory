@@ -1,0 +1,130 @@
+// The Facility: Gym 1 trainers (rematchable with the VS Seeker).
+
+mapscripts Emerald_Facility_Gym1_Route_MapScripts {}
+
+script Emerald_Facility_Gym1_Route_EventScript_Calvin {
+    trainerbattle_single(TRAINER_CALVIN_1, format("Hey! We locked eyes, so that means we battle! That's the rule!"), format("Aww, I lost! I'll have to train harder."))
+    specialvar(VAR_RESULT, ShouldTryRematchBattle)
+    if (var(VAR_RESULT) == TRUE) {
+        trainerbattle_rematch(TRAINER_CALVIN_1, format("Hey! We locked eyes, so that means we battle! That's the rule!"), format("Aww, I lost! I'll have to train harder."))
+    }
+    msgbox(format("Bulbasaur and I are going to be the best team. You'll see!"), MSGBOX_AUTOCLOSE)
+}
+
+script Emerald_Facility_Gym1_Route_EventScript_Rick {
+    trainerbattle_single(TRAINER_RICK, format("Bug Pokémon are the coolest! Let me show you!"), format("My bugs got squashed..."))
+    specialvar(VAR_RESULT, ShouldTryRematchBattle)
+    if (var(VAR_RESULT) == TRUE) {
+        trainerbattle_rematch(TRAINER_RICK, format("Bug Pokémon are the coolest! Let me show you!"), format("My bugs got squashed..."))
+    }
+    msgbox(format("Bug Pokémon grow up so fast. Just wait until they evolve!"), MSGBOX_AUTOCLOSE)
+}
+
+script Emerald_Facility_Gym1_Route_EventScript_Allen {
+    trainerbattle_single(TRAINER_ALLEN, format("I just got my Pokémon! Let's see who's stronger!"), format("Huh? I lost already?"))
+    specialvar(VAR_RESULT, ShouldTryRematchBattle)
+    if (var(VAR_RESULT) == TRUE) {
+        trainerbattle_rematch(TRAINER_ALLEN, format("I just got my Pokémon! Let's see who's stronger!"), format("Huh? I lost already?"))
+    }
+    msgbox(format("I'll keep battling until I'm as good as you!"), MSGBOX_AUTOCLOSE)
+}
+
+script Emerald_Facility_Gym1_Route_EventScript_Tiana {
+    trainerbattle_single(TRAINER_TIANA, format("Aren't my Pokémon cute? They're tough, too!"), format("Cute isn't always enough, huh?"))
+    specialvar(VAR_RESULT, ShouldTryRematchBattle)
+    if (var(VAR_RESULT) == TRUE) {
+        trainerbattle_rematch(TRAINER_TIANA, format("Aren't my Pokémon cute? They're tough, too!"), format("Cute isn't always enough, huh?"))
+    }
+    msgbox(format("I love fluffy Pokémon. Cute and strong is the best combo!"), MSGBOX_AUTOCLOSE)
+}
+
+script Emerald_Facility_Gym1_Route_EventScript_Billy {
+    trainerbattle_single(TRAINER_BILLY, format("I've been practicing all day. Battle me!"), format("I need way more practice..."))
+    specialvar(VAR_RESULT, ShouldTryRematchBattle)
+    if (var(VAR_RESULT) == TRUE) {
+        trainerbattle_rematch(TRAINER_BILLY, format("I've been practicing all day. Battle me!"), format("I need way more practice..."))
+    }
+    msgbox(format("I'm going to battle everyone on this route!"), MSGBOX_AUTOCLOSE)
+}
+
+script Emerald_Facility_Gym1_Route_EventScript_Darian {
+    trainerbattle_single(TRAINER_DARIAN, format("Nothing biting today. How about a battle instead?"), format("Looks like I got reeled in."))
+    specialvar(VAR_RESULT, ShouldTryRematchBattle)
+    if (var(VAR_RESULT) == TRUE) {
+        trainerbattle_rematch(TRAINER_DARIAN, format("Nothing biting today. How about a battle instead?"), format("Looks like I got reeled in."))
+    }
+    msgbox(format("Patience is the key to fishing. And to battling, I guess."), MSGBOX_AUTOCLOSE)
+}
+
+script Emerald_Facility_Gym1_Route_EventScript_Cindy {
+    trainerbattle_single(TRAINER_CINDY_1, format("Oh, how lovely. Shall we have an elegant battle?"), format("My, you're rather strong."))
+    specialvar(VAR_RESULT, ShouldTryRematchBattle)
+    if (var(VAR_RESULT) == TRUE) {
+        trainerbattle_rematch(TRAINER_CINDY_1, format("Oh, how lovely. Shall we have an elegant battle?"), format("My, you're rather strong."))
+    }
+    msgbox(format("A lady always battles gracefully, win or lose."), MSGBOX_AUTOCLOSE)
+}
+
+script Emerald_Facility_Gym1_Route_EventScript_Lyle {
+    trainerbattle_single(TRAINER_LYLE, format("I caught all of these myself! Let's battle!"), format("My bug collection wasn't enough..."))
+    specialvar(VAR_RESULT, ShouldTryRematchBattle)
+    if (var(VAR_RESULT) == TRUE) {
+        trainerbattle_rematch(TRAINER_LYLE, format("I caught all of these myself! Let's battle!"), format("My bug collection wasn't enough..."))
+    }
+    msgbox(format("Bugs are everywhere if you know where to look!"), MSGBOX_AUTOCLOSE)
+}
+
+script Emerald_Facility_Gym1_Route_EventScript_Bot {
+    trainerbattle_single(TRAINER_CLARK, format("HIKER BOT ONLINE. TERRAIN: INDOORS. BATTLE MODE: ENGAGED."), format("BATTLE RESULT: DEFEAT. RECALIBRATING."))
+    specialvar(VAR_RESULT, ShouldTryRematchBattle)
+    if (var(VAR_RESULT) == TRUE) {
+        trainerbattle_rematch(TRAINER_CLARK, format("HIKER BOT ONLINE. TERRAIN: INDOORS. BATTLE MODE: ENGAGED."), format("BATTLE RESULT: DEFEAT. RECALIBRATING."))
+    }
+    msgbox(format("HIKER BOT REMINDS YOU: ALWAYS STRETCH BEFORE A LONG CLIMB."), MSGBOX_AUTOCLOSE)
+}
+
+script Emerald_Facility_Gym1_Route_EventScript_James {
+    trainerbattle_single(TRAINER_JAMES_1, format("My bugs are small, but they pack a punch!"), format("They got stung instead..."))
+    specialvar(VAR_RESULT, ShouldTryRematchBattle)
+    if (var(VAR_RESULT) == TRUE) {
+        trainerbattle_rematch(TRAINER_JAMES_1, format("My bugs are small, but they pack a punch!"), format("They got stung instead..."))
+    }
+    msgbox(format("Little Pokémon can surprise you. Never count them out!"), MSGBOX_AUTOCLOSE)
+}
+
+script Emerald_Facility_Gym1_Route_EventScript_Winston {
+    trainerbattle_single(TRAINER_WINSTON_1, format("My Pokémon is the finest money can buy. Observe!"), format("Impossible! I'll buy a better one!"))
+    specialvar(VAR_RESULT, ShouldTryRematchBattle)
+    if (var(VAR_RESULT) == TRUE) {
+        trainerbattle_rematch(TRAINER_WINSTON_1, format("My Pokémon is the finest money can buy. Observe!"), format("Impossible! I'll buy a better one!"))
+    }
+    msgbox(format("Hmph. Money can't buy everything, I suppose."), MSGBOX_AUTOCLOSE)
+}
+
+script Emerald_Facility_Gym1_Route_EventScript_Haley {
+    trainerbattle_single(TRAINER_HALEY_1, format("Let's see if you can keep up with my Pokémon!"), format("Wow, you're really good!"))
+    specialvar(VAR_RESULT, ShouldTryRematchBattle)
+    if (var(VAR_RESULT) == TRUE) {
+        trainerbattle_rematch(TRAINER_HALEY_1, format("Let's see if you can keep up with my Pokémon!"), format("Wow, you're really good!"))
+    }
+    msgbox(format("My Pokémon and I will get stronger together."), MSGBOX_AUTOCLOSE)
+}
+
+script Emerald_Facility_Gym1_Route_EventScript_Ivan {
+    trainerbattle_single(TRAINER_IVAN, format("The water here is full of Pokémon. Let me show you my catch!"), format("You've got a stronger line than me."))
+    specialvar(VAR_RESULT, ShouldTryRematchBattle)
+    if (var(VAR_RESULT) == TRUE) {
+        trainerbattle_rematch(TRAINER_IVAN, format("The water here is full of Pokémon. Let me show you my catch!"), format("You've got a stronger line than me."))
+    }
+    msgbox(format("A good fisherman always comes back for another cast."), MSGBOX_AUTOCLOSE)
+}
+
+// Twins: both objects use this script (one double battle).
+script Emerald_Facility_Gym1_Route_EventScript_Twins {
+    trainerbattle_double(TRAINER_GINA_AND_MIA_1, format("GINA: We're twins! MIA: And we battle together!"), format("GINA: We lost... MIA: Together!"), format("GINA: We can only battle if you have two Pokémon!"))
+    specialvar(VAR_RESULT, ShouldTryRematchBattle)
+    if (var(VAR_RESULT) == TRUE) {
+        trainerbattle_rematch_double(TRAINER_GINA_AND_MIA_1, format("GINA: Let's battle again! MIA: Again!"), format("GINA: We lost again... MIA: Again..."), format("GINA: We can only battle if you have two Pokémon!"))
+    }
+    msgbox(format("GINA: Plusle and Minun are twins, just like us! MIA: Like us!"), MSGBOX_AUTOCLOSE)
+}

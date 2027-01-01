@@ -1,0 +1,9 @@
+mapscripts Emerald_Facility_Shopping_Hidden1_MapScripts {}
+
+// Placeholder: this hidden shop's contents haven't been decided yet.
+script Emerald_Facility_Shopping_FoongusCandy {
+    lock
+    faceplayer
+    msgbox(format("Psst... you found my secret shop. Come back later, I'm still setting up!"))
+    release
+}

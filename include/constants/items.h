@@ -1156,4 +1156,6 @@ enum EffectItem
     EFFECT_ITEM_USE_POKE_FLUTE,
 };
 
+#include "constants/tms_legacy.h"
+
 #endif  // GUARD_CONSTANTS_ITEMS_H

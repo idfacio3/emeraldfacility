@@ -1,0 +1,30 @@
+// The Facility: Gym 1 trainers (rematchable with the VS Seeker).
+
+mapscripts Emerald_Facility_Gym1_Floor1_MapScripts {}
+
+script Emerald_Facility_Gym1_Floor1_EventScript_Josh {
+    trainerbattle_single(TRAINER_JOSH, format("Welcome to the Gym! You'll have to get past me first!"), format("I couldn't stop you..."))
+    specialvar(VAR_RESULT, ShouldTryRematchBattle)
+    if (var(VAR_RESULT) == TRUE) {
+        trainerbattle_rematch(TRAINER_JOSH, format("Welcome to the Gym! You'll have to get past me first!"), format("I couldn't stop you..."))
+    }
+    msgbox(format("The Leader is way tougher than me. Good luck!"), MSGBOX_AUTOCLOSE)
+}
+
+script Emerald_Facility_Gym1_Floor1_EventScript_Tommy {
+    trainerbattle_single(TRAINER_TOMMY, format("These Pokémon are tough as rocks. Let's go!"), format("You cracked my defense!"))
+    specialvar(VAR_RESULT, ShouldTryRematchBattle)
+    if (var(VAR_RESULT) == TRUE) {
+        trainerbattle_rematch(TRAINER_TOMMY, format("These Pokémon are tough as rocks. Let's go!"), format("You cracked my defense!"))
+    }
+    msgbox(format("Strong defense is what this Gym is all about."), MSGBOX_AUTOCLOSE)
+}
+
+script Emerald_Facility_Gym1_Floor1_EventScript_Marc {
+    trainerbattle_single(TRAINER_MARC, format("GWAHAHAHA have you met my boys already? Just wait until you meet their mother!"), format("GWAHAHAHA! You're tougher than you look!"))
+    specialvar(VAR_RESULT, ShouldTryRematchBattle)
+    if (var(VAR_RESULT) == TRUE) {
+        trainerbattle_rematch(TRAINER_MARC, format("GWAHAHAHA have you met my boys already? Just wait until you meet their mother!"), format("GWAHAHAHA! You're tougher than you look!"))
+    }
+    msgbox(format("GWAHAHAHA! Go on up. She's waiting for you."), MSGBOX_AUTOCLOSE)
+}
