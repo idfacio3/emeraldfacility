@@ -43,6 +43,26 @@ script Emerald_Facility_Shopping_EventScript_Concierge {
     release
 }
 
+// Concierge desk: sign events on the desk tiles all around her, so players can
+// "talk" to her from any side while she wanders inside the desk.
+script Emerald_Facility_Shopping_EventScript_ConciergeDesk {
+    lockall
+    msgbox(format("CONCIERGE: Welcome to the shopping floors! Here's what's open for you right now:"))
+    msgbox(format("Basic Supplies: Potions and status cures.\nSpecialty Foods: treats from every region."))
+    if (flag(FLAG_BADGE01_GET)) {
+        msgbox(format("Gem Shop: type Gems of every kind.\nTM Shop: TMs 01 to 50."))
+    }
+    if (flag(FLAG_BADGE03_GET)) {
+        msgbox(format("TM Shop: TMs 51 to 100."))
+    }
+    if (!flag(FLAG_BADGE03_GET)) {
+        msgbox(format("More stores open as you earn more badges. Good luck out there!"))
+    } else {
+        msgbox(format("Enjoy your shopping!"))
+    }
+    releaseall
+}
+
 // ob4: always open.
 script Emerald_Facility_Shopping_EventScript_BasicShop {
     lock
