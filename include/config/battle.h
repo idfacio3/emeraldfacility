@@ -252,6 +252,8 @@
 #define B_FLAG_BADGE_BOOST_DEFENSE  FLAG_BADGE02_GET // If this flag is set and B_BADGE_BOOST == GEN_3, it will multiply the player's Pokémon's Defense by x1.1
 #define B_FLAG_BADGE_BOOST_SPEED    FLAG_BADGE03_GET // If this flag is set and B_BADGE_BOOST == GEN_3, it will multiply the player's Pokémon's Speed by x1.1
 #define B_FLAG_BADGE_BOOST_SPATK    FLAG_BADGE04_GET // If this flag is set and B_BADGE_BOOST == GEN_3, it will multiply the player's Pokémon's Sp. Atk by x1.1
+#define B_FLAG_BADGE_BOOST_ACCURACY FLAG_BADGE06_GET // The Facility: with the Boost Pass, move accuracy x1.1
+#define B_FLAG_BADGE_BOOST_CRIT     FLAG_BADGE07_GET // The Facility: with the Boost Pass, +1 critical-hit stage
 #define B_FLAG_BADGE_BOOST_HP       FLAG_BADGE08_GET // The Facility: with the Boost Pass, damage taken is divided by 1.1 (same effect as x1.1 HP)
 #define B_FLAG_BADGE_BOOST_SPDEF    FLAG_BADGE05_GET // If this flag is set and B_BADGE_BOOST == GEN_3, it will multiply the player's Pokémon's Sp. Def by x1.1
 // Other battle flags

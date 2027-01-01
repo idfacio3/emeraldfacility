@@ -7910,7 +7910,8 @@ s32 CalcCritChanceStage(struct DamageContext *ctx)
                     + GetHoldEffectCritChanceIncrease(ctx->battlerAtk, ctx->holdEffects[ctx->battlerAtk])
                     + ((B_AFFECTION_MECHANICS == TRUE && GetBattlerAffectionHearts(ctx->battlerAtk) == AFFECTION_FIVE_HEARTS) ? 2 : 0)
                     + (ctx->abilities[ctx->battlerAtk] == ABILITY_SUPER_LUCK ? 1 : 0)
-                    + gBattleMons[ctx->battlerAtk].volatiles.bonusCritStages;
+                    + gBattleMons[ctx->battlerAtk].volatiles.bonusCritStages
+                    + (ShouldGetStatBadgeBoost(B_FLAG_BADGE_BOOST_CRIT, ctx->battlerAtk) ? 1 : 0); // The Facility: Boost Pass, badge 7
 
         if (critChance >= ARRAY_COUNT(sCriticalHitOdds))
             critChance = ARRAY_COUNT(sCriticalHitOdds) - 1;
@@ -10385,6 +10386,10 @@ u32 GetTotalAccuracy(enum BattlerId battlerAtk, enum BattlerId battlerDef, enum 
 
     calc = gAccuracyStageRatios[buff].dividend * moveAcc;
     calc /= gAccuracyStageRatios[buff].divisor;
+
+    // The Facility: Boost Pass accuracy x1.1 (badge 6)
+    if (ShouldGetStatBadgeBoost(B_FLAG_BADGE_BOOST_ACCURACY, battlerAtk))
+        calc = (calc * 110) / 100;
 
     // Attacker's ability
     switch (atkAbility)
