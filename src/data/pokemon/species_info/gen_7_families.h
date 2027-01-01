@@ -207,7 +207,15 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
         .levelUpLearnset = sDecidueyeLevelUpLearnset,
         .teachableLearnset = sDecidueyeTeachableLearnset,
         .formSpeciesIdTable = sDecidueyeFormSpeciesIdTable,
-        .evolutions = EVOLUTION({EVO_ITEM, ITEM_HISUI_STONE, SPECIES_DECIDUEYE_HISUI}),
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_HISUI_STONE, SPECIES_DECIDUEYE_HISUI},
+                                {EVO_ITEM, ITEM_KANTO_STONE, SPECIES_VENUSAUR},
+                                {EVO_ITEM, ITEM_JOHTO_STONE, SPECIES_MEGANIUM},
+                                {EVO_ITEM, ITEM_HOENN_STONE, SPECIES_SCEPTILE},
+                                {EVO_ITEM, ITEM_SINNOH_STONE, SPECIES_TORTERRA},
+                                {EVO_ITEM, ITEM_UNOVA_STONE, SPECIES_SERPERIOR},
+                                {EVO_ITEM, ITEM_KALOS_STONE, SPECIES_CHESNAUGHT},
+                                {EVO_ITEM, ITEM_GALAR_STONE, SPECIES_RILLABOOM},
+                                {EVO_ITEM, ITEM_PALDEA_STONE, SPECIES_MEOWSCARADA}),
     },
 
 #if P_HISUIAN_FORMS
@@ -274,7 +282,15 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
         .levelUpLearnset = sDecidueyeHisuiLevelUpLearnset,
         .teachableLearnset = sDecidueyeHisuiTeachableLearnset,
         .formSpeciesIdTable = sDecidueyeFormSpeciesIdTable,
-        .evolutions = EVOLUTION({EVO_ITEM, ITEM_ALOLA_STONE, SPECIES_DECIDUEYE}),
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_ALOLA_STONE, SPECIES_DECIDUEYE},
+                                {EVO_ITEM, ITEM_KANTO_STONE, SPECIES_VENUSAUR},
+                                {EVO_ITEM, ITEM_JOHTO_STONE, SPECIES_MEGANIUM},
+                                {EVO_ITEM, ITEM_HOENN_STONE, SPECIES_SCEPTILE},
+                                {EVO_ITEM, ITEM_SINNOH_STONE, SPECIES_TORTERRA},
+                                {EVO_ITEM, ITEM_UNOVA_STONE, SPECIES_SERPERIOR},
+                                {EVO_ITEM, ITEM_KALOS_STONE, SPECIES_CHESNAUGHT},
+                                {EVO_ITEM, ITEM_GALAR_STONE, SPECIES_RILLABOOM},
+                                {EVO_ITEM, ITEM_PALDEA_STONE, SPECIES_MEOWSCARADA}),
     },
 #endif //P_HISUIAN_FORMS
 #endif //P_FAMILY_ROWLET
@@ -479,6 +495,15 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
         )
         .levelUpLearnset = sIncineroarLevelUpLearnset,
         .teachableLearnset = sIncineroarTeachableLearnset,
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_KANTO_STONE, SPECIES_CHARIZARD},
+                                {EVO_ITEM, ITEM_JOHTO_STONE, SPECIES_TYPHLOSION},
+                                {EVO_ITEM, ITEM_HOENN_STONE, SPECIES_BLAZIKEN},
+                                {EVO_ITEM, ITEM_SINNOH_STONE, SPECIES_INFERNAPE},
+                                {EVO_ITEM, ITEM_UNOVA_STONE, SPECIES_EMBOAR},
+                                {EVO_ITEM, ITEM_KALOS_STONE, SPECIES_DELPHOX},
+                                {EVO_ITEM, ITEM_GALAR_STONE, SPECIES_CINDERACE},
+                                {EVO_ITEM, ITEM_PALDEA_STONE, SPECIES_SKELEDIRGE},
+                                {EVO_ITEM, ITEM_HISUI_STONE, SPECIES_TYPHLOSION_HISUI}),
     },
 #endif //P_FAMILY_LITTEN
 
@@ -686,6 +711,15 @@ const struct SpeciesInfo gSpeciesInfoGen7[] =
         )
         .levelUpLearnset = sPrimarinaLevelUpLearnset,
         .teachableLearnset = sPrimarinaTeachableLearnset,
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_KANTO_STONE, SPECIES_BLASTOISE},
+                                {EVO_ITEM, ITEM_JOHTO_STONE, SPECIES_FERALIGATR},
+                                {EVO_ITEM, ITEM_HOENN_STONE, SPECIES_SWAMPERT},
+                                {EVO_ITEM, ITEM_SINNOH_STONE, SPECIES_EMPOLEON},
+                                {EVO_ITEM, ITEM_UNOVA_STONE, SPECIES_SAMUROTT},
+                                {EVO_ITEM, ITEM_KALOS_STONE, SPECIES_GRENINJA},
+                                {EVO_ITEM, ITEM_GALAR_STONE, SPECIES_INTELEON},
+                                {EVO_ITEM, ITEM_PALDEA_STONE, SPECIES_QUAQUAVAL},
+                                {EVO_ITEM, ITEM_HISUI_STONE, SPECIES_SAMUROTT_HISUI}),
     },
 #endif //P_FAMILY_POPPLIO
 

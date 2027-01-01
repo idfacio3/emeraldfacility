@@ -214,6 +214,15 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         )
         .levelUpLearnset = sTorterraLevelUpLearnset,
         .teachableLearnset = sTorterraTeachableLearnset,
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_KANTO_STONE, SPECIES_VENUSAUR},
+                                {EVO_ITEM, ITEM_JOHTO_STONE, SPECIES_MEGANIUM},
+                                {EVO_ITEM, ITEM_HOENN_STONE, SPECIES_SCEPTILE},
+                                {EVO_ITEM, ITEM_UNOVA_STONE, SPECIES_SERPERIOR},
+                                {EVO_ITEM, ITEM_KALOS_STONE, SPECIES_CHESNAUGHT},
+                                {EVO_ITEM, ITEM_ALOLA_STONE, SPECIES_DECIDUEYE},
+                                {EVO_ITEM, ITEM_GALAR_STONE, SPECIES_RILLABOOM},
+                                {EVO_ITEM, ITEM_PALDEA_STONE, SPECIES_MEOWSCARADA},
+                                {EVO_ITEM, ITEM_HISUI_STONE, SPECIES_DECIDUEYE_HISUI}),
     },
 #endif //P_FAMILY_TURTWIG
 
@@ -436,6 +445,15 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         )
         .levelUpLearnset = sInfernapeLevelUpLearnset,
         .teachableLearnset = sInfernapeTeachableLearnset,
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_KANTO_STONE, SPECIES_CHARIZARD},
+                                {EVO_ITEM, ITEM_JOHTO_STONE, SPECIES_TYPHLOSION},
+                                {EVO_ITEM, ITEM_HOENN_STONE, SPECIES_BLAZIKEN},
+                                {EVO_ITEM, ITEM_UNOVA_STONE, SPECIES_EMBOAR},
+                                {EVO_ITEM, ITEM_KALOS_STONE, SPECIES_DELPHOX},
+                                {EVO_ITEM, ITEM_ALOLA_STONE, SPECIES_INCINEROAR},
+                                {EVO_ITEM, ITEM_GALAR_STONE, SPECIES_CINDERACE},
+                                {EVO_ITEM, ITEM_PALDEA_STONE, SPECIES_SKELEDIRGE},
+                                {EVO_ITEM, ITEM_HISUI_STONE, SPECIES_TYPHLOSION_HISUI}),
     },
 #endif //P_FAMILY_CHIMCHAR
 
@@ -666,6 +684,15 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         )
         .levelUpLearnset = sEmpoleonLevelUpLearnset,
         .teachableLearnset = sEmpoleonTeachableLearnset,
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_KANTO_STONE, SPECIES_BLASTOISE},
+                                {EVO_ITEM, ITEM_JOHTO_STONE, SPECIES_FERALIGATR},
+                                {EVO_ITEM, ITEM_HOENN_STONE, SPECIES_SWAMPERT},
+                                {EVO_ITEM, ITEM_UNOVA_STONE, SPECIES_SAMUROTT},
+                                {EVO_ITEM, ITEM_KALOS_STONE, SPECIES_GRENINJA},
+                                {EVO_ITEM, ITEM_ALOLA_STONE, SPECIES_PRIMARINA},
+                                {EVO_ITEM, ITEM_GALAR_STONE, SPECIES_INTELEON},
+                                {EVO_ITEM, ITEM_PALDEA_STONE, SPECIES_QUAQUAVAL},
+                                {EVO_ITEM, ITEM_HISUI_STONE, SPECIES_SAMUROTT_HISUI}),
     },
 #endif //P_FAMILY_PIPLUP
 
