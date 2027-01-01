@@ -59,21 +59,21 @@
       "x": 1,
       "y": 8,
       "elevation": 0,
-      "dest_map": "MAP_LITTLEROOT_TOWN",
-      "dest_warp_id": "0"
+      "dest_map": "MAP_EMERALD_FACILITY_GYM1_ROUTE",
+      "dest_warp_id": "2"
     },
     {
       "x": 2,
       "y": 8,
       "elevation": 0,
-      "dest_map": "MAP_FLOOR_1",
-      "dest_warp_id": "0"
+      "dest_map": "MAP_EMERALD_FACILITY_GYM1_ROUTE",
+      "dest_warp_id": "3"
     },
     {
       "x": 2,
       "y": 2,
       "elevation": 0,
-      "dest_map": "MAP_EMERALD_FACILITY_GYM2_FLOOR2",
+      "dest_map": "MAP_EMERALD_FACILITY_GYM1_FLOOR2",
       "dest_warp_id": "0"
     }
   ],

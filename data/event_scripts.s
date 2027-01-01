@@ -1737,25 +1737,25 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/text/save.inc"
 	.include "data/text/birch_speech.inc"
 
-	.include "data/maps/EmeraldFacilityEntrance/scripts.inc"
+	.include "data/maps/Emerald_Facility_Entrance/scripts.inc"
 
 	.include "data/maps/DoNotUse_OldEmeraldFacilityHub/scripts.inc"
 
-	.include "data/maps/EmeraldFacilitySafariZoneEntrance/scripts.inc"
+	.include "data/maps/Emerald_Facility_SafariZoneEntrance/scripts.inc"
 
-	.include "data/maps/EmeraldFacilityShopping/scripts.inc"
+	.include "data/maps/Emerald_Facility_Shopping/scripts.inc"
 
-	.include "data/maps/EmeraldFacilityDorms/scripts.inc"
+	.include "data/maps/Emerald_Facility_Dorms/scripts.inc"
 
-	.include "data/maps/EmeraldFacilityElevator/scripts.inc"
+	.include "data/maps/DoNotUse_EmeraldFacilityElevator/scripts.inc"
 
-	.include "data/maps/EmeraldFacilityCanteen/scripts.inc"
+	.include "data/maps/Emerald_Facility_Canteen/scripts.inc"
 
-	.include "data/maps/DarkRoom/scripts.inc"
+	.include "data/maps/DoNotUse_DarkRoom/scripts.inc"
 
-	.include "data/maps/Floor_1/scripts.inc"
+	.include "data/maps/Emerald_Facility_Gym1_Route/scripts.inc"
 
-	.include "data/maps/Floor_2/scripts.inc"
+	.include "data/maps/DoNotUse_Floor_2/scripts.inc"
 	.include "data/scripts/dexnav.inc"
 	.include "data/scripts/battle_frontier.inc"
 	.include "data/scripts/apricorn_tree.inc"
@@ -1777,6 +1777,6 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 
 	.include "data/maps/Emerald_Facility_GymEntrance/scripts.inc"
 
-	.include "data/maps/Emerald_Facility_Gym2_Floor2/scripts.inc"
+	.include "data/maps/Emerald_Facility_Gym1_Floor2/scripts.inc"
 
 	.include "data/maps/Emerald_Facility_Gym1_Floor1/scripts.inc"

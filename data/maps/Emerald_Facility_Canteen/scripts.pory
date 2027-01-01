@@ -1,0 +1,13 @@
+// Emerald Facility canteen. Object 1 = chef (rotating berry shop).
+
+mapscripts Emerald_Facility_Canteen_MapScripts {}
+
+script Emerald_Facility_Canteen_EventScript_Chef {
+    lock
+    faceplayer
+    msgbox(format("Welcome to the canteen! Hungry? I've got fresh berries today.\pThe menu changes every time a trainer earns a new badge, so check back often!"))
+    special(FacilityCanteenBerryShop)
+    waitstate
+    msgbox(format("Come back anytime!"))
+    release
+}

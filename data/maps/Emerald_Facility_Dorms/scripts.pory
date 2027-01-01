@@ -1,0 +1,45 @@
+// Emerald Facility dorms.
+// Object 1 = dorm welcome bot. Coord triggers 0-11 = beds not ready,
+// 12-14 = other trainers' areas. Active while VAR_FACILITY_DORM_STATE == 0.
+
+mapscripts Emerald_Facility_Dorms_MapScripts {}
+
+script Emerald_Facility_Dorms_Welcome {
+    lock
+    faceplayer
+    msgbox(format("Welcome to the trainer dorms, {PLAYER}!\pYour bed is the first one on the left. Make yourself at home."))
+    release
+}
+
+script Emerald_Facility_Dorms_EventScript_BedNotReady {
+    lockall
+    msgbox(format("This bed is not yet ready for trainers. Please stay out."))
+    closemessage
+    call(Emerald_Facility_Dorms_EventScript_PushBack)
+    releaseall
+}
+
+script Emerald_Facility_Dorms_EventScript_OtherTrainers {
+    lockall
+    msgbox(format("Please stay out of other trainers' dorm areas."))
+    closemessage
+    call(Emerald_Facility_Dorms_EventScript_PushBack)
+    releaseall
+}
+
+// Push the player 2 steps back the way they came, still facing forward.
+script Emerald_Facility_Dorms_EventScript_PushBack {
+    specialvar(VAR_RESULT, GetPlayerFacingDirection)
+    switch (var(VAR_RESULT)) {
+        case DIR_NORTH: applymovement(OBJ_EVENT_ID_PLAYER, Emerald_Facility_Dorms_Movement_BackDown)
+        case DIR_SOUTH: applymovement(OBJ_EVENT_ID_PLAYER, Emerald_Facility_Dorms_Movement_BackUp)
+        case DIR_WEST: applymovement(OBJ_EVENT_ID_PLAYER, Emerald_Facility_Dorms_Movement_BackRight)
+        case DIR_EAST: applymovement(OBJ_EVENT_ID_PLAYER, Emerald_Facility_Dorms_Movement_BackLeft)
+    }
+    waitmovement(0)
+}
+
+movement Emerald_Facility_Dorms_Movement_BackDown { lock_facing_direction walk_down * 2 unlock_facing_direction }
+movement Emerald_Facility_Dorms_Movement_BackUp { lock_facing_direction walk_up * 2 unlock_facing_direction }
+movement Emerald_Facility_Dorms_Movement_BackRight { lock_facing_direction walk_right * 2 unlock_facing_direction }
+movement Emerald_Facility_Dorms_Movement_BackLeft { lock_facing_direction walk_left * 2 unlock_facing_direction }

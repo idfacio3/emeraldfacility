@@ -1,0 +1,14 @@
+mapscripts Emerald_Facility_Gym1_Floor2_MapScripts {}
+
+// Placeholder text for the Gym 1 leader's room objects (replace when the room's story is written).
+script Emerald_Facility_Gym1_GameCube {
+    msgbox(format("It's a GameCube. Someone has been playing it recently."), MSGBOX_SIGN)
+}
+
+script Emerald_Facility_Gym1_Notebook {
+    msgbox(format("It's a notebook full of battle notes."), MSGBOX_SIGN)
+}
+
+script Emerald_Facility_Gym1_PC {
+    msgbox(format("The PC is logged in. The screen shows a list of trainer battle records."), MSGBOX_SIGN)
+}
