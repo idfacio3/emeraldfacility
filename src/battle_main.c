@@ -2117,6 +2117,20 @@ u16 FacilityEvolveForLevel(u16 species, u32 level)
                 break;
             }
         }
+        // Level evolutions with a condition (gender, personality, stats, nature...):
+        // bots take the first one listed once they reach its level.
+        if (next == SPECIES_NONE)
+        {
+            for (i = 0; evos[i].method != EVOLUTIONS_END; i++)
+            {
+                if (evos[i].method == EVO_LEVEL && evos[i].param != 0 && evos[i].param <= level
+                 && IsSpeciesEnabled(evos[i].targetSpecies))
+                {
+                    next = evos[i].targetSpecies;
+                    break;
+                }
+            }
+        }
         // At level 40+, Pokemon that evolve by other means (items, friendship,
         // trade, conditions) take their first listed evolution.
         if (next == SPECIES_NONE && level >= 40)
@@ -2127,6 +2141,10 @@ u16 FacilityEvolveForLevel(u16 species, u32 level)
                  || evos[i].method == EVO_NONE || evos[i].method == EVO_SPLIT_FROM_EVO)
                     continue;
                 if (evos[i].method == EVO_LEVEL && evos[i].param > level)
+                    continue;
+                // Skip cross-evolutions (Flareon <-> Leafeon, starter regional swaps):
+                // only a true next stage counts.
+                if (GetSpeciesPreEvolution(evos[i].targetSpecies) != species)
                     continue;
                 next = evos[i].targetSpecies;
                 break;
