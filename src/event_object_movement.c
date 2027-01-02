@@ -547,6 +547,10 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Meteorite,             OBJ_EVENT_PAL_TAG_METEORITE},
     {gObjectEventPal_SSAnne,                OBJ_EVENT_PAL_TAG_SS_ANNE},
     {gObjectEventPal_Seagallop,             OBJ_EVENT_PAL_TAG_SEAGALLOP},
+    {gObjectEventPal_NpcBlueMon,         OBJ_EVENT_PAL_TAG_NPC_BLUE_MON},
+    {gObjectEventPal_NpcPinkMon,         OBJ_EVENT_PAL_TAG_NPC_PINK_MON},
+    {gObjectEventPal_NpcGreenMon,        OBJ_EVENT_PAL_TAG_NPC_GREEN_MON},
+    {gObjectEventPal_NpcWhiteMon,        OBJ_EVENT_PAL_TAG_NPC_WHITE_MON},
 #endif // IS_FRLG
 #if OW_FOLLOWERS_POKEBALLS
     {gObjectEventPal_MasterBall,            OBJ_EVENT_PAL_TAG_BALL_MASTER},

@@ -570,6 +570,11 @@ enum
 #define OBJ_EVENT_PAL_TAG_METEORITE               0x1131
 #define OBJ_EVENT_PAL_TAG_SEAGALLOP               0x1132
 #define OBJ_EVENT_PAL_TAG_SS_ANNE                 0x1133
+// The Facility: original (un-robot) FRLG NPC palettes, for overworld Pokemon that use the skin slots
+#define OBJ_EVENT_PAL_TAG_NPC_BLUE_MON            0x1134
+#define OBJ_EVENT_PAL_TAG_NPC_PINK_MON            0x1135
+#define OBJ_EVENT_PAL_TAG_NPC_GREEN_MON           0x1136
+#define OBJ_EVENT_PAL_TAG_NPC_WHITE_MON           0x1137
 
 #if OW_FOLLOWERS_POKEBALLS
 // Vanilla
